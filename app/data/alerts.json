@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:02:26.582781+00:00",
+  "generated_at": "2026-11-29T08:04:43.827630+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1511,6 +1511,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVRmVVhNc3Y3eUdiZmM2ZU1vQmFpWkxjZkNreDVVWFRWZHRKc1hWRFhRRUdxaUE0U3lieEc5cm9zS0hNNG16LVMwdmItN2dhem1qSGoxYUFhdXdIcGpNZnBzOTh3TkFrUDBBRG5SQ3RNWlhJVk9BcDJiN1hrd2IydURnbUZORjJ6OGFWX2tPM2tpMmU1Ri1RVzRSSXlVTnBpOEl3UExnaG1nR0dEM2hLTzh6T2hza0FCSmxsZkhSNA?oc=5\" target=\"_blank\">LA City Council OKs Redevelopment Of WWII-Era San Pedro Housing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bisnow</font>",
       "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "policy"
+    },
+    {
+      "id": "fb2fe7ab06b693e1",
+      "title": "Monrovia planning commission approves 7 Leaves Cafe drive‑through with conditions; Duarte Road CUP continued - citizenportal.ai",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM2N5Z2VhLWNTTVRYOGU0QTQ4NmlfYnRHS0I4ZGxWQ2h6WmoxUFl6T1VBSnYwZUFTbDF6R3VJbzI5bnFHbGZzVWRnOFhpQVZmdWppZGF3SjhEM3J1dUh2SGMtb1ZJb1FQRF9SWUpna2dRbm1CYnZHb0hqV1MtM0U5ajdJVWhueXV4bFB5eGJ6VVkyLThnR3NiQV9YTmhHNHA3UmxJMnF6ZEVYdGRZWG1UVm54Z2gtNEd6T3gyRG1tN1NNZjNZM2pFdFhlakdPLUpQZnJlaE93RUo3a3c1OWdxTnJTNmhHQ3A2R241NHEtSkZwMGw5VzZhcWwxNXdYaENCX2N4aXYxVDVnUzJ4MzhOTTFSYUZGdw?oc=5",
+      "source": "citizenportal.ai",
+      "published": "Wed, 11 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxNM2N5Z2VhLWNTTVRYOGU0QTQ4NmlfYnRHS0I4ZGxWQ2h6WmoxUFl6T1VBSnYwZUFTbDF6R3VJbzI5bnFHbGZzVWRnOFhpQVZmdWppZGF3SjhEM3J1dUh2SGMtb1ZJb1FQRF9SWUpna2dRbm1CYnZHb0hqV1MtM0U5ajdJVWhueXV4bFB5eGJ6VVkyLThnR3NiQV9YTmhHNHA3UmxJMnF6ZEVYdGRZWG1UVm54Z2gtNEd6T3gyRG1tN1NNZjNZM2pFdFhlakdPLUpQZnJlaE93RUo3a3c1OWdxTnJTNmhHQ3A2R241NHEtSkZwMGw5VzZhcWwxNXdYaENCX2N4aXYxVDVnUzJ4MzhOTTFSYUZGdw?oc=5\" target=\"_blank\">Monrovia planning commission approves 7 Leaves Cafe drive‑through with conditions; Duarte Road CUP continued</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">citizenportal.ai</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
     },
     {
       "id": "a12ad327cce0d2b2",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t?oc=5\" target=\"_blank\">Screaming matches at LA City planning hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "other"
-    },
-    {
-      "id": "df7848245de0b316",
-      "title": "State leaders to unveil eviction moratorium on Friday - Orange County Register",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9HZFNUV1I2OVJFRXVsXzlFYXZiMG0tT2NaYml4bFFlVkZ4aEJyeDQyY1NyT0lkd0laREhwRGdqRFU4MURhSzBNdHhhM1NkTUplQUREemk2UW5UdWNkWVRhdU5QRy1LRk5kTUNKSlNPejIxV3BIdFBodHNROGgxQ0QxVnBsZDFMZThNS3VfU2lNUmc5anU0?oc=5",
-      "source": "Orange County Register",
-      "published": "Thu, 27 Aug 2020 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9HZFNUV1I2OVJFRXVsXzlFYXZiMG0tT2NaYml4bFFlVkZ4aEJyeDQyY1NyT0lkd0laREhwRGdqRFU4MURhSzBNdHhhM1NkTUplQUREemk2UW5UdWNkWVRhdU5QRy1LRk5kTUNKSlNPejIxV3BIdFBodHNROGgxQ0QxVnBsZDFMZThNS3VfU2lNUmc5anU0?oc=5\" target=\"_blank\">State leaders to unveil eviction moratorium on Friday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orange County Register</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
     }
   ]
 }
