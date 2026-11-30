@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:27:01.643500+00:00",
+  "generated_at": "2026-11-30T16:23:35.130394+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4293,6 +4293,16 @@
       "category": "rent"
     },
     {
+      "id": "e30e4c10bb5a3bfe",
+      "title": "News | Los Angeles’ Dingbat Apartments Evolve Under California Zoning Law - CoStar",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVRDR0d4NzRHVlM0LTZOU0tvZ1V0bnpsWHd4SFdCRFg3cV9Ga2gyN2NJWXhPMGlEenA4WndtRTNFakRsN0dsQnRUX3A3bV90R09wU1lhM21lTkJSZDl2a2xkcGdSUXRreXdscW9aUDFZUUFYS2J1LWdIT0hCSk5MVEJLSFBidWdNSUY5OWs1UEFkVGpMaExqQ09UOUlQeWJMMjJJWFhvQnBvUEk?oc=5",
+      "source": "CoStar",
+      "published": "Tue, 05 Dec 2023 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVRDR0d4NzRHVlM0LTZOU0tvZ1V0bnpsWHd4SFdCRFg3cV9Ga2gyN2NJWXhPMGlEenA4WndtRTNFakRsN0dsQnRUX3A3bV90R09wU1lhM21lTkJSZDl2a2xkcGdSUXRreXdscW9aUDFZUUFYS2J1LWdIT0hCSk5MVEJLSFBidWdNSUY5OWs1UEFkVGpMaExqQ09UOUlQeWJMMjJJWFhvQnBvUEk?oc=5\" target=\"_blank\">News | Los Angeles’ Dingbat Apartments Evolve Under California Zoning Law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoStar</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "zoning"
+    },
+    {
       "id": "812ccdfcaf4a14e4",
       "title": "Rental units in unincorporated L.A. County must stay cool under new law - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGtvd2owNGNscXBMS0RaakJCS1VLWlRUejdFdzFCWjU1b2wzanJ6VzZOR19UeXBUSjRPUGlEdW44MEZmX0JZR0lvY0JHSENvM0tFZWpLTGRxcEdSb2ZfT01HUXdHR29PU29CbU1NSGMxdDlibWsydFBXa3ozYjVWZ0lBb0puRWJLN0hGckJvQlVhRlBqOHFoczRpcjNjM281Ykdacnd0dXJDWDVlaVFDSXdSMWs1R0RuU0piME93TQ?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "FOX 11 Los Angeles",
       "published": "Thu, 27 Aug 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t0gFiQVVfeXFMT0ctY3lhdjNXb0ZqWG9qS3M4aGIwVmxlWmZrTGNwUmt0aTBnYVRnSDNLQUF4dkNqNWhxcllQRDBaMEgwMjJQTzZ5UFNTbTd6RDhYVzItSFF3RlB1UVdQaVJmdVE?oc=5\" target=\"_blank\">Screaming matches at LA City planning hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "other"
-    },
-    {
-      "id": "2f055618deda1944",
-      "title": "Screaming matches at LA City planning hearing - FOX 11 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t?oc=5",
-      "source": "FOX 11 Los Angeles",
-      "published": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t?oc=5\" target=\"_blank\">Screaming matches at LA City planning hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "other"
     }
