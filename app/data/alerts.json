@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:24:42.853804+00:00",
+  "generated_at": "2026-12-02T05:09:18.441767+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4973,6 +4973,16 @@
       "category": "zoning"
     },
     {
+      "id": "86d8e7a0612935a3",
+      "title": "California voters will decide on measure allowing cities to expand rent control in 2024 - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUtBV2RvbEI5c2NsODc3RTYtV0NpUlp3YTB5V2FYaC1LZHBaRVVPb3RpSk5wR1hVemItX3pESFlnOVZteTlfX0NCVGJMR0h0ZTJMSlBXaURjVzFYbGJtSzlrWERBVl85ZWVNdUlaUzh3RVhPdEhtZFE4YmpLSW91UlVDTENoNTd6VWR4WndCMnZlcnRnWkppSnpBM1liQXA3VElqaEl2cklrWU1jQVhJ?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Thu, 27 Jul 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxORUtBV2RvbEI5c2NsODc3RTYtV0NpUlp3YTB5V2FYaC1LZHBaRVVPb3RpSk5wR1hVemItX3pESFlnOVZteTlfX0NCVGJMR0h0ZTJMSlBXaURjVzFYbGJtSzlrWERBVl85ZWVNdUlaUzh3RVhPdEhtZFE4YmpLSW91UlVDTENoNTd6VWR4WndCMnZlcnRnWkppSnpBM1liQXA3VElqaEl2cklrWU1jQVhJ?oc=5\" target=\"_blank\">California voters will decide on measure allowing cities to expand rent control in 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
+    },
+    {
       "id": "45df4ad47ec64a0a",
       "title": "Bill would expand rent control to rebuilt properties after disasters - The California Apartment Association",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWGt5dy13UTE5WGRKZEJXUlg3clF5dDBycGo4Ql8zeHZpVHBkX0w4Z3Fzc0ZsaGd1LXRzdTR6STNaRzNtc2ZBUHFrZjVrT2s1bmlDa3NWbm1KRDQxM29xZmJ0YzQ2R3N6MHB3bGJKMFJSUWlqeVFjT2w2NEFWNTN1ZHlLV2c2Rm5zTFFJdHVWNUtvUQ?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "FOX 11 Los Angeles",
       "published": "Thu, 27 Aug 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPRE5wTkNZaW5vcmlFYTVESUNGQ2JxMmhFRm8wVHZMYVA2bWFnR2dfcVpIMUptRzllX1VwLUwxTmt5ZFcwOVo2bXJndFVUX0kxUml4d0psd01fUEIzenQtS0ZLa1VhSnNrazRMZXpidmZNOG5uSC0wLXlHblI4RWxHYzVMTElEemNMczN5M0psRFVFcVXSAZgBQVVfeXFMTV9GN09fYlRvUFlfaDJIZTgzQUxDaDFEVUxSSXY4SkRKaEhjcVYyamtNSEtSUTlPeGtPamI3YlBDV0NMWDh0cWZXT2RWOG0ydzM5TmNNNjgyT0NmUnMtaEFJX0Rpc0lvUkk5dTAxbjgzQWZTOVRBVmNYZjdrVWtKMDhBeGhpTzRaVkNsT3A5NDBVR0pseVk0XzE?oc=5\" target=\"_blank\">Screaming matches at LA City planning hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "other"
-    },
-    {
-      "id": "30e216c75697f84f",
-      "title": "Screaming matches at LA City planning hearing - FOX 11 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t0gFiQVVfeXFMT0ctY3lhdjNXb0ZqWG9qS3M4aGIwVmxlWmZrTGNwUmt0aTBnYVRnSDNLQUF4dkNqNWhxcllQRDBaMEgwMjJQTzZ5UFNTbTd6RDhYVzItSFF3RlB1UVdQaVJmdVE?oc=5",
-      "source": "FOX 11 Los Angeles",
-      "published": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VNEJlVGthVmFQRlJtOFZ2MUFEMDNvMjlHRHhZNTI4aV9lQUxLZVAwZG9UN2x4c1RrX0dWb0pnNzZJbkVPYlAxa1N2V2s5VUhsQWRBdjJxeng4T24t0gFiQVVfeXFMT0ctY3lhdjNXb0ZqWG9qS3M4aGIwVmxlWmZrTGNwUmt0aTBnYVRnSDNLQUF4dkNqNWhxcllQRDBaMEgwMjJQTzZ5UFNTbTd6RDhYVzItSFF3RlB1UVdQaVJmdVE?oc=5\" target=\"_blank\">Screaming matches at LA City planning hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "other"
     }
