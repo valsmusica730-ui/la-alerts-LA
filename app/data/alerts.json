@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:49:47.539043+00:00",
+  "generated_at": "2026-12-04T06:31:22.291976+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2161,6 +2161,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1hqLWVpYTZrMk5MTXJscHhYSzFNSmpHTG9IOVVfWGNpcnpaaEM1VGtvTEh4dkhmdlpJM0NZYV80MlJmMXdLakJvaDg4V0ZrT0dTR0kwNFdnb1ZlZU8tS01oWjZ0VGpucXJ2VG0tQkJPUF82cVV2NWhzcS1xWXdtSHMwMXVUT1M0Q0N1aDhmM2J1REJ4TGJNbE9QdW9Jbm15b2x6R2R6YjZmT0hjdFkwY1R5UXBWNXU3cXFHZzBjWlJuOEd5LUV2TUliQQ?oc=5\" target=\"_blank\">Effort underway to create ordinance to allow accessory dwelling units in Hampton</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTKR</font>",
       "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
       "category": "adu"
+    },
+    {
+      "id": "2e7866885e363a3f",
+      "title": "Los Angeles Council Backs Review of HUD Mixed-Status Rule - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0dhZVVHRllQZG1pYmNZS0lpT2IzRFFTdndkSWJ4QTA4M3JVaUFGYlBLeUxfLVJoX1ViZzFoYWpESmFFdG0zWGQzNXhKQUs3b2N2N3AwZGNZVGx1QlRzQ25fYjdMTGdJbnpWdDUybnVoMEQ0QmkyVE1qWHQ5UjU1RkNtUlhVdXpKX0JkazN0NHVNZkV3RjRiN0xFUjk5eVpxdjZzN3d4Y0tZQQ?oc=5",
+      "source": "Wisevoter",
+      "published": "Wed, 02 Dec 2026 23:44:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0dhZVVHRllQZG1pYmNZS0lpT2IzRFFTdndkSWJ4QTA4M3JVaUFGYlBLeUxfLVJoX1ViZzFoYWpESmFFdG0zWGQzNXhKQUs3b2N2N3AwZGNZVGx1QlRzQ25fYjdMTGdJbnpWdDUybnVoMEQ0QmkyVE1qWHQ5UjU1RkNtUlhVdXpKX0JkazN0NHVNZkV3RjRiN0xFUjk5eVpxdjZzN3d4Y0tZQQ?oc=5\" target=\"_blank\">Los Angeles Council Backs Review of HUD Mixed-Status Rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
     },
     {
       "id": "8b78945ced1420cc",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRm1MUlEydHhCaWtYaTlKeFE1S3RCektaNVhYRUdWQjlNa0lfbkhNVjFyaUFyZ25xMkVhOUlFMmF0Zk1hRE1lbDV5QVlGZnphRTgtRHNaN0taWjRKUVZMbEtnU01ad1dDeUJSbl9xbzlSVFR4LXFaZTA4cTB5OU1pcHlrMGFlUmp1WW5KdjZBT2wwOC1iTkVGZDNIa0k1c2p6aV80MFNkWFlvcTYzZ0ZYQW1oeG02TzVI0gHAAUFVX3lxTE9PZU5LYWhFLWNJZ2lXdl9UZmtkM1lNMTY4MHhmbF95a2xTYkZkRWFwY002STNBemw4V1RoNWxDeWJQaG42ZzI5T0p4WHB4LWdPaTVScnQ3QVkzNXlGSTJ5MVBHYjVEMmJaTkFaSGZjckV6U2xwY19waVRrWmJBVnZzTHNCUG1MOFVKM3BBWVktcWpTMHpiZHU4UU1sbzh0bm9wRFZmRUFrTFVPVG80aGhCRFc0eUMxaXRnMGh0NEJfbg?oc=5\" target=\"_blank\">LA City Planning Commission OKs Updates to Coastal Development Permit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KFI AM 640</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
-    },
-    {
-      "id": "86d8e7a0612935a3",
-      "title": "California voters will decide on measure allowing cities to expand rent control in 2024 - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUtBV2RvbEI5c2NsODc3RTYtV0NpUlp3YTB5V2FYaC1LZHBaRVVPb3RpSk5wR1hVemItX3pESFlnOVZteTlfX0NCVGJMR0h0ZTJMSlBXaURjVzFYbGJtSzlrWERBVl85ZWVNdUlaUzh3RVhPdEhtZFE4YmpLSW91UlVDTENoNTd6VWR4WndCMnZlcnRnWkppSnpBM1liQXA3VElqaEl2cklrWU1jQVhJ?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Thu, 27 Jul 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxORUtBV2RvbEI5c2NsODc3RTYtV0NpUlp3YTB5V2FYaC1LZHBaRVVPb3RpSk5wR1hVemItX3pESFlnOVZteTlfX0NCVGJMR0h0ZTJMSlBXaURjVzFYbGJtSzlrWERBVl85ZWVNdUlaUzh3RVhPdEhtZFE4YmpLSW91UlVDTENoNTd6VWR4WndCMnZlcnRnWkppSnpBM1liQXA3VElqaEl2cklrWU1jQVhJ?oc=5\" target=\"_blank\">California voters will decide on measure allowing cities to expand rent control in 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "rent"
     }
   ]
 }
