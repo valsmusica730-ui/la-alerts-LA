@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:29:19.893396+00:00",
+  "generated_at": "2026-12-04T22:51:18.516001+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3163,6 +3163,16 @@
       "category": "zoning"
     },
     {
+      "id": "10608c43ac46fbee",
+      "title": "Filling in the ‘Missing Middle’: SB 9 and SB 10, Explained - California Local",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2tkeXdaN2lQM2NlcGF1UHVWcXgyUGduamlVME5EVUhFY2pkMHFDU3VOcm5GelltOWJqckQ5Y21oTFplXy1ROFE3ekFEQnQ0eUtjclEyN2Uzc01OTTJ1R3BMNk1zX3lxdUlSeUhGVXAxYTFOMHBERmFXWmE5UHYzVTJKLWFrOUlCOXJtRVF4MV9Ja2Y4QTA5LUdQbUp0V3I3dnFWVQ?oc=5",
+      "source": "California Local",
+      "published": "Tue, 21 Sep 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2tkeXdaN2lQM2NlcGF1UHVWcXgyUGduamlVME5EVUhFY2pkMHFDU3VOcm5GelltOWJqckQ5Y21oTFplXy1ROFE3ekFEQnQ0eUtjclEyN2Uzc01OTTJ1R3BMNk1zX3lxdUlSeUhGVXAxYTFOMHBERmFXWmE5UHYzVTJKLWFrOUlCOXJtRVF4MV9Ja2Y4QTA5LUdQbUp0V3I3dnFWVQ?oc=5\" target=\"_blank\">Filling in the ‘Missing Middle’: SB 9 and SB 10, Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">California Local</font>",
+      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
+      "category": "zoning"
+    },
+    {
       "id": "51c849a8f327db94",
       "title": "LA City Council awards $17.5M to fast track eight affordable housing projects - dailynews.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkR3aDQwQTVWb3NZaWNQbEpLNjNQV3VFNXdmTHZKTW1aTXIxNHBFWjE2RjZRdWdrRGtqQk1uWkV3VDAzU0xrdDhBSlJDa0M4Y0tLeEhpSEJJWk1ZTUUtSHJVVHh4UTRnTmo1WDV5TElCekUtOVkxc1B1RVh0WUZZRkpBbFdCd3pzZURxSlNlWkJKYVBQRm5QZkNtaERRZHpMclpjR1ozTHZsaUNRMzFfajNqZm5adw?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVlMYTYwS0JBUnJPU3dUTEhmOWFfWU9SMkMyb0VMN1BreE1ORWV3WUFOb1dETmNjNW4wVFc5VmtXcDY5cm5xQTV0YWg3M3ZRVXVEMUFCOFpxamxPdlBINHFBTXhDS2Q4UTdWR2ZiQ19fZXBFOTFiOGRSUy03Wk1uVkE1Mk1kQUtvX3c?oc=5\" target=\"_blank\">Illegal Airbnbs are rampant—enforcement is lacking</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
-    },
-    {
-      "id": "96780fda232ff75b",
-      "title": "Los Angeles extends eviction moratorium, despite pleas from landlords - ABC7 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUdmQ1JkaGF3RnFHcXlRZGVxekdrWXpzbUdNRzA4YTl2bnZjaW9FRTIybjRhRW05TXRoUXhWRFo5Mm93MVJJbnhBMVJPeHZKVlowdzBPYndjMW9kMnNjcUVNTVp6TGY1aXgwRHNZbHhXcnczZTR3eTNWaGtMUWVfNDd3d9IBiAFBVV95cUxQQS1KWWtWamVkMEM4eGZ1TnBzaXl6TFMxTUpSakpYU29hTW5XLVNIQWhoaktLZVVsb01DUFFXeW16SHBTUXViZEFiU2o1c2M0cktyWTM4UF8xVDhmQldaUFczREdfVk02dkV1QWhRWG9VbkJQTFdkdHl1bmtvbXlKRW9DZVZLcGow?oc=5",
-      "source": "ABC7 Los Angeles",
-      "published": "Thu, 28 Jul 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUdmQ1JkaGF3RnFHcXlRZGVxekdrWXpzbUdNRzA4YTl2bnZjaW9FRTIybjRhRW05TXRoUXhWRFo5Mm93MVJJbnhBMVJPeHZKVlowdzBPYndjMW9kMnNjcUVNTVp6TGY1aXgwRHNZbHhXcnczZTR3eTNWaGtMUWVfNDd3d9IBiAFBVV95cUxQQS1KWWtWamVkMEM4eGZ1TnBzaXl6TFMxTUpSakpYU29hTW5XLVNIQWhoaktLZVVsb01DUFFXeW16SHBTUXViZEFiU2o1c2M0cktyWTM4UF8xVDhmQldaUFczREdfVk02dkV1QWhRWG9VbkJQTFdkdHl1bmtvbXlKRW9DZVZLcGow?oc=5\" target=\"_blank\">Los Angeles extends eviction moratorium, despite pleas from landlords</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
     }
   ]
 }
