@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:31:22.291976+00:00",
+  "generated_at": "2026-12-04T15:29:19.893396+00:00",
   "total": 500,
   "alerts": [
     {
@@ -593,6 +593,16 @@
       "category": "other"
     },
     {
+      "id": "542d40057abac801",
+      "title": "Torrance approves 20-unit senior housing development ‘with regret,’ councilmember says - Daily Breeze",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFlpR3ZaV1Q3TWR4WUpNaVZUeWd6dkhBdWhyalpJU2VnTHhjOUJWSUNYQW41VXF4SUxDaGxkZXpWT0owV2UwRjNXM09TMXNzMlZwNXRyMmpYMkRLWHRjaFZldjBPSWpzRURpMERxQVFPTDNGTnJYVloxaEdPX01sT1QxUEJVQ3FYU3Y1LUV6UHRqSzRjR1hUV1JHcHhsTjVSZ1dWaTZDWEdvQWszM05nRkc2TGt4TjBsU1hXaTdrVGw?oc=5",
+      "source": "Daily Breeze",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFlpR3ZaV1Q3TWR4WUpNaVZUeWd6dkhBdWhyalpJU2VnTHhjOUJWSUNYQW41VXF4SUxDaGxkZXpWT0owV2UwRjNXM09TMXNzMlZwNXRyMmpYMkRLWHRjaFZldjBPSWpzRURpMERxQVFPTDNGTnJYVloxaEdPX01sT1QxUEJVQ3FYU3Y1LUV6UHRqSzRjR1hUV1JHcHhsTjVSZ1dWaTZDWEdvQWszM05nRkc2TGt4TjBsU1hXaTdrVGw?oc=5\" target=\"_blank\">Torrance approves 20-unit senior housing development ‘with regret,’ councilmember says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Breeze</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
       "id": "951dedff61fb8a2e",
       "title": "How some cities are looking to in-law units to ease the housing crunch and build more diverse neighborhoods - Shareable",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOekdWS1JVSGNmaVFrYWZkVGtOam5yWVR2b0RNOFRlX21YeV9oVlNWX1RlTlZ1M01HZTdQWGViYlhoaVZiQkM1NkpWNHctU3R5TFpUMjRueDFoMWlDTFF1MllOOHZ0enlPUWttVHVsbFZiQmoyX1kyNENpZzNRd2c5N1pmVDRsRnJSaVNXX3pmMnFISkI3bHFESXNkY2JZd1BkYk9zTEkzeUl4SEVfdGdta1BYMXpWTW85ZWJ4ZkJPbTZCNDJsYjVDbmExWVEySmVWTG1feVdNMm94T0s1LU5hZUF6ZkVmRkZOQzFYaGxtZzdxUS00WEE?oc=5",
@@ -939,6 +949,16 @@
       "source": "Urbanize LA",
       "published": "Wed, 19 Aug 2020 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE50UGwzMnVCVVFyRDAxdFYyaFFBbEhiM2E5dmQxSWRnWnNVUnBwVEZIbGhLNC1UU29panlwbWpTSXBEWC12RlFwTmZEQTBla0hYV1pRbUVLYktyX3JwdjJEWm1FNHRGeDl3MDJNWTdIWXJ0aTlLVFBFTVB4QQ?oc=5\" target=\"_blank\">L.A. City Council Signs Off on 56-Story DTLA Tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
+    },
+    {
+      "id": "d06bdd84491f606f",
+      "title": "Boston City Council votes to eliminate parking requirements for new housing development - Boston Herald",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRk1ZdVY4TzJscDBKd0xsb1pGNnFSZVFFM1pPWUZLVXZyb2VHbG1tZDFpazg5MGJSSERnRGNRZ0tCclhVOEt6U01hcE9EZmZreWtzd1dCMkJneXZVZnJ6Z2pVcDN3eUJIVGxOeS1qLXZmX1R3bklJQzRPZ1lGdl9QYWdUV1BIalJKbDVtUFR4amZuZE8xQjF2TkR5VXFrRGdaMWN6aUx5NDdyRUMxNV9yQl9RaVR4WGxMMV85dnN0LWtjbDdBVm1v?oc=5",
+      "source": "Boston Herald",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPRk1ZdVY4TzJscDBKd0xsb1pGNnFSZVFFM1pPWUZLVXZyb2VHbG1tZDFpazg5MGJSSERnRGNRZ0tCclhVOEt6U01hcE9EZmZreWtzd1dCMkJneXZVZnJ6Z2pVcDN3eUJIVGxOeS1qLXZmX1R3bklJQzRPZ1lGdl9QYWdUV1BIalJKbDVtUFR4amZuZE8xQjF2TkR5VXFrRGdaMWN6aUx5NDdyRUMxNV9yQl9RaVR4WGxMMV85dnN0LWtjbDdBVm1v?oc=5\" target=\"_blank\">Boston City Council votes to eliminate parking requirements for new housing development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Boston Herald</font>",
       "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "policy"
     },
@@ -2541,6 +2561,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSHAyTmd3ZEZMUU4xT0trV1Z3Y0k4aTllaU5sOUc0dzNUYWx3WHE5NFNSLXdZQXRGTWRDdXFsNVJ3ODhHM255LXFUZmoycmpLNkhkbUVkUDZpRkNhVnNfWXF0R05JSnJ0dTNiZ3Ffbm10UnlzYmlTVEU5cEpXam5NVkJ2em9ZSW1PcVE?oc=5\" target=\"_blank\">L.A. City Planning Commission Rejects Five TOC Appeals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "legal"
+    },
+    {
+      "id": "84d692175ec92d51",
+      "title": "California Extends Eviction Moratorium Through Sept. 30 - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelloV0huVlFvWDJJdENLdzRUVHI2Vk54NHAwYmdWVUFud1kwRFgzVVVyRzk4UTBhSTk2N0JSNlh0Zng4bWFsN2I3eXpGVlZxSFFtWEItelBBYlZFdy1GSl9icnlJMjVPV1hKamRlZC1CX0ZJR2I1a1k0ajY0Wk5YZDZrYw?oc=5",
+      "source": "The Real Deal",
+      "published": "Tue, 29 Jun 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPelloV0huVlFvWDJJdENLdzRUVHI2Vk54NHAwYmdWVUFud1kwRFgzVVVyRzk4UTBhSTk2N0JSNlh0Zng4bWFsN2I3eXpGVlZxSFFtWEItelBBYlZFdy1GSl9icnlJMjVPV1hKamRlZC1CX0ZJR2I1a1k0ajY0Wk5YZDZrYw?oc=5\" target=\"_blank\">California Extends Eviction Moratorium Through Sept. 30</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
     },
     {
       "id": "9e78d5d4134e3b93",
@@ -4971,36 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUdmQ1JkaGF3RnFHcXlRZGVxekdrWXpzbUdNRzA4YTl2bnZjaW9FRTIybjRhRW05TXRoUXhWRFo5Mm93MVJJbnhBMVJPeHZKVlowdzBPYndjMW9kMnNjcUVNTVp6TGY1aXgwRHNZbHhXcnczZTR3eTNWaGtMUWVfNDd3d9IBiAFBVV95cUxQQS1KWWtWamVkMEM4eGZ1TnBzaXl6TFMxTUpSakpYU29hTW5XLVNIQWhoaktLZVVsb01DUFFXeW16SHBTUXViZEFiU2o1c2M0cktyWTM4UF8xVDhmQldaUFczREdfVk02dkV1QWhRWG9VbkJQTFdkdHl1bmtvbXlKRW9DZVZLcGow?oc=5\" target=\"_blank\">Los Angeles extends eviction moratorium, despite pleas from landlords</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
-    },
-    {
-      "id": "01413edd11506167",
-      "title": "\"Our home has been stolen from us\": Landlords call for end to LA's eviction moratorium - cbsnews.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMF9hTnlJNXl3THBjMElrSzFtbnRhZDVfY1otM0JpdDZHVnpJMU5GUGV0ZDNRUm1wZ0djckZlT0toU1g3dVI2MzFVMm1ZSkFKVWtaeDBhWjg2T1ZVOFZiMi12YUxCSElydkdZNHIwWW1tODhBbWUzbFFLbXZJMzNWSmthRzZqR3F2aXhudXl1R0ltVkwzSExGdDEwUdIBoAFBVV95cUxQdC0tVzY5T2ZKVHFaeExMZmZRQTRqZnI4YjF0ajg1NUxuNE1NTUF5Y1hEREkzXzY2RjZoUnlpNHZKSTUzNEx0WGdISTBnZTdPV1FrZWNxc1RkaF8xdnBVOGhtRUZLRkFlU1Z6MDRyQnpRakFhZHpFdVMtbkpkQmxLaDBLRVpzTUthZ2NCXy1NY19NdXhHY1d5am9MYUZ2MG90?oc=5",
-      "source": "cbsnews.com",
-      "published": "Thu, 28 Jul 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNMF9hTnlJNXl3THBjMElrSzFtbnRhZDVfY1otM0JpdDZHVnpJMU5GUGV0ZDNRUm1wZ0djckZlT0toU1g3dVI2MzFVMm1ZSkFKVWtaeDBhWjg2T1ZVOFZiMi12YUxCSElydkdZNHIwWW1tODhBbWUzbFFLbXZJMzNWSmthRzZqR3F2aXhudXl1R0ltVkwzSExGdDEwUdIBoAFBVV95cUxQdC0tVzY5T2ZKVHFaeExMZmZRQTRqZnI4YjF0ajg1NUxuNE1NTUF5Y1hEREkzXzY2RjZoUnlpNHZKSTUzNEx0WGdISTBnZTdPV1FrZWNxc1RkaF8xdnBVOGhtRUZLRkFlU1Z6MDRyQnpRakFhZHpFdVMtbkpkQmxLaDBLRVpzTUthZ2NCXy1NY19NdXhHY1d5am9MYUZ2MG90?oc=5\" target=\"_blank\">\"Our home has been stolen from us\": Landlords call for end to LA's eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cbsnews.com</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "ae09505bf5ec77b5",
-      "title": "California extends eviction moratorium through June - CalMatters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDBTLXBqd2NYSkxOcjUyZU5tM3NfMVlySWJ6dGpqZXRSbG5CakVtQVBPX0s4TGdSd2NpUC1reHFObjBpemt2QVRzRjFYU3hhWFowbFRTNUQ4OGZSX3cxQUg1R0I2NmdmOE1jTm9OOERLMzZXVHA2TGU0THdmLURXMTBVVUl4SFhhQTJtQ25mbG9TTnhFdlNEenlqWEVMZ1hnNjRV?oc=5",
-      "source": "CalMatters",
-      "published": "Thu, 28 Jan 2021 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDBTLXBqd2NYSkxOcjUyZU5tM3NfMVlySWJ6dGpqZXRSbG5CakVtQVBPX0s4TGdSd2NpUC1reHFObjBpemt2QVRzRjFYU3hhWFowbFRTNUQ4OGZSX3cxQUg1R0I2NmdmOE1jTm9OOERLMzZXVHA2TGU0THdmLURXMTBVVUl4SFhhQTJtQ25mbG9TTnhFdlNEenlqWEVMZ1hnNjRV?oc=5\" target=\"_blank\">California extends eviction moratorium through June</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "9f3bd4d5648de68b",
-      "title": "LA City Planning Commission OKs Updates to Coastal Development Permit - KFI AM 640",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRm1MUlEydHhCaWtYaTlKeFE1S3RCektaNVhYRUdWQjlNa0lfbkhNVjFyaUFyZ25xMkVhOUlFMmF0Zk1hRE1lbDV5QVlGZnphRTgtRHNaN0taWjRKUVZMbEtnU01ad1dDeUJSbl9xbzlSVFR4LXFaZTA4cTB5OU1pcHlrMGFlUmp1WW5KdjZBT2wwOC1iTkVGZDNIa0k1c2p6aV80MFNkWFlvcTYzZ0ZYQW1oeG02TzVI0gHAAUFVX3lxTE9PZU5LYWhFLWNJZ2lXdl9UZmtkM1lNMTY4MHhmbF95a2xTYkZkRWFwY002STNBemw4V1RoNWxDeWJQaG42ZzI5T0p4WHB4LWdPaTVScnQ3QVkzNXlGSTJ5MVBHYjVEMmJaTkFaSGZjckV6U2xwY19waVRrWmJBVnZzTHNCUG1MOFVKM3BBWVktcWpTMHpiZHU4UU1sbzh0bm9wRFZmRUFrTFVPVG80aGhCRFc0eUMxaXRnMGh0NEJfbg?oc=5",
-      "source": "KFI AM 640",
-      "published": "Thu, 27 Jul 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRm1MUlEydHhCaWtYaTlKeFE1S3RCektaNVhYRUdWQjlNa0lfbkhNVjFyaUFyZ25xMkVhOUlFMmF0Zk1hRE1lbDV5QVlGZnphRTgtRHNaN0taWjRKUVZMbEtnU01ad1dDeUJSbl9xbzlSVFR4LXFaZTA4cTB5OU1pcHlrMGFlUmp1WW5KdjZBT2wwOC1iTkVGZDNIa0k1c2p6aV80MFNkWFlvcTYzZ0ZYQW1oeG02TzVI0gHAAUFVX3lxTE9PZU5LYWhFLWNJZ2lXdl9UZmtkM1lNMTY4MHhmbF95a2xTYkZkRWFwY002STNBemw4V1RoNWxDeWJQaG42ZzI5T0p4WHB4LWdPaTVScnQ3QVkzNXlGSTJ5MVBHYjVEMmJaTkFaSGZjckV6U2xwY19waVRrWmJBVnZzTHNCUG1MOFVKM3BBWVktcWpTMHpiZHU4UU1sbzh0bm9wRFZmRUFrTFVPVG80aGhCRFc0eUMxaXRnMGh0NEJfbg?oc=5\" target=\"_blank\">LA City Planning Commission OKs Updates to Coastal Development Permit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KFI AM 640</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "zoning"
     }
   ]
 }
