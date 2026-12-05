@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:56:46.018371+00:00",
+  "generated_at": "2026-12-05T12:49:38.792781+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3583,6 +3583,16 @@
       "category": "other"
     },
     {
+      "id": "4e4011c3abc3bb34",
+      "title": "LA City Council Votes To Allow Rent Increases Of Up To 6% Next Year - LAist",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRElCblYwbVh4OEh4LUVjV1doZTZUWnd0WktYcEVpZEtwQl93OHotT2pfNDFLUFQ2NEI1T2M5VWk5cUp2XzBQMUQ1Ukwxd05VVVRDYjU4SGFJQ0Ezdy1nTWFjYjZmMXAyQVZjdERLZ0J4UDdHRUg2MldTUlM4SkR6bjBsREIzYkdtZFN6a2h4dVBJbVJfcHZuaHNqNHNRUDJzS2RUeDlLX181cC1RTW9XZGp4bjB0UGxZRzRqT1RMM2w2eEUyeElKb0pRTWs3UmhMSTgyYkROaGpQRFpESnlvVGRmcGxucnJWbDlpWXV4Tmc5VW5BOWRLMWZNZGlqNkha?oc=5",
+      "source": "LAist",
+      "published": "Tue, 14 Nov 2023 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPRElCblYwbVh4OEh4LUVjV1doZTZUWnd0WktYcEVpZEtwQl93OHotT2pfNDFLUFQ2NEI1T2M5VWk5cUp2XzBQMUQ1Ukwxd05VVVRDYjU4SGFJQ0Ezdy1nTWFjYjZmMXAyQVZjdERLZ0J4UDdHRUg2MldTUlM4SkR6bjBsREIzYkdtZFN6a2h4dVBJbVJfcHZuaHNqNHNRUDJzS2RUeDlLX181cC1RTW9XZGp4bjB0UGxZRzRqT1RMM2w2eEUyeElKb0pRTWs3UmhMSTgyYkROaGpQRFpESnlvVGRmcGxucnJWbDlpWXV4Tmc5VW5BOWRLMWZNZGlqNkha?oc=5\" target=\"_blank\">LA City Council Votes To Allow Rent Increases Of Up To 6% Next Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
+    },
+    {
       "id": "7bd5319ca28dba61",
       "title": "Long Beach man started petition to ban unhosted short-term rentals in his neighborhood. It worked - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlNFRkhBQnJacmlRRzJtakVoR2tNSGh6X0dDVjJ5SUVKcWdWRVIxazZhWXVEdXVxRWxYT09TWndrSzFaMkpPMUh0WHF5VzBZT3dHZkF5YWZDZWd4cjh6ZTYtZVA4NUt4bDB5N2hHRkVmb09oT0pDZ21FNmRhNmxlRTlLNkk4MjZuU2VwTkREMUtRcUs3NnRPUDl0RHFvTVVHMXJkamUxT29QNUZMSzMwd3NDcDF0cHRaZmRDUnM3Tmp5eDNRVGkycHlPSXBqNjlz?oc=5",
@@ -4990,16 +5000,6 @@
       "published": "Thu, 28 Sep 2023 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGpHT1NGM3ZUazlJR3M3SGsyTlJQdUZYeFFELUhrMFZCaXEtT3NYWmROUlNiSUlpV3NhM1ZSVzNTOVVKSjNtNVhuMWFxQWpMT25PTzhVUDFIbEtPT0VxWHE2Zzc0VWJkQ281SXlMaHFFY01rQV9aSmxIaFZSamE4Nl9Lbm5FZjNjTE5Dc2N3S1MwWEE?oc=5\" target=\"_blank\">Billboard blight, digital signs are on City Council agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "policy"
-    },
-    {
-      "id": "ac23bed418c32641",
-      "title": "Illegal Airbnbs are rampant—enforcement is lacking - Larchmont Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVlMYTYwS0JBUnJPU3dUTEhmOWFfWU9SMkMyb0VMN1BreE1ORWV3WUFOb1dETmNjNW4wVFc5VmtXcDY5cm5xQTV0YWg3M3ZRVXVEMUFCOFpxamxPdlBINHFBTXhDS2Q4UTdWR2ZiQ19fZXBFOTFiOGRSUy03Wk1uVkE1Mk1kQUtvX3c?oc=5",
-      "source": "Larchmont Chronicle",
-      "published": "Thu, 28 May 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVlMYTYwS0JBUnJPU3dUTEhmOWFfWU9SMkMyb0VMN1BreE1ORWV3WUFOb1dETmNjNW4wVFc5VmtXcDY5cm5xQTV0YWg3M3ZRVXVEMUFCOFpxamxPdlBINHFBTXhDS2Q4UTdWR2ZiQ19fZXBFOTFiOGRSUy03Wk1uVkE1Mk1kQUtvX3c?oc=5\" target=\"_blank\">Illegal Airbnbs are rampant—enforcement is lacking</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
     }
   ]
