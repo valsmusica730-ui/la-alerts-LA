@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:49:38.792781+00:00",
+  "generated_at": "2026-12-05T20:59:49.383249+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3183,6 +3183,16 @@
       "category": "policy"
     },
     {
+      "id": "ff4a2ba91030123a",
+      "title": "Zoning Reforms to Mitigate America’s Affordable Housing Crisis - Urban Land Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekpaa1pfWnQtU3BYR2pEQmNweGxMUF9jYmx3Y1RwdC1od2JtRWNDQWNYaVl5clRyYVgzUm5RTVRFNTNMVEM1aDc3dXllbjU2Y043UHF0UUsxN3VoZktqM2RaeDdLV05oT0pDT056TjN0U2dyMkNyMm8zQ3dKM3NqNlJ6emd3UWxkMjJaVThPZzJEMHl4V0t2OTY2NzFUNlBqdnFv?oc=5",
+      "source": "Urban Land Magazine",
+      "published": "Tue, 21 May 2024 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPekpaa1pfWnQtU3BYR2pEQmNweGxMUF9jYmx3Y1RwdC1od2JtRWNDQWNYaVl5clRyYVgzUm5RTVRFNTNMVEM1aDc3dXllbjU2Y043UHF0UUsxN3VoZktqM2RaeDdLV05oT0pDT056TjN0U2dyMkNyMm8zQ3dKM3NqNlJ6emd3UWxkMjJaVThPZzJEMHl4V0t2OTY2NzFUNlBqdnFv?oc=5\" target=\"_blank\">Zoning Reforms to Mitigate America’s Affordable Housing Crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urban Land Magazine</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "zoning"
+    },
+    {
       "id": "8b4a00d0ee34e8cf",
       "title": "Atkins Introduces Legislation to Update SB 9 - Davis Vanguard",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEpqb3hDZDRUbThzQnNKWktWX1p4aHBnNDVkQXhUeHhiTTV6bk9oaE81NmU3dl9YS1JoV1FzdloxZk5tREM0TkgyQXdabEMybXZTOVBudkVEaXdWRjVmX2wtdEhrNFF3d1VmT2hlWjlRNW9RelhrcjJFMlp1OWF4aWtYSk8wZw?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFktX0pwd1hyQ2JRVW5vcDNUNjlPTFJqb0NjNUZDbGZab0JhbW5FNG96eHctaEVuNzd5alRTZmxtWlotRnB4ZmhOZU85RTRMRWxNRHp5b1NVbjZGZXBHMkNzbDZYSXYycVI5WWptdmk0QUJsY1lnRUFsR1VzcmlENTNNN3RxTGM0UVdoU1Jvem10QlYzem9PWjQxcDVrWHI5UE9MdnpxREMwY2t4YmRDbmY1Q2htd2VJWkx5TFl6aGJoSnNlaHc?oc=5\" target=\"_blank\">Los Angeles: Wind Tunnel Data Justifies Lower Ballast Requirements For Solar Mounting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">solarpowerworldonline.com</font>",
       "query": "\"Los Angeles\" (LADBS OR \"building code\" OR \"seismic retrofit\")",
       "category": "other"
-    },
-    {
-      "id": "eba2d8ada527bfa6",
-      "title": "Billboard blight, digital signs are on City Council agenda - Larchmont Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGpHT1NGM3ZUazlJR3M3SGsyTlJQdUZYeFFELUhrMFZCaXEtT3NYWmROUlNiSUlpV3NhM1ZSVzNTOVVKSjNtNVhuMWFxQWpMT25PTzhVUDFIbEtPT0VxWHE2Zzc0VWJkQ281SXlMaHFFY01rQV9aSmxIaFZSamE4Nl9Lbm5FZjNjTE5Dc2N3S1MwWEE?oc=5",
-      "source": "Larchmont Chronicle",
-      "published": "Thu, 28 Sep 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGpHT1NGM3ZUazlJR3M3SGsyTlJQdUZYeFFELUhrMFZCaXEtT3NYWmROUlNiSUlpV3NhM1ZSVzNTOVVKSjNtNVhuMWFxQWpMT25PTzhVUDFIbEtPT0VxWHE2Zzc0VWJkQ281SXlMaHFFY01rQV9aSmxIaFZSamE4Nl9Lbm5FZjNjTE5Dc2N3S1MwWEE?oc=5\" target=\"_blank\">Billboard blight, digital signs are on City Council agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "policy"
     }
   ]
 }
