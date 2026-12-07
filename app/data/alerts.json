@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:33:54.142766+00:00",
+  "generated_at": "2026-12-07T10:41:11.640232+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1401,6 +1401,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVA1Zl9OSVphbE9makY1b1ByYXhwV05oQlFodm5ESlNVaElWZHJpV1hDOVI3MENBWWh5UVk1a1Qya0lxTUJJNnRFOXRjR0VoTXhsb1RUNXN5RjBMN2RMbF9FLXF0aEgxbzhmTjd4M05IVmZXOWJZZlZLRzVsUFFLWm5mVzIwY1hUb0N5TFFnczhTVEp0enVHa0FxandGREx3dnlzbUxpTkRpdw?oc=5\" target=\"_blank\">City Planning Commission signs off eldercare apartments at 13916 Polk Street in Sylmar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
+    },
+    {
+      "id": "4a626fd5475a37a1",
+      "title": "Los Angeles City Council approves lower rent caps for Rent Stabilization Ordinance units - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXMxUXUyUnBfcHl6cXFCelgtZmtHUHl0U2RXbm50RFlnZHlCdzVSRjJaZy1QcTVBcXV1WFhUNmpXb0NiQWhpbjZTX0txQ0xQVWVMQmV0bVZwMU9xSkptZ2hRajN3Xzh3SUtMZFFsY0xEQ1QxdzVxSzRlT3FLWnBUTFYzblNBSnZtZnZjVG5VbU1GcDFJUnhkY9IBngFBVV95cUxPRkJIQnVhMnBWX3Rpc2MxX3J1WndzclJHUUFTaGYwTjg3OUhUVV9pV21hUVFoRGNYY1FXMWVNWlFEcE1KdDZTWEViMHB6MXpzaXpNWk9UWGdfSDRfRUZwU2JBeUZIRUxJaVNZZWdDRzF1dDJZdGI2UV9NYzdHXzRRbWlmcVFtT3NjNmFYNjlIZDk0dlhEd3JBbTBXZElJUQ?oc=5",
+      "source": "ABC7 Los Angeles",
+      "published": "Wed, 12 Nov 2025 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXMxUXUyUnBfcHl6cXFCelgtZmtHUHl0U2RXbm50RFlnZHlCdzVSRjJaZy1QcTVBcXV1WFhUNmpXb0NiQWhpbjZTX0txQ0xQVWVMQmV0bVZwMU9xSkptZ2hRajN3Xzh3SUtMZFFsY0xEQ1QxdzVxSzRlT3FLWnBUTFYzblNBSnZtZnZjVG5VbU1GcDFJUnhkY9IBngFBVV95cUxPRkJIQnVhMnBWX3Rpc2MxX3J1WndzclJHUUFTaGYwTjg3OUhUVV9pV21hUVFoRGNYY1FXMWVNWlFEcE1KdDZTWEViMHB6MXpzaXpNWk9UWGdfSDRfRUZwU2JBeUZIRUxJaVNZZWdDRzF1dDJZdGI2UV9NYzdHXzRRbWlmcVFtT3NjNmFYNjlIZDk0dlhEd3JBbTBXZElJUQ?oc=5\" target=\"_blank\">Los Angeles City Council approves lower rent caps for Rent Stabilization Ordinance units</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
     },
     {
       "id": "0b1dd1ef56d46183",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNVDVDY0ZXUmZBOXItZzRyS3VsUWZBZDUtLW5ONVVCSGdTeUpBa2xXOHI4M2ZlNm14RTMwY1dNVTktSUxCQURQeWtOZEdsLWxaV2ZtOFZRU0hSZV9VdUVyaE5MSE1TZ0tldDJfQ1N2YkRiWlZ3RW5vMUlOcU1CMTJ3UWhHRVNfYThjNUNsVWJEa3FpR3lTb3Ewc2VOR3hCSEMtUDRUa2ln?oc=5\" target=\"_blank\">White House says it has no choice but to allow eviction ban to expire Saturday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
-    },
-    {
-      "id": "57eb986614b8d52c",
-      "title": "Public hearing on CBS expansion — TVC 2050 — set for Sept. 12 - Larchmont Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGhZakxGSDM1OF9jZm5pMVFXbHVJMUJkaERySjl5XzBISUxOYmhiMlp1d0xNSllPbFMxT183aHgxbnB4VTFOQWVuUC1GQzRYb1MzVVBuTDNWTUxYdE05Snk2WTBxSjZFRjd6SElEVjh6b2o1bGwzRXJnbk9ZdnVoSFU4VEg2bVhLZzJHcTM3TjlxUQ?oc=5",
-      "source": "Larchmont Chronicle",
-      "published": "Thu, 29 Aug 2024 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGhZakxGSDM1OF9jZm5pMVFXbHVJMUJkaERySjl5XzBISUxOYmhiMlp1d0xNSllPbFMxT183aHgxbnB4VTFOQWVuUC1GQzRYb1MzVVBuTDNWTUxYdE05Snk2WTBxSjZFRjd6SElEVjh6b2o1bGwzRXJnbk9ZdnVoSFU4VEg2bVhLZzJHcTM3TjlxUQ?oc=5\" target=\"_blank\">Public hearing on CBS expansion — TVC 2050 — set for Sept. 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "other"
     }
   ]
 }
