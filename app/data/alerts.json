@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:05:15.980373+00:00",
+  "generated_at": "2026-12-07T01:33:54.142766+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1081,6 +1081,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmV4Mms0a00ycFU4NGQxWWpPZjZLSTlkeGVzaWxBanZvY0RKd2I2X1BockhnMVFFaUZDRUFxNjNvUlR5emlYbjBLYlZrdGJfZW9kUlZXSC1XWDA5SXAyajhDRGlXNnVobVM3R3ZBdFFyQ2xBV1ZLdkE5dkFQSEVrcXFDeDZkYU9EanliSTUwTDJaMFhwX253V3RLZ0FnNlZUbUE?oc=5\" target=\"_blank\">Increase of eviction notices expected as LA’s renter protection ends Feb. 1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Daily</font>",
       "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
       "category": "rent"
+    },
+    {
+      "id": "160d4fcdcf970c36",
+      "title": "LA City Council Looks to Prevent Ellis Act Abuses - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWdHZHpwUGl0NkVraE9pVzhRNUdLX1FSTnNuYnJCVFU2Mll3eXBUQ1V5c2lReC1yakk2Q0NHSEc0UGg2Y3hySUdCdE42STBNdV9nMnU1VC11OTlSNUlMRXVoUW85UGtZWkVqN3pDMnhhWVFLZ2Jad29fNTJPS3dJNG1NMVJzOFB3enl2bTNjVmI2Ym9CSElIa1E1ODFVZw?oc=5",
+      "source": "MyNewsLA.com",
+      "published": "Wed, 17 Apr 2024 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRWdHZHpwUGl0NkVraE9pVzhRNUdLX1FSTnNuYnJCVFU2Mll3eXBUQ1V5c2lReC1yakk2Q0NHSEc0UGg2Y3hySUdCdE42STBNdV9nMnU1VC11OTlSNUlMRXVoUW85UGtZWkVqN3pDMnhhWVFLZ2Jad29fNTJPS3dJNG1NMVJzOFB3enl2bTNjVmI2Ym9CSElIa1E1ODFVZw?oc=5\" target=\"_blank\">LA City Council Looks to Prevent Ellis Act Abuses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
+      "category": "policy"
     },
     {
       "id": "c936bd7597d1f4d3",
@@ -4990,16 +5000,6 @@
       "published": "Thu, 29 Aug 2024 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGhZakxGSDM1OF9jZm5pMVFXbHVJMUJkaERySjl5XzBISUxOYmhiMlp1d0xNSllPbFMxT183aHgxbnB4VTFOQWVuUC1GQzRYb1MzVVBuTDNWTUxYdE05Snk2WTBxSjZFRjd6SElEVjh6b2o1bGwzRXJnbk9ZdnVoSFU4VEg2bVhLZzJHcTM3TjlxUQ?oc=5\" target=\"_blank\">Public hearing on CBS expansion — TVC 2050 — set for Sept. 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Chronicle</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "other"
-    },
-    {
-      "id": "4946edab761db34c",
-      "title": "Los Angeles: Wind Tunnel Data Justifies Lower Ballast Requirements For Solar Mounting - solarpowerworldonline.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFktX0pwd1hyQ2JRVW5vcDNUNjlPTFJqb0NjNUZDbGZab0JhbW5FNG96eHctaEVuNzd5alRTZmxtWlotRnB4ZmhOZU85RTRMRWxNRHp5b1NVbjZGZXBHMkNzbDZYSXYycVI5WWptdmk0QUJsY1lnRUFsR1VzcmlENTNNN3RxTGM0UVdoU1Jvem10QlYzem9PWjQxcDVrWHI5UE9MdnpxREMwY2t4YmRDbmY1Q2htd2VJWkx5TFl6aGJoSnNlaHc?oc=5",
-      "source": "solarpowerworldonline.com",
-      "published": "Thu, 29 Aug 2013 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFktX0pwd1hyQ2JRVW5vcDNUNjlPTFJqb0NjNUZDbGZab0JhbW5FNG96eHctaEVuNzd5alRTZmxtWlotRnB4ZmhOZU85RTRMRWxNRHp5b1NVbjZGZXBHMkNzbDZYSXYycVI5WWptdmk0QUJsY1lnRUFsR1VzcmlENTNNN3RxTGM0UVdoU1Jvem10QlYzem9PWjQxcDVrWHI5UE9MdnpxREMwY2t4YmRDbmY1Q2htd2VJWkx5TFl6aGJoSnNlaHc?oc=5\" target=\"_blank\">Los Angeles: Wind Tunnel Data Justifies Lower Ballast Requirements For Solar Mounting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">solarpowerworldonline.com</font>",
-      "query": "\"Los Angeles\" (LADBS OR \"building code\" OR \"seismic retrofit\")",
       "category": "other"
     }
   ]
