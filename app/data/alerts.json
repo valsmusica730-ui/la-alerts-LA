@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:26:56.557254+00:00",
+  "generated_at": "2026-12-08T22:44:07.354948+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2903,6 +2903,16 @@
       "category": "legal"
     },
     {
+      "id": "7ab835bd8d158044",
+      "title": "Dallas's City Council Recently Banned Short-Term Rentals Services, but Why? - Distractify",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WUlIVUg3MG9IT1NOZlkxMU9IOTlvWVJSS0tPX2JteHhuSVdOa3phbENVQm9JZ2x2ekkzdzlLaXRYREhOQVVpUWV4cE1oRVlxY2lRbG1KbjdkRjhkZmVfVHBSUXNudw?oc=5",
+      "source": "Distractify",
+      "published": "Tue, 25 Jul 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WUlIVUg3MG9IT1NOZlkxMU9IOTlvWVJSS0tPX2JteHhuSVdOa3phbENVQm9JZ2x2ekkzdzlLaXRYREhOQVVpUWV4cE1oRVlxY2lRbG1KbjdkRjhkZmVfVHBSUXNudw?oc=5\" target=\"_blank\">Dallas's City Council Recently Banned Short-Term Rentals Services, but Why?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Distractify</font>",
+      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
+      "category": "policy"
+    },
+    {
       "id": "3c9d8b4f8057e022",
       "title": "LA City Council Advances 100% Affordable Housing Development - NBC Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1RDRWppVDJoUE9zOGxnWTRTcW5jcThUbWJWM0JIVlNzYlBTazhDRjJMd1ByV3hSWk8ycnNsSjduOThFT0FmMXNjWGlLVTNVTXd6NlRaMVE2ZkktXzE2b2l3QkZQRHZjc2ZrYklIV0l4cDlkTEc3UmJEcGpMWE8yeWJlMEE3LXJuVzRfb012bGNOR01jMzVHRmNXZ3lvREJQdHRPV1k4NTTSAbABQVVfeXFMTTBLM3Z0clZIMmxyTWlGYnVaUDJDUHlXMEpURTBFcWFKczN6bTdaOUlwRFd0eGo5X0xCaktUTVdiTzR1M205QmRQLVNka3RWNzFxRExKUjdfV0hRQV9jWGg5S3M1MVJ1cXIySTNEOVBrbnM4LUI1ZmRqUXQxb2F2bTNCT2JmOEFTSmM5TjFlTk9oN3Rwb0ZKM1VBLWFkbFFSTXpjREtfT0RxUEwtZlpLREc?oc=5",
@@ -4283,6 +4293,16 @@
       "category": "policy"
     },
     {
+      "id": "25a99bea90ce387b",
+      "title": "Mansion Tax Break Moves Ahead With Set Target for Broader Reforms Removed - westsidecurrent.com",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG8zbnhHQk5kdGcxVjBxdHJBMGVsSGZlRldJbXZGcjFTNTU0UlNaWUV6UnNtMHZ2RHd2R0sxTVB5ZnZIRy1SUC1sTUZBMkpVSlVhUm9JWEYxMDVoUnNjNHVOd0h1aWpidENqRzBrTEtKTkc5QlpHVzFqR2Q5VnpkcEdtWlQ0RlFMcmhxb3FBanNUUkhmb3BmMU51NXNlR21oN2ZUcG5QVDRJWEN6ZmpJWDdVNGZzRjlremxXbFhadG9paklEdDkxWWpDamw2bl9DMHM4YzZDVUNlNWRVRmJkNnI1bS03TktkdG4xa19QbXRTMTk0TlMzVFJFSQ?oc=5",
+      "source": "westsidecurrent.com",
+      "published": "Tue, 08 Dec 2026 22:04:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG8zbnhHQk5kdGcxVjBxdHJBMGVsSGZlRldJbXZGcjFTNTU0UlNaWUV6UnNtMHZ2RHd2R0sxTVB5ZnZIRy1SUC1sTUZBMkpVSlVhUm9JWEYxMDVoUnNjNHVOd0h1aWpidENqRzBrTEtKTkc5QlpHVzFqR2Q5VnpkcEdtWlQ0RlFMcmhxb3FBanNUUkhmb3BmMU51NXNlR21oN2ZUcG5QVDRJWEN6ZmpJWDdVNGZzRjlremxXbFhadG9paklEdDkxWWpDamw2bl9DMHM4YzZDVUNlNWRVRmJkNnI1bS03TktkdG4xa19QbXRTMTk0TlMzVFJFSQ?oc=5\" target=\"_blank\">Mansion Tax Break Moves Ahead With Set Target for Broader Reforms Removed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
+      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
+      "category": "tax"
+    },
+    {
       "id": "05424c88e0b88abe",
       "title": "Senator Wiener Reintroduces Key Housing Legislation – SB 10 – to Provide Cities with a Powerful New Tool to Build More Housing in Non-Sprawl Areas - Senator Scott Wiener (.gov)",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2JCUG9mMjJ6UEtqbTZrMFhDNnQ1WkFWUU45V2E5VmRIWGR4Y2l3NDZPM0RSeENzRFJDWU1RaFVuLWoyOE9veFZxdnNfdWJCN0tfaS1nOHdDeXpWYy1nalRKLUF4Q0FTa0h4enUzS0Z3WHFZVlA5eVZRcmFIakZ2c2U4UWJoNkZoX21vNm9NOXFyQ3ZFcE9JRU9abVNROW9ybEliMG5kbWY4Ui1MWWM1TzZfVzR4ZlRkLTFOUlpDSQ?oc=5",
@@ -4979,26 +4999,6 @@
       "source": "RSU by PriceLabs",
       "published": "Thu, 30 Apr 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOWk5kN0hXa3ZJOWVvLUQ4U0x4UTNVdEI1VkxwMXVrMnZTaHV0bDdpZVU1S0dNbTh3X0Z5YktubWhlQ0FzcmFyVldPdm0xTExjNTJUSWZhdUIwaHBNdGdTV0NSMnF6NG1Wb2hEZUc5N3lqR1A5alIxWGRnQUk2RlI3TmtoNA?oc=5\" target=\"_blank\">Short-Term Rental Compliance: NYC vs CA & EU Regs in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RSU by PriceLabs</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
-    },
-    {
-      "id": "8a247c40b2a92a19",
-      "title": "A plan to cut a California tax is going to voters. Why L.A.’s ‘mansion tax’ is at the center of it - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0FCVEw2ak1MMnRsTzlQcFdGNUREeEVBQWx0VE0tY2wzeVF1c0Y0Q0h5MkJnNXEzeWllX1NlNDBucVdaZWdhZmM0MHF3U3FBWlpZOWNsNEwzWGt1OW5idGVsc0dDLUtiSTBzMUJGc3pURGQ5NXVhQW9uMVZoNFhWRkRqOXdTM1BGQWdyd2pkYkJycE5oSXpRX0xEZFZpUjMxQjJlTUpQQTI?oc=5",
-      "source": "San Francisco Chronicle",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0FCVEw2ak1MMnRsTzlQcFdGNUREeEVBQWx0VE0tY2wzeVF1c0Y0Q0h5MkJnNXEzeWllX1NlNDBucVdaZWdhZmM0MHF3U3FBWlpZOWNsNEwzWGt1OW5idGVsc0dDLUtiSTBzMUJGc3pURGQ5NXVhQW9uMVZoNFhWRkRqOXdTM1BGQWdyd2pkYkJycE5oSXpRX0xEZFZpUjMxQjJlTUpQQTI?oc=5\" target=\"_blank\">A plan to cut a California tax is going to voters. Why L.A.’s ‘mansion tax’ is at the center of it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Francisco Chronicle</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "66422639f5685873",
-      "title": "LOS ANGELES 2028: L.A. Mayor Bass proposing rule change to allow more Airbnb rentals in 2028; motions on LA28 purchases, reimbursements headed to Council - The Sports Examiner",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVjZhQzVqWlhadW5EM0tJb2RQWExtRHV6cXlFaDFaaENvRHlBWkoxVTdXRmJJQXFqYlVOaWxGb0l1Zm1UOF9zZ0JVbi1FMXpqdWNrcTY3YTB3RnM1bHNYY1ZnUTR1bEZ1Z29EdVJ6WThOd0JQYmVUb2Ryd1NTeUJUbUdhN2VkSkZILWFUQTd0bG5ZTTkzT2Y2M3pvajdTN0dCZ0N5LXlVeklad3NhUXEzeW83bHpOWGcwTmtMTkJNOXdUUkhKM3ltX3htTTJ6dktjRlhWNVBqSXJxaF81QlpvUzJMUTRDbkZvMHh0b29rSGk2dmV1ZTNJdGVIVkFqaWtjUENqWjU5Vk9FUjRZcnVSRm1n?oc=5",
-      "source": "The Sports Examiner",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxOVjZhQzVqWlhadW5EM0tJb2RQWExtRHV6cXlFaDFaaENvRHlBWkoxVTdXRmJJQXFqYlVOaWxGb0l1Zm1UOF9zZ0JVbi1FMXpqdWNrcTY3YTB3RnM1bHNYY1ZnUTR1bEZ1Z29EdVJ6WThOd0JQYmVUb2Ryd1NTeUJUbUdhN2VkSkZILWFUQTd0bG5ZTTkzT2Y2M3pvajdTN0dCZ0N5LXlVeklad3NhUXEzeW83bHpOWGcwTmtMTkJNOXdUUkhKM3ltX3htTTJ6dktjRlhWNVBqSXJxaF81QlpvUzJMUTRDbkZvMHh0b29rSGk2dmV1ZTNJdGVIVkFqaWtjUENqWjU5Vk9FUjRZcnVSRm1n?oc=5\" target=\"_blank\">LOS ANGELES 2028: L.A. Mayor Bass proposing rule change to allow more Airbnb rentals in 2028; motions on LA28 purchases, reimbursements headed to Council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Sports Examiner</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
     }
