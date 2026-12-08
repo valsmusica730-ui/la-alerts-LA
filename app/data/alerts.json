@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:08:45.651384+00:00",
+  "generated_at": "2026-12-08T11:26:56.557254+00:00",
   "total": 500,
   "alerts": [
     {
@@ -291,6 +291,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBKbmo1ZkJzdEt3ZzNiZEdFamVwR3JxQnNyUTg1S245ZHVhakxTT3VpSTZnR0tvaHJBV3JiQmdqZ3RsMTFoOUJEMmVTMWd6NWRqdnYxNjdEVFNXeTlNaWtqTWVLQzY2TXY5aFItOVphM05oN2VBU0E?oc=5\" target=\"_blank\">Ruling: California cities risk a price to pay to delay housing permits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HousingWire</font>",
       "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
       "category": "legal"
+    },
+    {
+      "id": "cc68f7fc138ac4ee",
+      "title": "News Flash Archive - Changes to the Los Angeles County COVID-19 Temporary Eviction Moratorium - City of Malibu, CA",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90X2dHaHJWbjJYWHhFMTYzcWo4MzUwRWh5cThDRWpJREFDY0pfV3ZXQkNZRTF0Y182cGpEbFdLYU9KS25MajlyRmFCSjJIR0JwdXBaNHBRZ3I1NzBqWHlackxoSmJkcU03a2FaRQ?oc=5",
+      "source": "City of Malibu, CA",
+      "published": "Wed, 28 Oct 2020 05:55:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE90X2dHaHJWbjJYWHhFMTYzcWo4MzUwRWh5cThDRWpJREFDY0pfV3ZXQkNZRTF0Y182cGpEbFdLYU9KS25MajlyRmFCSjJIR0JwdXBaNHBRZ3I1NzBqWHlackxoSmJkcU03a2FaRQ?oc=5\" target=\"_blank\">News Flash Archive - Changes to the Los Angeles County COVID-19 Temporary Eviction Moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Malibu, CA</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
     },
     {
       "id": "3c5142b9aeac9261",
@@ -951,6 +961,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFjQmZNX3dVX2lNVEpHeHgyazRzMkZxZlhaRll0NVVFYW5yaGozcC1UbjZvSk96NzNpZXZOS1IyRmJnYnRub0FXRTZPTFhGR19DVlI2QlhtcmpyTGUzMWpaV1Rfb2VrNWNjYUdYMkJreFp0dmZ4ZWVEWmNNeFY5WTFBYzdQVmtl?oc=5\" target=\"_blank\">39 apartments approved at 10535 W. Missouri Ave. in West L.A.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "other"
+    },
+    {
+      "id": "e81981455bbe8c45",
+      "title": "City Council Clears Fast Track for Olympic Construction - westsidecurrent.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVpHMTYxYm5NcEpaejFyOWpzOTdGV3JpeVo0bFZXNzI1UlZxcVBxUkxva2NvQ1VzSGpfcUtFV0JfMUczYkZoNHExR3ByZm5yUW5CUjNWVXozdjhMamFaRjRmV3RtRGxzZkQwR3FWNXpqVlZiZE52Zk9nQXJDd0wzWUhRSGpDWmJ1d1RpVkNDUkVxeHZ0M1Jhdjc0V0F0YXBLX3VLVzIxSWtUeWpwcExTS3EzeGNOMEp1Ml9xNHZtdFRaVzFYd3FOYXhLN3dvX2FudkFyU1B2RlRVdw?oc=5",
+      "source": "westsidecurrent.com",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVpHMTYxYm5NcEpaejFyOWpzOTdGV3JpeVo0bFZXNzI1UlZxcVBxUkxva2NvQ1VzSGpfcUtFV0JfMUczYkZoNHExR3ByZm5yUW5CUjNWVXozdjhMamFaRjRmV3RtRGxzZkQwR3FWNXpqVlZiZE52Zk9nQXJDd0wzWUhRSGpDWmJ1d1RpVkNDUkVxeHZ0M1Jhdjc0V0F0YXBLX3VLVzIxSWtUeWpwcExTS3EzeGNOMEp1Ml9xNHZtdFRaVzFYd3FOYXhLN3dvX2FudkFyU1B2RlRVdw?oc=5\" target=\"_blank\">City Council Clears Fast Track for Olympic Construction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
     },
     {
       "id": "2e6a08df5efef7e9",
@@ -1871,6 +1891,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3c5ZThuWlZUOGVFakx4TEFWTTk2ZGFDaS16d3BnMDlvQkVpams1Z0IxcXhjeXZaNzJIU0dydVlNQjlNaTEzbUhvNldsU1lSVmJHQU96eFNYUWJTQ0tyd1FvREpMeS1jbVlBMVlZcGVqWl9JYmZaRmtzaXp6Z2NobDllR3JuTGxYaVJhM3dBOG9vZW9nREZoU19rc0Rmb2lqLTdzUXJCTUR5SUJKNnV3SGVhQWVuQQ?oc=5\" target=\"_blank\">Supreme Court Considers Landlord Appeal That Could Overturn Tenant Protections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shelterforce</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "legal"
+    },
+    {
+      "id": "ab51cf49dfcfe353",
+      "title": "SB 10 fails, so density advocates try new measure | California Focus - Chico Enterprise-Record",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV01HWUQ1aWM1ampSYVFRVFRsVUh3elZsdXdTaUNCYk5UUWVhVnBnSTFmeVczRzJJZVZLS0RnR1ZianhoU3Q2ZF9lRmM0UjU5dWpLMnR6R3VGUnRqOGY0X09DMjE4RW5oR1NDclBHOWNOdVR3emJSWWd0OTY2cVV0YTNSV2hCQjFrTWZfbDNqSjl6VUhjR3Jyeml4T1pYUElqQS13?oc=5",
+      "source": "Chico Enterprise-Record",
+      "published": "Wed, 07 May 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPV01HWUQ1aWM1ampSYVFRVFRsVUh3elZsdXdTaUNCYk5UUWVhVnBnSTFmeVczRzJJZVZLS0RnR1ZianhoU3Q2ZF9lRmM0UjU5dWpLMnR6R3VGUnRqOGY0X09DMjE4RW5oR1NDclBHOWNOdVR3emJSWWd0OTY2cVV0YTNSV2hCQjFrTWZfbDNqSjl6VUhjR3Jyeml4T1pYUElqQS13?oc=5\" target=\"_blank\">SB 10 fails, so density advocates try new measure | California Focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chico Enterprise-Record</font>",
+      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
+      "category": "zoning"
     },
     {
       "id": "daf1fc41fce15517",
@@ -4970,36 +5000,6 @@
       "published": "Thu, 30 Apr 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxOVjZhQzVqWlhadW5EM0tJb2RQWExtRHV6cXlFaDFaaENvRHlBWkoxVTdXRmJJQXFqYlVOaWxGb0l1Zm1UOF9zZ0JVbi1FMXpqdWNrcTY3YTB3RnM1bHNYY1ZnUTR1bEZ1Z29EdVJ6WThOd0JQYmVUb2Ryd1NTeUJUbUdhN2VkSkZILWFUQTd0bG5ZTTkzT2Y2M3pvajdTN0dCZ0N5LXlVeklad3NhUXEzeW83bHpOWGcwTmtMTkJNOXdUUkhKM3ltX3htTTJ6dktjRlhWNVBqSXJxaF81QlpvUzJMUTRDbkZvMHh0b29rSGk2dmV1ZTNJdGVIVkFqaWtjUENqWjU5Vk9FUjRZcnVSRm1n?oc=5\" target=\"_blank\">LOS ANGELES 2028: L.A. Mayor Bass proposing rule change to allow more Airbnb rentals in 2028; motions on LA28 purchases, reimbursements headed to Council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Sports Examiner</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
-    },
-    {
-      "id": "9bc23a1997f71cba",
-      "title": "A Year Into New Law to Protect L.A. Renters, City Has Taken Zero Landlords to Court - L.A. Taco",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zeHNZYnQ1Y1M2czZCMkpIM3ljYTRWTTB0bmJpc0NBYkc1RjJZeWJ1dzNmemhMWU1ELTBhSGQyZG1oUk9ObmpGUzRiVVdqVHp1Y1pvUFZYSm9KbUdvR2Jnd211bVNfMWxobnduWlNpYw?oc=5",
-      "source": "L.A. Taco",
-      "published": "Thu, 29 Sep 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8zeHNZYnQ1Y1M2czZCMkpIM3ljYTRWTTB0bmJpc0NBYkc1RjJZeWJ1dzNmemhMWU1ELTBhSGQyZG1oUk9ObmpGUzRiVVdqVHp1Y1pvUFZYSm9KbUdvR2Jnd211bVNfMWxobnduWlNpYw?oc=5\" target=\"_blank\">A Year Into New Law to Protect L.A. Renters, City Has Taken Zero Landlords to Court</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L.A. Taco</font>",
-      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
-      "category": "legal"
-    },
-    {
-      "id": "d864c08bea36f656",
-      "title": "‘I don’t have anywhere else to live’: Tenants displaced as city approves Boyle Heights project after gentrification battle - LA Local",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0FsWDdUVl9FTnhlSjFHd2QtVEtLelVnNTh5V1k0R2E1bG9oMUJwdTMtc2dRZzBVMmNMek9uVHdCUk84a3A3eVVwdTFuV3N4ZXp1RVhjY0RUUGdJQ0hEUTdua1E3Z0pjMTBkQ3ozVThMU0V0VmFtY0JCMjVNZTI1UGFPSzdjcklyUUhRSmtNWDlOa2JfT1BxSERoNjVDVVJCWXFIUjdRaUthWkZUZ2xfTTNGY1hvMVdP?oc=5",
-      "source": "LA Local",
-      "published": "Thu, 29 May 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0FsWDdUVl9FTnhlSjFHd2QtVEtLelVnNTh5V1k0R2E1bG9oMUJwdTMtc2dRZzBVMmNMek9uVHdCUk84a3A3eVVwdTFuV3N4ZXp1RVhjY0RUUGdJQ0hEUTdua1E3Z0pjMTBkQ3ozVThMU0V0VmFtY0JCMjVNZTI1UGFPSzdjcklyUUhRSmtNWDlOa2JfT1BxSERoNjVDVVJCWXFIUjdRaUthWkZUZ2xfTTNGY1hvMVdP?oc=5\" target=\"_blank\">‘I don’t have anywhere else to live’: Tenants displaced as city approves Boyle Heights project after gentrification battle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA Local</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "other"
-    },
-    {
-      "id": "f21dbef6ae6b68f2",
-      "title": "LA City Council must backtrack on San Fernando Valley housing development rejections - The Real Deal",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ25TZFpiSnZOaXFmblZxODFpSTFsQ0dSdlZVcVY1eUtNOHRBUW0yV2lFUWtfT0ZPalZDTk1EdzVBUlh6UFNjemliX0x2OTAwRl9CVUFSMDlkRzVJbUVYcmR6NEVqWjNTTUQtNkV3dlR2NFA0SzVIQUFEYUtWb2RubmJWUjlmVkd2NE5ydnVNR0Z0N2RjUHpfd2FIQVVZdjA?oc=5",
-      "source": "The Real Deal",
-      "published": "Thu, 29 May 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ25TZFpiSnZOaXFmblZxODFpSTFsQ0dSdlZVcVY1eUtNOHRBUW0yV2lFUWtfT0ZPalZDTk1EdzVBUlh6UFNjemliX0x2OTAwRl9CVUFSMDlkRzVJbUVYcmR6NEVqWjNTTUQtNkV3dlR2NFA0SzVIQUFEYUtWb2RubmJWUjlmVkd2NE5ydnVNR0Z0N2RjUHpfd2FIQVVZdjA?oc=5\" target=\"_blank\">LA City Council must backtrack on San Fernando Valley housing development rejections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
-      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "policy"
     }
   ]
