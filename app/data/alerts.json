@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:44:07.354948+00:00",
+  "generated_at": "2026-12-09T07:17:18.455019+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4303,6 +4303,16 @@
       "category": "tax"
     },
     {
+      "id": "b6611b5c2ee2dd9d",
+      "title": "New apartment and retail complex approved for busy Monterey Park intersection - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1Ryc2w4cmhCbnJiY015N29uUzB1MHRlSjZSRWhGeS1nWDViOHVBQUd4QThyWWF5TjRSNnpNaU12eC0xSXpZbm1ZU2kzVEk1aW56RDlFT3JodW0yUnBDT0VaUlluQnoxMkpFRS1SLXY0a2gtVUtxV3FTa2RYLUN2eW5wbTl1OHctTWI2c3pkNWxNdmNfWFhaRHU2RkM?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Tue, 08 Dec 2026 20:11:15 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1Ryc2w4cmhCbnJiY015N29uUzB1MHRlSjZSRWhGeS1nWDViOHVBQUd4QThyWWF5TjRSNnpNaU12eC0xSXpZbm1ZU2kzVEk1aW56RDlFT3JodW0yUnBDT0VaUlluQnoxMkpFRS1SLXY0a2gtVUtxV3FTa2RYLUN2eW5wbTl1OHctTWI2c3pkNWxNdmNfWFhaRHU2RkM?oc=5\" target=\"_blank\">New apartment and retail complex approved for busy Monterey Park intersection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
       "id": "05424c88e0b88abe",
       "title": "Senator Wiener Reintroduces Key Housing Legislation – SB 10 – to Provide Cities with a Powerful New Tool to Build More Housing in Non-Sprawl Areas - Senator Scott Wiener (.gov)",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2JCUG9mMjJ6UEtqbTZrMFhDNnQ1WkFWUU45V2E5VmRIWGR4Y2l3NDZPM0RSeENzRFJDWU1RaFVuLWoyOE9veFZxdnNfdWJCN0tfaS1nOHdDeXpWYy1nalRKLUF4Q0FTa0h4enUzS0Z3WHFZVlA5eVZRcmFIakZ2c2U4UWJoNkZoX21vNm9NOXFyQ3ZFcE9JRU9abVNROW9ybEliMG5kbWY4Ui1MWWM1TzZfVzR4ZlRkLTFOUlpDSQ?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "Secret Los Angeles",
       "published": "Thu, 30 Apr 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONGhSdElqdDkxNmkzT0ZXVnptQUNDQzFfeWNmb2xtaUszdmpUQUkzTk1YVmc1VnpncU1rWXlYYThhc3Jfakpsb2NsRmJNSDZtZkMzM0JQWEdTRGFZT0dUZFZqcVozdVBINHdZa3RMd2NWYlFVWHRhYTZIYmJMV29RMkdzNi1RVGlxVW1ZcQ?oc=5\" target=\"_blank\">L.A. Could Lift Its Strict Airbnb Ban For Second Home Short-Term Rentals To Prepare For The 2028 Olympics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Secret Los Angeles</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
-    },
-    {
-      "id": "25bc8c78bd993a30",
-      "title": "Short-Term Rental Compliance: NYC vs CA & EU Regs in 2026 - RSU by PriceLabs",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWk5kN0hXa3ZJOWVvLUQ4U0x4UTNVdEI1VkxwMXVrMnZTaHV0bDdpZVU1S0dNbTh3X0Z5YktubWhlQ0FzcmFyVldPdm0xTExjNTJUSWZhdUIwaHBNdGdTV0NSMnF6NG1Wb2hEZUc5N3lqR1A5alIxWGRnQUk2RlI3TmtoNA?oc=5",
-      "source": "RSU by PriceLabs",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOWk5kN0hXa3ZJOWVvLUQ4U0x4UTNVdEI1VkxwMXVrMnZTaHV0bDdpZVU1S0dNbTh3X0Z5YktubWhlQ0FzcmFyVldPdm0xTExjNTJUSWZhdUIwaHBNdGdTV0NSMnF6NG1Wb2hEZUc5N3lqR1A5alIxWGRnQUk2RlI3TmtoNA?oc=5\" target=\"_blank\">Short-Term Rental Compliance: NYC vs CA & EU Regs in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RSU by PriceLabs</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
     }
