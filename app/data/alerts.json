@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:17:18.455019+00:00",
+  "generated_at": "2026-12-09T22:53:18.264611+00:00",
   "total": 500,
   "alerts": [
     {
@@ -739,6 +739,16 @@
       "source": "FOX 11 Los Angeles",
       "published": "Wed, 22 Jul 2020 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUJCc2JhZlhLVmJRZXRyMW1LRjJlZU5BUTJEUDg1VGN1eTdIQnVEUXEtbTljUmRwa1djeVBsY2E5a0VWVS1HbnpOSXNRcVB5b3RqT0Z1Mi1WamtwdEpLMEhEQzRjM1dtajJMeUdLSF9WNmR0eHVNMHN6OExwSFpPbEhVNEpKUDNncDVqX2FhUE9IM05wcFlYUmVNUQ?oc=5\" target=\"_blank\">Some LA renters accused of abusing eviction moratorium amid pandemic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
+      "id": "7dc654efc9697e9d",
+      "title": "Some LA renters accused of abusing eviction moratorium amid pandemic - FOX 11 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUJCc2JhZlhLVmJRZXRyMW1LRjJlZU5BUTJEUDg1VGN1eTdIQnVEUXEtbTljUmRwa1djeVBsY2E5a0VWVS1HbnpOSXNRcVB5b3RqT0Z1Mi1WamtwdEpLMEhEQzRjM1dtajJMeUdLSF9WNmR0eHVNMHN6OExwSFpPbEhVNEpKUDNncDVqX2FhUE9IM05wcFlYUmVNUdIBoAFBVV95cUxOLUFPdk1KS2U0TmtMcGN3N19ZdFUyelNyZ242Z1RyenBObVktS3VMVnhfYmtyZlRWZmJrNXdSNVdBZHhyT3hrYjhNcnZDczdObHQzbng2NzJCZlR2ZDNqVkRELTlhNk5TMjhhMkp1MlVoTW91UmZlUkNpTEhGRWpQRFN2VHBSS1BvdXM0LWhsOEhweUtaZWEySS1HZHl5bzJw?oc=5",
+      "source": "FOX 11 Los Angeles",
+      "published": "Wed, 22 Jul 2020 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUJCc2JhZlhLVmJRZXRyMW1LRjJlZU5BUTJEUDg1VGN1eTdIQnVEUXEtbTljUmRwa1djeVBsY2E5a0VWVS1HbnpOSXNRcVB5b3RqT0Z1Mi1WamtwdEpLMEhEQzRjM1dtajJMeUdLSF9WNmR0eHVNMHN6OExwSFpPbEhVNEpKUDNncDVqX2FhUE9IM05wcFlYUmVNUdIBoAFBVV95cUxOLUFPdk1KS2U0TmtMcGN3N19ZdFUyelNyZ242Z1RyenBObVktS3VMVnhfYmtyZlRWZmJrNXdSNVdBZHhyT3hrYjhNcnZDczdObHQzbng2NzJCZlR2ZDNqVkRELTlhNk5TMjhhMkp1MlVoTW91UmZlUkNpTEhGRWpQRFN2VHBSS1BvdXM0LWhsOEhweUtaZWEySS1HZHl5bzJw?oc=5\" target=\"_blank\">Some LA renters accused of abusing eviction moratorium amid pandemic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
     },
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1czb3A0TTNHYVhLbkhpRmwwVUs1bl9rNzR2MVFLUENuOWNZdDN1SS1SbXhpU0JQQWN1aW1EZ05RQ2lWcEZubldFOFF6WmJGSkJlMGhIUjE4Qm9QNzBtMDNFTF9QVkZQSXF1WWRQMnc3dkZKTnl5cnVTYjFQSnlWQl9ULUVxOWhXc3duNUdicw?oc=5\" target=\"_blank\">Short-Term Rental Regulation News April 2026: LA, Santa Ana, Saratoga</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RSU by PriceLabs</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "rent"
-    },
-    {
-      "id": "380b4f81bc8834f5",
-      "title": "L.A. Could Lift Its Strict Airbnb Ban For Second Home Short-Term Rentals To Prepare For The 2028 Olympics - Secret Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGhSdElqdDkxNmkzT0ZXVnptQUNDQzFfeWNmb2xtaUszdmpUQUkzTk1YVmc1VnpncU1rWXlYYThhc3Jfakpsb2NsRmJNSDZtZkMzM0JQWEdTRGFZT0dUZFZqcVozdVBINHdZa3RMd2NWYlFVWHRhYTZIYmJMV29RMkdzNi1RVGlxVW1ZcQ?oc=5",
-      "source": "Secret Los Angeles",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONGhSdElqdDkxNmkzT0ZXVnptQUNDQzFfeWNmb2xtaUszdmpUQUkzTk1YVmc1VnpncU1rWXlYYThhc3Jfakpsb2NsRmJNSDZtZkMzM0JQWEdTRGFZT0dUZFZqcVozdVBINHdZa3RMd2NWYlFVWHRhYTZIYmJMV29RMkdzNi1RVGlxVW1ZcQ?oc=5\" target=\"_blank\">L.A. Could Lift Its Strict Airbnb Ban For Second Home Short-Term Rentals To Prepare For The 2028 Olympics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Secret Los Angeles</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
     }
   ]
 }
