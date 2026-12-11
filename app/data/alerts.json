@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:59:45.434473+00:00",
+  "generated_at": "2026-12-11T20:32:04.612922+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4373,6 +4373,16 @@
       "category": "rent"
     },
     {
+      "id": "495b23a3bf2e97d8",
+      "title": "City approves new fee to enforce tenant protections - 2 Urban Girls",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYURMQi1yekpVQ3RHLTZqREVzRjlZb2NwbEp6bm1jNkxnTklxS1ZNSnZTOURQbWttQS1jM0FPSkduY2IzRzJOMWJIbXRUZ0xlZ0NCaDBPZF9xWmFuZnJwVmNNWDl2SkxJejMyd3pCZmc5QUxzR1R5RFEwOGN2dG84YmxpVWNVaE1LVjRRZg?oc=5",
+      "source": "2 Urban Girls",
+      "published": "Tue, 07 Jan 2025 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNYURMQi1yekpVQ3RHLTZqREVzRjlZb2NwbEp6bm1jNkxnTklxS1ZNSnZTOURQbWttQS1jM0FPSkduY2IzRzJOMWJIbXRUZ0xlZ0NCaDBPZF9xWmFuZnJwVmNNWDl2SkxJejMyd3pCZmc5QUxzR1R5RFEwOGN2dG84YmxpVWNVaE1LVjRRZg?oc=5\" target=\"_blank\">City approves new fee to enforce tenant protections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">2 Urban Girls</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
       "id": "7ecd615725d7a8a2",
       "title": "What to know about L.A.’s new tenant protection laws - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUYtdlQ0MkRyeGloZ2xHaDI0QjhXRDR5MzZtQW1qbllqN0NOR00wVkFDSFdENHVNOUUzbFprUTVMUXVqUlp4bkFkYlpycVBWNGwwd3U5bHVsdzE5WVVDQ0d6emdtRmhCUXJaM0hXYTlTM19KOUtScFZ4dmZUdjZybzV5U3h3TGtuVFF2X1F3VXdnT3BLOTdMODdvRlU2aUpUekFSMU9B?oc=5",
@@ -4990,16 +5000,6 @@
       "published": "Thu, 30 Apr 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWNKRi1iMkRGbVo0THk1ZF9panlCaW1FeVBNNUg0cFplOTVXQ2RUeEQwcWJudzl5dmZhQjVCdVNON01tSFFEWDJjdFlJN0EyT1pETXJDZGJUd21zQTFocFMySndIc2RfWm9IZ3ZYMkJRdlAwMTFkc0w5cFMxbFRkTFMtSGFpQ3g4RW14bkRSTkVETjdBX1oyRzlMaTczUWNt?oc=5\" target=\"_blank\">Letters to the Editor: L.A.’s rent control policies were already fair before the new cap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "rent"
-    },
-    {
-      "id": "a72b84953f1f3016",
-      "title": "Short-Term Rental Regulation News April 2026: LA, Santa Ana, Saratoga - RSU by PriceLabs",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1czb3A0TTNHYVhLbkhpRmwwVUs1bl9rNzR2MVFLUENuOWNZdDN1SS1SbXhpU0JQQWN1aW1EZ05RQ2lWcEZubldFOFF6WmJGSkJlMGhIUjE4Qm9QNzBtMDNFTF9QVkZQSXF1WWRQMnc3dkZKTnl5cnVTYjFQSnlWQl9ULUVxOWhXc3duNUdicw?oc=5",
-      "source": "RSU by PriceLabs",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1czb3A0TTNHYVhLbkhpRmwwVUs1bl9rNzR2MVFLUENuOWNZdDN1SS1SbXhpU0JQQWN1aW1EZ05RQ2lWcEZubldFOFF6WmJGSkJlMGhIUjE4Qm9QNzBtMDNFTF9QVkZQSXF1WWRQMnc3dkZKTnl5cnVTYjFQSnlWQl9ULUVxOWhXc3duNUdicw?oc=5\" target=\"_blank\">Short-Term Rental Regulation News April 2026: LA, Santa Ana, Saratoga</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RSU by PriceLabs</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "rent"
     }
   ]
