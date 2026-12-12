@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:32:04.612922+00:00",
+  "generated_at": "2026-12-12T10:50:03.167688+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3153,6 +3153,16 @@
       "category": "policy"
     },
     {
+      "id": "29ac696602031f8a",
+      "title": "Judge rules in favor of CAA, overturns L.A. County’s 30-day eviction notice requirement - The California Apartment Association",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjZSUVh3UWd5WEl5U05vaVN3aUhEanZXa05sc1otX0ppVmxETC1QYmlDR1lvejJZcVJCdjVrMFJlNG55aWFscFlxODl4T05taUJuUlQ4LXZEWDBBaHVoMkhkRk9LTjVLS2Z4RF9FTzBOZ3NpM1JLT2daQlYwZU42OXZfUUF6bjNfTGxQSlJqNEM3X2Q0U2YwUjFIcXp1VVk0UDIxeUhmUQ?oc=5",
+      "source": "The California Apartment Association",
+      "published": "Tue, 23 Jan 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjZSUVh3UWd5WEl5U05vaVN3aUhEanZXa05sc1otX0ppVmxETC1QYmlDR1lvejJZcVJCdjVrMFJlNG55aWFscFlxODl4T05taUJuUlQ4LXZEWDBBaHVoMkhkRk9LTjVLS2Z4RF9FTzBOZ3NpM1JLT2daQlYwZU42OXZfUUF6bjNfTGxQSlJqNEM3X2Q0U2YwUjFIcXp1VVk0UDIxeUhmUQ?oc=5\" target=\"_blank\">Judge rules in favor of CAA, overturns L.A. County’s 30-day eviction notice requirement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The California Apartment Association</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "legal"
+    },
+    {
       "id": "6c02a55e08f5619f",
       "title": "LA mayor signs rent stabilization ordinance, capping hikes at 4% - NBC Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV9kR1R0MzliY0dsbS1pSnFTblRGY1M5dnAwYmxYaXRGV0NPbTQ4Y0dTVWg4ckRKWURHLVpaWkM3V2tqZ0QzcEdxYW8xcWlhWU5wUEhGNTFkMERKN0hJdXV6aTR0SXJLUExMNmMyVV9ETEhobGQxSWxtQW5QVFVvV0ZYaGVJV2JfRVRVa1o5ZXlzNTRfZjNsdUdQREllVl9ldFJjeUdZZEh6QkxvdzhwYUt30gG6AUFVX3lxTE1hSUQwMXRtdVN4MDYxX2JnSERHMC00OU1mb1dEekRhbE81UFZDMXZKU0tPcW02VUd2UnhMU0hpcjYwcTllZGd1b2MtZEJvUnZqeEV6cU9QUkRCbDJQVUU0LWx5Z2M5dnRubFZfbG9pcGZlTHlmaTlJQU1vRGt2ZHFBN2RGcW9NZjI1VjRJZGhHQ0NRUnVSM0Noc2pveXIwanMxVWtTM0Y3ZVlWa2txQVV1d3lzWnVNc3NKZw?oc=5",
@@ -4990,16 +5000,6 @@
       "published": "Thu, 30 Jan 2025 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjA3cS0xcnEwV08xUk4wYzl1Nkh5alNUVkpHRXpHOG93YVd5b1lTQXhYYnBHc0w1ZmktOUQtLW1yR01WQ2FfY09wbWk0Mll6MkVTcFpMQXM1cjh6cU5PbHNmVU1zbEpBM2dfcUJWOGtEX0ozRGlKNDFjZ1dMRE9kOXBUWmhHZ1MyX3ZMa0YxNmJIbnAzd1lqRkZ6QWNyNDlrSGhsVEZrV0k4eEFUcnRSVW5n?oc=5\" target=\"_blank\">LA City Council Punts On Postfire Eviction Pause, Rent Freeze</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bisnow</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "c13b72c66ded0a38",
-      "title": "Letters to the Editor: L.A.’s rent control policies were already fair before the new cap - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWNKRi1iMkRGbVo0THk1ZF9panlCaW1FeVBNNUg0cFplOTVXQ2RUeEQwcWJudzl5dmZhQjVCdVNON01tSFFEWDJjdFlJN0EyT1pETXJDZGJUd21zQTFocFMySndIc2RfWm9IZ3ZYMkJRdlAwMTFkc0w5cFMxbFRkTFMtSGFpQ3g4RW14bkRSTkVETjdBX1oyRzlMaTczUWNt?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWNKRi1iMkRGbVo0THk1ZF9panlCaW1FeVBNNUg0cFplOTVXQ2RUeEQwcWJudzl5dmZhQjVCdVNON01tSFFEWDJjdFlJN0EyT1pETXJDZGJUd21zQTFocFMySndIc2RfWm9IZ3ZYMkJRdlAwMTFkc0w5cFMxbFRkTFMtSGFpQ3g4RW14bkRSTkVETjdBX1oyRzlMaTczUWNt?oc=5\" target=\"_blank\">Letters to the Editor: L.A.’s rent control policies were already fair before the new cap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "rent"
     }
   ]
