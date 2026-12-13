@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:50:03.167688+00:00",
+  "generated_at": "2026-12-13T02:27:48.848398+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4093,6 +4093,16 @@
       "category": "other"
     },
     {
+      "id": "0e553f4864bdbaaa",
+      "title": "Election update: Mazariegos chips away at Jose Ugarte’s lead in LA council D9 - Los Angeles Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjZVY3piRVloYkY3aDcxZ0xKQ3ZpUFpxZmIxaTgwb05YTG1FQnJoMFJPT0lNaGdEN3Qwd1RwQmhCYmNKRU83eUtCbEtIOTRGeTJjSElVSTNqSFlQd0ZZX1ZyV0FqeWJ6ZmU5M1VqSHhTMEFPMl9pWGZsZ1RXQTFrYmR4amZvR3BoY0F5aW9TVkpCMlU2YzBqN3E2U1lKcU8yXzRXQzdqWkxBOU14amJTUk5aZG5CVnc1WmdYaDB1MHg1Q0xZUjdGT0NB?oc=5",
+      "source": "Los Angeles Daily News",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjZVY3piRVloYkY3aDcxZ0xKQ3ZpUFpxZmIxaTgwb05YTG1FQnJoMFJPT0lNaGdEN3Qwd1RwQmhCYmNKRU83eUtCbEtIOTRGeTJjSElVSTNqSFlQd0ZZX1ZyV0FqeWJ6ZmU5M1VqSHhTMEFPMl9pWGZsZ1RXQTFrYmR4amZvR3BoY0F5aW9TVkpCMlU2YzBqN3E2U1lKcU8yXzRXQzdqWkxBOU14amJTUk5aZG5CVnc1WmdYaDB1MHg1Q0xZUjdGT0NB?oc=5\" target=\"_blank\">Election update: Mazariegos chips away at Jose Ugarte’s lead in LA council D9</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
       "id": "66ac284d61775c3c",
       "title": "LA City Council votes to award $107M tenant aid contract despite city attorney opposition - LAist",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FTS2N6S1c1bVBfT3dQcEtoR3pvRXhLS2FDdFpVVzEwY1E0ZU1jVU1FeGFEank4LXIwREpyV2lZOU9adzg5QzBxOERUblFVOXd5OTM0MlVNYUdsUzU4MnNETnJtNFdvcW42VGM2end3Y20xN0pRWDVobDJibnF2VnZmeXYxazVmcjBfZU8tNF9palFvTFVuUC1KdGNsUUlPN2EtN3hwV3VvaFUzSFdtX2JTYkJpWENGZkt3T0R4LTJ4Q2pWVXpTVTF0bVk?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUEN6YUV5QXNWdVhEOUFRcnlrMkRfMTdLMkgzRGtDNk02RUR3RGkxQUZPMWhHTjBtZUgtQ1BFeGdobU1Nd0xVM05XTy1GTG9RVUMzODFMR0hhRXhkMkU2blU0YUREaVV0cHIwdEgtRlNJVWowTklqVWoxa3p0Umc?oc=5\" target=\"_blank\">As heat intensifies, here’s what to know about LA’s future AC requirements for apartments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA Public Press</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "other"
-    },
-    {
-      "id": "7c803c3d3da88d75",
-      "title": "LA City Council Punts On Postfire Eviction Pause, Rent Freeze - Bisnow",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjA3cS0xcnEwV08xUk4wYzl1Nkh5alNUVkpHRXpHOG93YVd5b1lTQXhYYnBHc0w1ZmktOUQtLW1yR01WQ2FfY09wbWk0Mll6MkVTcFpMQXM1cjh6cU5PbHNmVU1zbEpBM2dfcUJWOGtEX0ozRGlKNDFjZ1dMRE9kOXBUWmhHZ1MyX3ZMa0YxNmJIbnAzd1lqRkZ6QWNyNDlrSGhsVEZrV0k4eEFUcnRSVW5n?oc=5",
-      "source": "Bisnow",
-      "published": "Thu, 30 Jan 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjA3cS0xcnEwV08xUk4wYzl1Nkh5alNUVkpHRXpHOG93YVd5b1lTQXhYYnBHc0w1ZmktOUQtLW1yR01WQ2FfY09wbWk0Mll6MkVTcFpMQXM1cjh6cU5PbHNmVU1zbEpBM2dfcUJWOGtEX0ozRGlKNDFjZ1dMRE9kOXBUWmhHZ1MyX3ZMa0YxNmJIbnAzd1lqRkZ6QWNyNDlrSGhsVEZrV0k4eEFUcnRSVW5n?oc=5\" target=\"_blank\">LA City Council Punts On Postfire Eviction Pause, Rent Freeze</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bisnow</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
     }
   ]
 }
