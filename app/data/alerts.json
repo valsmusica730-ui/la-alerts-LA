@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:27:48.848398+00:00",
+  "generated_at": "2026-12-13T16:48:55.040797+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1683,6 +1683,16 @@
       "category": "rent"
     },
     {
+      "id": "6d67c56b1dd8112e",
+      "title": "Real estate developer sues city of LA for $100 million over eviction moratorium - Daily Mail",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1hxblhDeHFjQ2txTVY2T1draGtLMlRtLVRnVW95ZjBGZElwNzRXZmFyMThmc1A3dF9vQjFvakF0bktYR0lDcEVJbzZJTEpXaWZaWUJWbnM1MzN0NXgxS0dWSHlHdHpFSHhGd2ZadnE3MGlUa29Qb1BocVJRZlFIT2ZIRjhMSG50akh4d2oxZENsTU1Td2daYXpyc0JJUWZEZndCQXI3REE0OHN4WDQ4UXVBdE1lUmplRkE?oc=5",
+      "source": "Daily Mail",
+      "published": "Wed, 11 Aug 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1hxblhDeHFjQ2txTVY2T1draGtLMlRtLVRnVW95ZjBGZElwNzRXZmFyMThmc1A3dF9vQjFvakF0bktYR0lDcEVJbzZJTEpXaWZaWUJWbnM1MzN0NXgxS0dWSHlHdHpFSHhGd2ZadnE3MGlUa29Qb1BocVJRZlFIT2ZIRjhMSG50akh4d2oxZENsTU1Td2daYXpyc0JJUWZEZndCQXI3REE0OHN4WDQ4UXVBdE1lUmplRkE?oc=5\" target=\"_blank\">Real estate developer sues city of LA for $100 million over eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Mail</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
       "id": "e040e43408808708",
       "title": "Federal judge scraps landlord lawsuit over Oakland, Alameda County eviction bans - The Oaklandside",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDJybkREMkg3RWJPeXh0NjJUaDh6bDE4ZXBidDB1MWpTR0ZURFBteEJubzlYUmhwMDhiVE5FR3hkVC1PRHNyczBzVGtISmplUmFBT1o1aXF4YllXQkdUTE5MdkFldDFkaUxZOGRtU0E5NmlfekFRdUtMUUZhdGpib09WMi0xb3piRmdhSmNUSjJ3T3Z6cE1Zd3BlMmVqbEU?oc=5",
@@ -1811,6 +1821,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxORjM5ZDdQR2diUkloWDI1SDMwZ1BsV0ltWmxDZUhSdHJqZk4zbEk1LXUwWGVLT2FIRExKbkg2Q3gzby1jaE8wQmhuZUJDbWxBemF0RjVRUnZseWJUSEY0NXBKLUpTa05BZU1kTDNYV2xMRXVhSXFkcWQxcWJSWWtaT0JfYkhuTGpxUFlWZkVUNkxqSVJaLTZkODB6RkVGcmtKTldmczV4bEIzSEpOT241djh6bUwzQWJpNXlINFpCWkdHZXlvLUgxS203Q2dOOXM?oc=5\" target=\"_blank\">Huntington Beach Planning Commission approves permits for new PCH homes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
+    },
+    {
+      "id": "98b9b7363962d7c5",
+      "title": "Berkeley’s new City Council majority is progressive — with a YIMBY bent - Berkeleyside",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGdNd0Z0d21IUVhHU3c2Y0pXTEQwcnIzUVphXzUzdElEM1Bza0tIZDVqcENmeVpMZlAxRVhEbkVtaVdIRmZ1OF9OTFEyRGNqMDdkak9nTUp5dVp4dWs1Ui1PZVBtLS1XRkhVQVZsMzVxdnNHS2FEZzFSVWxzZkRJeHVXS05wUVR6LU00X3pMYllWak0?oc=5",
+      "source": "Berkeleyside",
+      "published": "Wed, 09 Dec 2026 21:29:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGdNd0Z0d21IUVhHU3c2Y0pXTEQwcnIzUVphXzUzdElEM1Bza0tIZDVqcENmeVpMZlAxRVhEbkVtaVdIRmZ1OF9OTFEyRGNqMDdkak9nTUp5dVp4dWs1Ui1PZVBtLS1XRkhVQVZsMzVxdnNHS2FEZzFSVWxzZkRJeHVXS05wUVR6LU00X3pMYllWak0?oc=5\" target=\"_blank\">Berkeley’s new City Council majority is progressive — with a YIMBY bent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Berkeleyside</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
     },
     {
       "id": "44d9f4b4d9da8aaa",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVpncXM2c0ZkM2lXcGR1QkdqNmRZMFdjUjRkNktObGdjMVVIOFJFcHh5MHo2M2pmNW16emRCUXZIR1BpTFktb2VsVGpiZGN6T2NtVnFKeTdlclZBSFFYdkhFZ2JVc0dFRlYwb0M2RVZ1TEtldXRYNlJ3dDlZcVF3b29qOVRyaHFzSng2SXYtX24wb1FhQlJOZnBCdFB4LVNscW9FWWd6X1g0Sm0yOFZ3MXRKdTQ1Yk9XWEVHcEFlOFg2TFdxWFBlbUZ0T2czU1BSZlNQVw?oc=5\" target=\"_blank\">Huntington Beach Planning Commission green-lights Edinger townhome development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
-    },
-    {
-      "id": "d795a1ee9d330772",
-      "title": "California’s eviction moratorium to lift at midnight, despite rent relief concerns - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWRoN1l5WWZ0OUFvS0lLbWRpYkREUDR1LXYxUy05MWlZYnNoYm0yOVpPNUxvRUZhLUxuWHdOQUZtZVRnWUxsN2pzTEw5WWJDNTBIVEZwY1FVTGVhN1I2aDNXWTNKUXNKcGdVTnVZREFrNVRXMUNaMFFpcXdETVhTTE1zRlhxZW9LMUUwcTFWd0ZDQV91RXNzZUVDN01FQnNKU2dpTU1yd1lySWk2TVh1VUNQWEtQeDA3Unc?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Thu, 30 Jun 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWRoN1l5WWZ0OUFvS0lLbWRpYkREUDR1LXYxUy05MWlZYnNoYm0yOVpPNUxvRUZhLUxuWHdOQUZtZVRnWUxsN2pzTEw5WWJDNTBIVEZwY1FVTGVhN1I2aDNXWTNKUXNKcGdVTnVZREFrNVRXMUNaMFFpcXdETVhTTE1zRlhxZW9LMUUwcTFWd0ZDQV91RXNzZUVDN01FQnNKU2dpTU1yd1lySWk2TVh1VUNQWEtQeDA3Unc?oc=5\" target=\"_blank\">California’s eviction moratorium to lift at midnight, despite rent relief concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "5c57ea7b692a1769",
-      "title": "As heat intensifies, here’s what to know about LA’s future AC requirements for apartments - LA Public Press",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUEN6YUV5QXNWdVhEOUFRcnlrMkRfMTdLMkgzRGtDNk02RUR3RGkxQUZPMWhHTjBtZUgtQ1BFeGdobU1Nd0xVM05XTy1GTG9RVUMzODFMR0hhRXhkMkU2blU0YUREaVV0cHIwdEgtRlNJVWowTklqVWoxa3p0Umc?oc=5",
-      "source": "LA Public Press",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUEN6YUV5QXNWdVhEOUFRcnlrMkRfMTdLMkgzRGtDNk02RUR3RGkxQUZPMWhHTjBtZUgtQ1BFeGdobU1Nd0xVM05XTy1GTG9RVUMzODFMR0hhRXhkMkU2blU0YUREaVV0cHIwdEgtRlNJVWowTklqVWoxa3p0Umc?oc=5\" target=\"_blank\">As heat intensifies, here’s what to know about LA’s future AC requirements for apartments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA Public Press</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
     }
   ]
 }
