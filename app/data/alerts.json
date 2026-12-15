@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:57:58.125764+00:00",
+  "generated_at": "2026-12-15T22:34:58.963766+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1291,6 +1291,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDdkb2xfZFA4V1RMdTN2TGRydmtLYlU0YV9OWEg5N2NpZTd1UlFqREQ1V21XREljR2lvaFotQ0RYQ0N1ZTZveXlJSlIxczJ2WTB5WmxOTDI3OUQtS05YdGpBUjRHWDZXMlU0V0E1SDBfbmNtN1VZbExiZVV5RlM2ZlNRNk1hUlh3ZXBzM0FXb2JfdS1JaDNLeE9SSlV1bF8xUTlrcVV5eXoyaEYyeFkxMTlXbURVTVJIM0w4OHlkanFCWndnZGJXNnFyTlgwN0haeVVZTQ?oc=5\" target=\"_blank\">LA County Supervisors Advance Housing Ordinance Update, With Barger Amendment Preserving Existing Density Caps – Pasadena Now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">pasadenanow.com</font>",
       "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
       "category": "policy"
+    },
+    {
+      "id": "2ee945c5bdf4520d",
+      "title": "Hermosa won’t appeal court ruling overturning short term rental ban in its coastal zone - Easy Reader",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVJCWE1YcE5VMy11cnNmLS1KdVZ5a2FOUHI1VU9HcS1hSnJBaWs4b0dGYTQ1eGx5aXpSSkxROGNSSUJvbnFjY3UxTDVYX29xeDFWREI2YnVQaEhFTE9pMHREZFlCZHVCamFzbDVkcnY5Q0J6UGx5dUxLemE5bl92SVc1M1B5bGxaMHUyY2Z2bVVHOFhpaDJ0UUJBNzR2ci1TTko1S3ZaR0F6WV9lZk8tWXFUYw?oc=5",
+      "source": "Easy Reader",
+      "published": "Wed, 13 May 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVJCWE1YcE5VMy11cnNmLS1KdVZ5a2FOUHI1VU9HcS1hSnJBaWs4b0dGYTQ1eGx5aXpSSkxROGNSSUJvbnFjY3UxTDVYX29xeDFWREI2YnVQaEhFTE9pMHREZFlCZHVCamFzbDVkcnY5Q0J6UGx5dUxLemE5bl92SVc1M1B5bGxaMHUyY2Z2bVVHOFhpaDJ0UUJBNzR2ci1TTko1S3ZaR0F6WV9lZk8tWXFUYw?oc=5\" target=\"_blank\">Hermosa won’t appeal court ruling overturning short term rental ban in its coastal zone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Easy Reader</font>",
+      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
+      "category": "legal"
     },
     {
       "id": "a55b29b14aea3ddb",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHl6TS1LMVlDNk5MMU1BWG9fU0xMNERjMUFWeEpzREpaYjdOZWZoNVVJZThMR0V2aEZLQW9OUE9SVVBPSHBsLTdfQU1Sem1vanZjQ0FDOEdfVWhVeFRLSzB4ZVZzWjhNdzJGRTgzOFE2RjJDYjVaYjBQdDB4MlFLV3ZjTTVxd013eXo4RmcwTEFvNTlzM3djNGhCdzR2b3hMM2ZCNVowNWs2am1DUHY1bDZ2YjdtUms?oc=5\" target=\"_blank\">Proposed L.A. Ordinance Would Require Airbnb Hosts To Get Police Permission To Operate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reason Magazine</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
-    },
-    {
-      "id": "70e94ebf7c829ef0",
-      "title": "Huntington Beach Planning Commission green-lights Edinger townhome development - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVpncXM2c0ZkM2lXcGR1QkdqNmRZMFdjUjRkNktObGdjMVVIOFJFcHh5MHo2M2pmNW16emRCUXZIR1BpTFktb2VsVGpiZGN6T2NtVnFKeTdlclZBSFFYdkhFZ2JVc0dFRlYwb0M2RVZ1TEtldXRYNlJ3dDlZcVF3b29qOVRyaHFzSng2SXYtX24wb1FhQlJOZnBCdFB4LVNscW9FWWd6X1g0Sm0yOFZ3MXRKdTQ1Yk9XWEVHcEFlOFg2TFdxWFBlbUZ0T2czU1BSZlNQVw?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Thu, 30 Mar 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVpncXM2c0ZkM2lXcGR1QkdqNmRZMFdjUjRkNktObGdjMVVIOFJFcHh5MHo2M2pmNW16emRCUXZIR1BpTFktb2VsVGpiZGN6T2NtVnFKeTdlclZBSFFYdkhFZ2JVc0dFRlYwb0M2RVZ1TEtldXRYNlJ3dDlZcVF3b29qOVRyaHFzSng2SXYtX24wb1FhQlJOZnBCdFB4LVNscW9FWWd6X1g0Sm0yOFZ3MXRKdTQ1Yk9XWEVHcEFlOFg2TFdxWFBlbUZ0T2czU1BSZlNQVw?oc=5\" target=\"_blank\">Huntington Beach Planning Commission green-lights Edinger townhome development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "zoning"
     }
   ]
 }
