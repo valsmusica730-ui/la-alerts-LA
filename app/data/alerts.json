@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:34:58.963766+00:00",
+  "generated_at": "2026-12-16T10:00:37.337010+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1153,6 +1153,26 @@
       "category": "zoning"
     },
     {
+      "id": "df5a33a00586b14b",
+      "title": "LA Leaders Highlight Legal Challenge to HUD’s New Housing Rule - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWRLdDQxNWhnOTFROFhJWGZNWkN4bHpFNFB2S3BGMkpHNC1uN1RVOEFLQjZFSHlmYmt2VEF0WWNqREFxSmxOVWRRMTEtd2EybWRuX2pmYTBpcW5lRng1QmRTMDBJbDlGTXNvU3ljWUJsd1ZZYTIta3h5TWpMdS1rM2JKRkdjSk1EaUpNWGZPLVFBcmE5MnNzUkFVRHhmdXVD?oc=5",
+      "source": "MyNewsLA.com",
+      "published": "Wed, 16 Dec 2026 01:42:17 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWRLdDQxNWhnOTFROFhJWGZNWkN4bHpFNFB2S3BGMkpHNC1uN1RVOEFLQjZFSHlmYmt2VEF0WWNqREFxSmxOVWRRMTEtd2EybWRuX2pmYTBpcW5lRng1QmRTMDBJbDlGTXNvU3ljWUJsd1ZZYTIta3h5TWpMdS1rM2JKRkdjSk1EaUpNWGZPLVFBcmE5MnNzUkFVRHhmdXVD?oc=5\" target=\"_blank\">LA Leaders Highlight Legal Challenge to HUD’s New Housing Rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
+      "id": "d528fd3a1a09d521",
+      "title": "MAYOR RAMAN JOINS LOCAL LEADERS TO PROTECT MIXED-STATUS FAMILIES FROM PROPOSED FEDERAL HOUSING RESTRICTION - Forth.News",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cDdSSnNWcEpmeFNTdGhvdlgzaFM0c2ZQWW53eTRsUl94V0UwRUFlM2Z1NUh1RWFqZkRIaHROTTRoUy02X0RaNXBWYndDc1ZrNUFOU1Y2bDNBWUpUdzExMGRSazBGM296dVE?oc=5",
+      "source": "Forth.News",
+      "published": "Wed, 16 Dec 2026 01:15:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cDdSSnNWcEpmeFNTdGhvdlgzaFM0c2ZQWW53eTRsUl94V0UwRUFlM2Z1NUh1RWFqZkRIaHROTTRoUy02X0RaNXBWYndDc1ZrNUFOU1Y2bDNBWUpUdzExMGRSazBGM296dVE?oc=5\" target=\"_blank\">MAYOR RAMAN JOINS LOCAL LEADERS TO PROTECT MIXED-STATUS FAMILIES FROM PROPOSED FEDERAL HOUSING RESTRICTION</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forth.News</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
+    },
+    {
       "id": "9f3104f64103a568",
       "title": "3 Hurdles to Building Accessory Dwelling Units - National Association of Home Builders | NAHB",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fTHZKLTNiakMwX2h5Yzl6V0NLRWZTb2c2RW9EZ1RDRlliUW5uQzRrU0h3Tlc5ZEx5cVUybXItT2lTd096bUdOSHBjMWZYOEkzeTM2VXpBQk56QVBCYldnNDkySEVicnhHcmFOTXdMb3Nya1J1V0E?oc=5",
@@ -2301,6 +2321,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjhZUW96dkQ5RTc1MHpHYWZ4NDk1S1kzaWdTSld5ZTZhdEtYdzVOUlAtRUJRWk9iNWtZN3QyMVFXV3VYMm84c28yYVphaFdPbUZjblhOcmlKbmZ3alRoWlBKV0w3XzYyc09tZFhrWGJJdzJVb2YzbU5CVWFxVjdmYnZpRll5SWF6eENRckpncktIN2VyUkQtWC1PZEY5N3YwYWpSOUp3cGFRbnM?oc=5\" target=\"_blank\">City of LA aims to regulate all kinds of data centers via zoning code</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "zoning"
+    },
+    {
+      "id": "45be610d96f9c8e5",
+      "title": "City Takes Steps Toward Data Center Restrictions - westsidecurrent.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3Bjd3V3S2EwTzl2T1gycWk0LWg4QkRKeDRwY0s2eFJiYmpZbkJPMVNUX3FINkxYaWJwZ1pPQ29fT2Q2R3Z5TmoxbjNrM2NEamVIM29YcGVkSUJIOFFNUmlHQW5hdzVUallnSWNQUnhEQXlodnlmalh1QmpLb0FlbnlCek5EYmJBTmJqSWlHTmFkVmYxNDNSbDc3MUdVMXlOMWUzY2VFdThqRzhJRkV2Y2tOV1I3MHpLOFpad0FqOU45aTJqY3l3dXlYVmI2Sml5MkVsT3dJQ1NkMU0?oc=5",
+      "source": "westsidecurrent.com",
+      "published": "Wed, 02 Dec 2026 21:42:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3Bjd3V3S2EwTzl2T1gycWk0LWg4QkRKeDRwY0s2eFJiYmpZbkJPMVNUX3FINkxYaWJwZ1pPQ29fT2Q2R3Z5TmoxbjNrM2NEamVIM29YcGVkSUJIOFFNUmlHQW5hdzVUallnSWNQUnhEQXlodnlmalh1QmpLb0FlbnlCek5EYmJBTmJqSWlHTmFkVmYxNDNSbDc3MUdVMXlOMWUzY2VFdThqRzhJRkV2Y2tOV1I3MHpLOFpad0FqOU45aTJqY3l3dXlYVmI2Sml5MkVsT3dJQ1NkMU0?oc=5\" target=\"_blank\">City Takes Steps Toward Data Center Restrictions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "other"
     },
     {
       "id": "3f4c6a0cc364e374",
@@ -4971,36 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDQ2YzBuUm85REdpeHpXQ3JEamktSVVPNXpBSVpzZ0w3RFBKOV9Mb1BRbEtjR1ZZQTFacTNodGt1WXJsNGNBNE51MDZwUDZ0QWRsdTI3NVBvamRlMml0SWgwdjNabEY5NGhXbHFIZE5VZThpUGVNODBJM1lnX0pHRWNEYVJRY3BZbkZKUXBoRVQ0YWhnMUR0aGEzLUU?oc=5\" target=\"_blank\">City Planning Commission approves Downtown Women's Center expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
-    },
-    {
-      "id": "32590aa2df9cb575",
-      "title": "Despite Statewide Eviction Moratorium Expiration, City Leaders And Activists Insist LA Renters Are Protected - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2NwbmdqOTFfTE1TczlRbWZKVXZGa2huVmUtQWc5bDJ0Nk5UcldVVmNZa1JzZXZEZmFYQ1RsR3RpSXVsbm9OZ3R6T0ZmRWhFSDg0b2wyTXZ1WHR0ck5SdGNRdGVGd3dSUUdsUzNuM2dNRW5wSllTX3A2UHlaQ1hFNnA0NnJweTZqbTN2MVZOVUNndk0wMnR2MzViYjZ6UVM2SmRuY19YbENsRG1kNnBDZDdiWTM1NGZPeENIUDVrUzBjMm9KLWdVMVowMFEtQQ?oc=5",
-      "source": "CBS News",
-      "published": "Thu, 30 Sep 2021 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2NwbmdqOTFfTE1TczlRbWZKVXZGa2huVmUtQWc5bDJ0Nk5UcldVVmNZa1JzZXZEZmFYQ1RsR3RpSXVsbm9OZ3R6T0ZmRWhFSDg0b2wyTXZ1WHR0ck5SdGNRdGVGd3dSUUdsUzNuM2dNRW5wSllTX3A2UHlaQ1hFNnA0NnJweTZqbTN2MVZOVUNndk0wMnR2MzViYjZ6UVM2SmRuY19YbENsRG1kNnBDZDdiWTM1NGZPeENIUDVrUzBjMm9KLWdVMVowMFEtQQ?oc=5\" target=\"_blank\">Despite Statewide Eviction Moratorium Expiration, City Leaders And Activists Insist LA Renters Are Protected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "d3acbabaf7cb6d60",
-      "title": "Planning Commission Continues Hearing on Burton Way Project - Beverly Hills Courier",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZktBenFEYWRWdDc1SVRXd253eEVPZmZtTXgyU2gtektCMDdwZm91VEo1d2o4ZlVfMTJOUkJjamREclZ3M3o2NmJxNjFmWXFGVXZSM3VDQi1Uc0FpZjhQZXBSbXJIZXhwbHZZRHFVd1lNaDd2MTMyX0RmRnozX0Y0cHp5V00zRGo5aWo3aTVMSFFUU2lrcWxJWGFKWFptb3RRT1l3dUdB?oc=5",
-      "source": "Beverly Hills Courier",
-      "published": "Thu, 30 Oct 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZktBenFEYWRWdDc1SVRXd253eEVPZmZtTXgyU2gtektCMDdwZm91VEo1d2o4ZlVfMTJOUkJjamREclZ3M3o2NmJxNjFmWXFGVXZSM3VDQi1Uc0FpZjhQZXBSbXJIZXhwbHZZRHFVd1lNaDd2MTMyX0RmRnozX0Y0cHp5V00zRGo5aWo3aTVMSFFUU2lrcWxJWGFKWFptb3RRT1l3dUdB?oc=5\" target=\"_blank\">Planning Commission Continues Hearing on Burton Way Project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beverly Hills Courier</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "zoning"
-    },
-    {
-      "id": "ae4a64fa479cf4cf",
-      "title": "Proposed L.A. Ordinance Would Require Airbnb Hosts To Get Police Permission To Operate - Reason Magazine",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHl6TS1LMVlDNk5MMU1BWG9fU0xMNERjMUFWeEpzREpaYjdOZWZoNVVJZThMR0V2aEZLQW9OUE9SVVBPSHBsLTdfQU1Sem1vanZjQ0FDOEdfVWhVeFRLSzB4ZVZzWjhNdzJGRTgzOFE2RjJDYjVaYjBQdDB4MlFLV3ZjTTVxd013eXo4RmcwTEFvNTlzM3djNGhCdzR2b3hMM2ZCNVowNWs2am1DUHY1bDZ2YjdtUms?oc=5",
-      "source": "Reason Magazine",
-      "published": "Thu, 30 Nov 2023 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHl6TS1LMVlDNk5MMU1BWG9fU0xMNERjMUFWeEpzREpaYjdOZWZoNVVJZThMR0V2aEZLQW9OUE9SVVBPSHBsLTdfQU1Sem1vanZjQ0FDOEdfVWhVeFRLSzB4ZVZzWjhNdzJGRTgzOFE2RjJDYjVaYjBQdDB4MlFLV3ZjTTVxd013eXo4RmcwTEFvNTlzM3djNGhCdzR2b3hMM2ZCNVowNWs2am1DUHY1bDZ2YjdtUms?oc=5\" target=\"_blank\">Proposed L.A. Ordinance Would Require Airbnb Hosts To Get Police Permission To Operate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reason Magazine</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
     }
   ]
 }
