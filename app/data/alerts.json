@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:39:12.602728+00:00",
+  "generated_at": "2026-12-17T07:53:04.719399+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1111,6 +1111,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0JpNWR3V0RwcV9aa29mcTlhUjlzRFFQaDNKQWkwWmZwRUVHcG5yTEZkb3gtSWtBV1hDMm8zUUdzR2lsbjFyUmFXbnFRUGt1QUgtbExmYlllZFZURVNEZzQ5YVVhcTM2ZHBNTHByaVgxdU02WllpbHRsVEJfWnItTTNHcmw4cENjTWZfRmRTbHpZMXFEU2ZKNy1EcW1mbDhsT2ZFcnU0MXEtLTJCOFVKZmxhOWFqalk?oc=5\" target=\"_blank\">City Council Forms Infrastructure Financing District to Fund Major Development Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pasadena Now</font>",
       "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "policy"
+    },
+    {
+      "id": "ae27d9aa172345eb",
+      "title": "Bando Dela beats appeal on 153-unit apartment complex in Koreatown - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2xTNEhrb0JKNXRxWHczdlFfSnVDSzhNeEpGU1dtRHpMWkZXdkVMM0lGTkNKVG1KU25uLWNMRnFtVWkxRGZGYWItLU9PSm5ubkJjM3lrb3A5Y0FiZ3ZXLXlEejRTVkRHR015UkRQTFdVSElQTHdIeUpwTVpBUXZPVU94RHppV0tWRTNIZDhDVU5PaklTX2dXc0hmOXg?oc=5",
+      "source": "The Real Deal",
+      "published": "Wed, 17 Jul 2024 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2xTNEhrb0JKNXRxWHczdlFfSnVDSzhNeEpGU1dtRHpMWkZXdkVMM0lGTkNKVG1KU25uLWNMRnFtVWkxRGZGYWItLU9PSm5ubkJjM3lrb3A5Y0FiZ3ZXLXlEejRTVkRHR015UkRQTFdVSElQTHdIeUpwTVpBUXZPVU94RHppV0tWRTNIZDhDVU5PaklTX2dXc0hmOXg?oc=5\" target=\"_blank\">Bando Dela beats appeal on 153-unit apartment complex in Koreatown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "legal"
     },
     {
       "id": "f73de493e0c675c3",
@@ -2341,6 +2351,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLWZSWWVmT3U3emQyUW5GTmNucmZHcU1pdngtLS01cHBSZmVqdWtMTEktczhFWWFLcUpVTnNFUWVoa2sxMDVULWdtTjI0eFJxVXIxWThURWRCV3pJTXBzQjlNaVN6QWFtN3BNU21pcWNLZnFWWlEyaUN4NzhWS3l4U2VxdnprWkZzZ3RzUkNvUXY4dWlINFlJYnF5UkM3UkZqVTczdTc2cnRqWk5UZ3hTRWZwUGJDQTloVVZFSWpVNDZOLVRfcW5vRS1BSWlIX182aUljQjU1U1UtRXdqYXAtRHgtLVVickZhbnJHZFVPbw?oc=5\" target=\"_blank\">Los Angeles \"Mansion Tax\" - Measure ULA, Its Impact On Property Owners, & Refunds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Legal 500</font>",
       "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
       "category": "tax"
+    },
+    {
+      "id": "c4f415af5481454e",
+      "title": "Airbnb Faces Growing US Crackdown as Another City Eyes a Rental Ban - AOL.ca",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGtjZlVDYTVYS3hERDBPdmdDMnJBY3F6WmZkY21VdWVQM0pKYk90NXc0ZTN4WWU4ekVHQUZUa0NkYXdIRm5LdmdPb1ItMGFIVkwtclNOZWVlczdkUUF3MUx0eDgxeXJJRjhyZDRNM1FCT09yTTVJQXV6TG1XbGZVZ3Fn?oc=5",
+      "source": "AOL.ca",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGtjZlVDYTVYS3hERDBPdmdDMnJBY3F6WmZkY21VdWVQM0pKYk90NXc0ZTN4WWU4ekVHQUZUa0NkYXdIRm5LdmdPb1ItMGFIVkwtclNOZWVlczdkUUF3MUx0eDgxeXJJRjhyZDRNM1FCT09yTTVJQXV6TG1XbGZVZ3Fn?oc=5\" target=\"_blank\">Airbnb Faces Growing US Crackdown as Another City Eyes a Rental Ban</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.ca</font>",
+      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
+      "category": "policy"
     },
     {
       "id": "7e4fb4e33f5c7b6a",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUJvNUlSSUVLNV80UzJyRHNKZDZrQU11ckVORWdRazNDVENybzF1ZVE2OUtXNU02WmN5aC1HeXZ4em5tVm1FZXB4VW8wSGMyMkNZcmlBOHFqNk5wbDlHT1ZzTWZpNzBJMW1oUXBuWTNoUXVlbjN6dXZadElrekJOZDBuT1R3cE9JaXc?oc=5\" target=\"_blank\">What you need to know as California eviction moratorium ends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
-    },
-    {
-      "id": "097d3759115eb32a",
-      "title": "Do Eviction Moratoriums Violate the Contract Clause? – John O. McGinnis - Law & Liberty",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2RWNndsYXBMUk04Q0Q4SFNYZEVqRDk5clFKMkJIb0d3M0o3Uy1VSTYxX3lnbnc5VEFwRjFyV2pzVlgza21MMzR0azl6QW9UdnFoSzl3d1J2VGhKRlJ2UlNlSFNRQ2c4YzJGRDhfWURxR2hmdDNQREFZMUU1Tm9BTA?oc=5",
-      "source": "Law & Liberty",
-      "published": "Thu, 30 Sep 2021 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2RWNndsYXBMUk04Q0Q4SFNYZEVqRDk5clFKMkJIb0d3M0o3Uy1VSTYxX3lnbnc5VEFwRjFyV2pzVlgza21MMzR0azl6QW9UdnFoSzl3d1J2VGhKRlJ2UlNlSFNRQ2c4YzJGRDhfWURxR2hmdDNQREFZMUU1Tm9BTA?oc=5\" target=\"_blank\">Do Eviction Moratoriums Violate the Contract Clause? – John O. McGinnis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Law & Liberty</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "legal"
-    },
-    {
-      "id": "e55b18f6c247b52b",
-      "title": "City Planning Commission approves Downtown Women's Center expansion - Urbanize LA",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDQ2YzBuUm85REdpeHpXQ3JEamktSVVPNXpBSVpzZ0w3RFBKOV9Mb1BRbEtjR1ZZQTFacTNodGt1WXJsNGNBNE51MDZwUDZ0QWRsdTI3NVBvamRlMml0SWgwdjNabEY5NGhXbHFIZE5VZThpUGVNODBJM1lnX0pHRWNEYVJRY3BZbkZKUXBoRVQ0YWhnMUR0aGEzLUU?oc=5",
-      "source": "Urbanize LA",
-      "published": "Thu, 30 Sep 2021 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDQ2YzBuUm85REdpeHpXQ3JEamktSVVPNXpBSVpzZ0w3RFBKOV9Mb1BRbEtjR1ZZQTFacTNodGt1WXJsNGNBNE51MDZwUDZ0QWRsdTI3NVBvamRlMml0SWgwdjNabEY5NGhXbHFIZE5VZThpUGVNODBJM1lnX0pHRWNEYVJRY3BZbkZKUXBoRVQ0YWhnMUR0aGEzLUU?oc=5\" target=\"_blank\">City Planning Commission approves Downtown Women's Center expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
-      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
-      "category": "zoning"
     }
   ]
 }
