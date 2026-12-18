@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:52:39.772706+00:00",
+  "generated_at": "2026-12-18T23:58:43.225113+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2743,6 +2743,16 @@
       "category": "construction"
     },
     {
+      "id": "7c79ce595c637776",
+      "title": "Mayor Bass applauds City Council for approving funding plan to provide tenant protections and build affordable housing - City of Los Angeles (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkpUQ2V3VllITC1kMHI4QTNqTmZSVFZxakRZUGZkMzJFem8xZkdEQXZxY01ESDJKRXFMSm1yRGNqazYzeVNJUnpwek4zR1ZpTHR4NTQ3eDhQN0ZDcGVrZEowQlVHS1U4ekhCVVBnRUxiUkhaX0NRLVZKQ2h5UTQ2MTZMMDJPc3FYVkpJQm4yTjNXdUN3bU9TYzhTMzV3c1VSWmhQMGR0cmh4Nm9RU3dPSGtTaFRyV0tfTm1YeGJkNA?oc=5",
+      "source": "City of Los Angeles (.gov)",
+      "published": "Tue, 29 Aug 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkpUQ2V3VllITC1kMHI4QTNqTmZSVFZxakRZUGZkMzJFem8xZkdEQXZxY01ESDJKRXFMSm1yRGNqazYzeVNJUnpwek4zR1ZpTHR4NTQ3eDhQN0ZDcGVrZEowQlVHS1U4ekhCVVBnRUxiUkhaX0NRLVZKQ2h5UTQ2MTZMMDJPc3FYVkpJQm4yTjNXdUN3bU9TYzhTMzV3c1VSWmhQMGR0cmh4Nm9RU3dPSGtTaFRyV0tfTm1YeGJkNA?oc=5\" target=\"_blank\">Mayor Bass applauds City Council for approving funding plan to provide tenant protections and build affordable housing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Los Angeles (.gov)</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
       "id": "18cf2e9d256c795c",
       "title": "City Planning Commission upholds approval of small lot houses at 1940 Preuss Road...again - Urbanize LA",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdW1VOTM2bS10dC03akdZeFRPaXZWZnotT0tFNXo2bUZPaDl1RlJrVWJtSjIwVzBfMmJzYzBvT2hSNkZsTVE4VFY3NGY0ZE8xM205RXpRVFBjUENjWDZNbU1KLU1tako5VExHT09YUkJCWTlBNE4zT0VVaW9DeHA0NDJjQXFBd19OMFp3NUpSemFSME5Lakk2cXROMElWQjZKN3h6UmdiNlU4c2JUQVMw?oc=5",
@@ -2981,6 +2991,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmNCbXlBS1c0cU9wVHRFVS1WN193aDhodk5Vb1ZZdFRfdlJVRHg3UklBem5xVndFcjBpZzk2Y2JTa0djMTBqTVhzRWhmNnVDTzYwRUc0RFNCdGxBV3d5UkZVQW5QcHNTUTNlOVVPNHVNX3Zaa2RHb3c1UDZCazBjMkMxVTlDbmpTSFlOMG5mWTRTX2xQSlJFVQ?oc=5\" target=\"_blank\">L.A. City Council Approves Chinatown's College Station Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "policy"
+    },
+    {
+      "id": "c9a936f298624140",
+      "title": "California extends eviction moratorium to June as Covid-19 devastates state - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRkdJNkJNbDFTdzd3NzJUbFNleGJwMURGN3MySm9QRmNfa0JpOEtxemlXWFVrOTUzR2RfUVQ4aURSOEU0eV9RS0VNQ2FRTk5Ec2JUZ2dqLThSQkN1SjQ4bUd1SkJ5SC1xdzY5Vk52TlVqYnBaQ3JGVTZfNDl2bWRWd0VRSjFTeVZFanM3X1lGOG1MbGZBdDhSNmNKQQ?oc=5",
+      "source": "The Guardian",
+      "published": "Tue, 26 Jan 2021 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPRkdJNkJNbDFTdzd3NzJUbFNleGJwMURGN3MySm9QRmNfa0JpOEtxemlXWFVrOTUzR2RfUVQ4aURSOEU0eV9RS0VNQ2FRTk5Ec2JUZ2dqLThSQkN1SjQ4bUd1SkJ5SC1xdzY5Vk52TlVqYnBaQ3JGVTZfNDl2bWRWd0VRSjFTeVZFanM3X1lGOG1MbGZBdDhSNmNKQQ?oc=5\" target=\"_blank\">California extends eviction moratorium to June as Covid-19 devastates state</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
     },
     {
       "id": "d679cd64b1a82b59",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZCQXVEemd3SWdySENoYnQ0X3Z3Q3p6MFZSdFFlTUs4U2xra1F2LW00ZklnRm5MeFY3Y0dJeTV3d1hVbTAwU240MVFYS1o3cEQzMzJyZ2FSWkp3N2xlNzNyMUtyREJoZ1lnemlUTzZ4SDFGdTV4dzQxczBiaEdYb0FLRUxmRGVPUmhVQlVpNmRzU3ZzTGY1TWRoa2NuTDdwVkIxcnhkWQ?oc=5\" target=\"_blank\">Redondo Beach Leads Legal Challenge Against State Housing Bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">patch.com</font>",
       "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
       "category": "other"
-    },
-    {
-      "id": "15cb87100992f161",
-      "title": "Calif. extends eviction moratorium through June - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakhQUUp3RGhKY21kRDBGRUxyaUJGdXBnN25xS2tuS0hDU21iTVpyXzlJZlgxaDU0NU5MZGxYZ2xoa2tWOGdaTzhET1ktaUs0TWt5R0xlTmtVVHRMdmtHVXBHZ2gyWGwtVlRhcTJxekNZdTExTjVFZTlGZjlPM0xHZmNrMXR2OGJzaU5HRnNaMVM?oc=5",
-      "source": "CBS News",
-      "published": "Thu, 31 Mar 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNakhQUUp3RGhKY21kRDBGRUxyaUJGdXBnN25xS2tuS0hDU21iTVpyXzlJZlgxaDU0NU5MZGxYZ2xoa2tWOGdaTzhET1ktaUs0TWt5R0xlTmtVVHRMdmtHVXBHZ2gyWGwtVlRhcTJxekNZdTExTjVFZTlGZjlPM0xHZmNrMXR2OGJzaU5HRnNaMVM?oc=5\" target=\"_blank\">Calif. extends eviction moratorium through June</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "adu"
-    },
-    {
-      "id": "d956a5e364850fc5",
-      "title": "Bend approves rule change to allow 2 ADUs per property - Central Oregon Daily",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSW1qS1ZKMS16MDBtb1pqcTZoNVNHMV95bDFzeXlVMkxHMnUyVy04cmNUQnFGZ0xPWDJqaHRPcHF0UWlZcVNRdUhlbnVaRnRWOHRQYkU0My1sNkpWSzU3RXRxelR1VVJoUFBPRlVSLUxDTlIyQlRRSEJsdzNLRktUeEhqY3kzaTRzeWtON3laZ194S2NVUUxuLVlIVnZ3OXF5M3RJb3BVZXR1aWVUenZYcE9NMlZXbi1OeU5yMVFURXB2UmZMWXlyTA?oc=5",
-      "source": "Central Oregon Daily",
-      "published": "Thu, 31 Jul 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSW1qS1ZKMS16MDBtb1pqcTZoNVNHMV95bDFzeXlVMkxHMnUyVy04cmNUQnFGZ0xPWDJqaHRPcHF0UWlZcVNRdUhlbnVaRnRWOHRQYkU0My1sNkpWSzU3RXRxelR1VVJoUFBPRlVSLUxDTlIyQlRRSEJsdzNLRktUeEhqY3kzaTRzeWtON3laZ194S2NVUUxuLVlIVnZ3OXF5M3RJb3BVZXR1aWVUenZYcE9NMlZXbi1OeU5yMVFURXB2UmZMWXlyTA?oc=5\" target=\"_blank\">Bend approves rule change to allow 2 ADUs per property</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Central Oregon Daily</font>",
-      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
-      "category": "adu"
     }
   ]
 }
