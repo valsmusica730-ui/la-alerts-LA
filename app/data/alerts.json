@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:01:11.750220+00:00",
+  "generated_at": "2026-12-18T10:09:25.966631+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3053,6 +3053,16 @@
       "category": "policy"
     },
     {
+      "id": "74c8a3ceb41e3c83",
+      "title": "Raman’s Win Leaves a Seat to Fill in Council — and Her Colleagues Could Pick Her Replacement - westsidecurrent.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSldUeE1GRlJGY3JQQUVHSDJzSGdlc01ISmRpZXNoUGZTTjU3LXB4Q0Vmbk40dkhPTlROdU5rSkV5NzMtWWxUeG1WbHUzWVFuNTVYWktHZjhSLUp5eE1WYndSR1ZCOGZ0Zm5mZFl6ZFFQdXo2N1dmXzRIV1JWLTZnRkhzTkpZQnpYMjR4eS16T0FsZ0NjX1pDR3k2b1IzTEYyV2lxcmZsNl9va29lUk9CQkdlU3ZUTDg5Q05BRGNkRG5hV040SHl6b2Y4TVFtcF9Jdkt2RUtnTW1jVm44dEJiaTZxWE1fcGlFbkdoM21RMWh0MlhSYnc?oc=5",
+      "source": "westsidecurrent.com",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSldUeE1GRlJGY3JQQUVHSDJzSGdlc01ISmRpZXNoUGZTTjU3LXB4Q0Vmbk40dkhPTlROdU5rSkV5NzMtWWxUeG1WbHUzWVFuNTVYWktHZjhSLUp5eE1WYndSR1ZCOGZ0Zm5mZFl6ZFFQdXo2N1dmXzRIV1JWLTZnRkhzTkpZQnpYMjR4eS16T0FsZ0NjX1pDR3k2b1IzTEYyV2lxcmZsNl9va29lUk9CQkdlU3ZUTDg5Q05BRGNkRG5hV040SHl6b2Y4TVFtcF9Jdkt2RUtnTW1jVm44dEJiaTZxWE1fcGlFbkdoM21RMWh0MlhSYnc?oc=5\" target=\"_blank\">Raman’s Win Leaves a Seat to Fill in Council — and Her Colleagues Could Pick Her Replacement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
       "id": "c67cc9ac1c9dd032",
       "title": "Four-story buildings allowed in some single-family zones under L.A.’s plan to delay SB 79 - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjdzdDRYMFJMM2FSaW56Sjg4Z1VRc1Mxc2RlYUtpVWRfelBZNTZxeUVfcTlzVW5JSkcwQWZOTG5SUllSMkZLcDRxb21mMzQwV3FfUGRrUlc4ckRVUC1NeC1OVG5KRnM5WWhlaW5zV0VsTTRELXhYRVN4OFltTEd2aV9XRXphaXlhZWc?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3FacVFrM1doTFYzRy1mbUY4Y05jeHV5VDhvWEUyVW43WEg2cDBtRDhHWmlCVEFrMUE4dUJkUndaTjBoaWNkSTFqUnB5eXVFWlVSWjNkNVNUNFp5WUJYSjJyYnFXTlNEMUk3eWx2T2REZF9XVFJHWU9pWmI5M2RLZEpjbUlmTVJpZDB5UGpPOXpUM3gwcnEyVTRZV25xUkk5YlhNWkZydW9ta21KeDNEQ1c5c0ZIY2lWUVZrV05EYUYxakhvWXNPNkxCS01SV3cwWVJ4NHlPWdIB3AFBVV95cUxOZ2lyUlVmNW1SeHI2R2UtTThwOS1lb251NUR1bmpONHN3WnBsdTVqRk5DcWVXcGRFRjNKSFVaNUswUFhNc3dWc2hzdnNxUzd2b3pqdjNhMlRsNW9ldnZXSU5iUmdpWlBFdWZqVDBValNZWmJSV3NkeUJsSzl0M2dfaWZ4QnBiTl9BZVBuX19fUWY5dXZXR1VuSHhJNXpuUmI1RDh5ZEkxaG8yOElPM0NNRk9OUUgteVZVclFkeTlaeUVlbk1VbnhIQVc2Y24tbFVyNVcySEVxdkVGemNx?oc=5\" target=\"_blank\">Gov. Gavin Newsom signs executive order to limit SB 9 development in Pacific Palisades after residents expressed concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
       "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
       "category": "zoning"
-    },
-    {
-      "id": "abaadad1d13fd7cd",
-      "title": "L.A. City Council approves Bjarke Ingels-designed 670 Mesquit project - Urbanize LA",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjQyN3MxMEptNEdwWlRpSEtEVG93eE5ldWUwcjh5MTlpTEdjbkZ3c1RYOVM2UmZxZEhpXzVGZnVYNTBDdDRRVmd6VTBQNFdqSGlUTGdjRFRNTmFlZTlDTEc2UTh4RE1aNnVzbi1Tc3JsRW1xQmJxYUJhal96eXpQT0xyLTZVNEJzQzY2dk5ockhiX1M4S0dkb2FjdGxjQQ?oc=5",
-      "source": "Urbanize LA",
-      "published": "Thu, 31 Jul 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQdjQyN3MxMEptNEdwWlRpSEtEVG93eE5ldWUwcjh5MTlpTEdjbkZ3c1RYOVM2UmZxZEhpXzVGZnVYNTBDdDRRVmd6VTBQNFdqSGlUTGdjRFRNTmFlZTlDTEc2UTh4RE1aNnVzbi1Tc3JsRW1xQmJxYUJhal96eXpQT0xyLTZVNEJzQzY2dk5ockhiX1M4S0dkb2FjdGxjQQ?oc=5\" target=\"_blank\">L.A. City Council approves Bjarke Ingels-designed 670 Mesquit project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
-      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
-      "category": "policy"
     }
   ]
 }
