@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:31:56.953094+00:00",
+  "generated_at": "2026-12-18T20:52:39.772706+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2623,6 +2623,16 @@
       "category": "other"
     },
     {
+      "id": "a7bb77e3e790be31",
+      "title": "What Would SB 79 Mean for Los Angeles? - California YIMBY",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50MzZfVHNHbGh4NUpnSURDcFZndHJwOVNyTmJvODdzM0ZPV3ZpcXhaQVZCYkN6MFlDNWltOGhTM05uc0xxeG9aaUprNmE5aWJ1VVNyNllfLWxYeEI4T1BSQzZiYjdjZXFuckdVQ3M1enpHX2JTUkxWU2VR?oc=5",
+      "source": "California YIMBY",
+      "published": "Tue, 30 Sep 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE50MzZfVHNHbGh4NUpnSURDcFZndHJwOVNyTmJvODdzM0ZPV3ZpcXhaQVZCYkN6MFlDNWltOGhTM05uc0xxeG9aaUprNmE5aWJ1VVNyNllfLWxYeEI4T1BSQzZiYjdjZXFuckdVQ3M1enpHX2JTUkxWU2VR?oc=5\" target=\"_blank\">What Would SB 79 Mean for Los Angeles?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">California YIMBY</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "other"
+    },
+    {
       "id": "ea0fb10e2bdf6dad",
       "title": "LA City Council to vote on putting ULA break for multifamily on ballot - The Real Deal",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2FEaHllVUg2Mk8tS2JVenBKSTNNdnRiektBdUZHMnYxSWM1SW1CMmhGaUlTRHlYSkRtUWZ4WFpRRjhzcmExc2hBQ2RYYXZDRFB2anhDLUJxY2dTbnRMckdaN0FRTmVzbU52WnNTRzhySW90VGtzc2Q5c2xTTmdjYVpPa2hxeXc?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSW1qS1ZKMS16MDBtb1pqcTZoNVNHMV95bDFzeXlVMkxHMnUyVy04cmNUQnFGZ0xPWDJqaHRPcHF0UWlZcVNRdUhlbnVaRnRWOHRQYkU0My1sNkpWSzU3RXRxelR1VVJoUFBPRlVSLUxDTlIyQlRRSEJsdzNLRktUeEhqY3kzaTRzeWtON3laZ194S2NVUUxuLVlIVnZ3OXF5M3RJb3BVZXR1aWVUenZYcE9NMlZXbi1OeU5yMVFURXB2UmZMWXlyTA?oc=5\" target=\"_blank\">Bend approves rule change to allow 2 ADUs per property</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Central Oregon Daily</font>",
       "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
       "category": "adu"
-    },
-    {
-      "id": "64680bfe9e6b225d",
-      "title": "Gov. Gavin Newsom signs executive order to limit SB 9 development in Pacific Palisades after residents expressed concerns - ABC7 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3FacVFrM1doTFYzRy1mbUY4Y05jeHV5VDhvWEUyVW43WEg2cDBtRDhHWmlCVEFrMUE4dUJkUndaTjBoaWNkSTFqUnB5eXVFWlVSWjNkNVNUNFp5WUJYSjJyYnFXTlNEMUk3eWx2T2REZF9XVFJHWU9pWmI5M2RLZEpjbUlmTVJpZDB5UGpPOXpUM3gwcnEyVTRZV25xUkk5YlhNWkZydW9ta21KeDNEQ1c5c0ZIY2lWUVZrV05EYUYxakhvWXNPNkxCS01SV3cwWVJ4NHlPWdIB3AFBVV95cUxOZ2lyUlVmNW1SeHI2R2UtTThwOS1lb251NUR1bmpONHN3WnBsdTVqRk5DcWVXcGRFRjNKSFVaNUswUFhNc3dWc2hzdnNxUzd2b3pqdjNhMlRsNW9ldnZXSU5iUmdpWlBFdWZqVDBValNZWmJSV3NkeUJsSzl0M2dfaWZ4QnBiTl9BZVBuX19fUWY5dXZXR1VuSHhJNXpuUmI1RDh5ZEkxaG8yOElPM0NNRk9OUUgteVZVclFkeTlaeUVlbk1VbnhIQVc2Y24tbFVyNVcySEVxdkVGemNx?oc=5",
-      "source": "ABC7 Los Angeles",
-      "published": "Thu, 31 Jul 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3FacVFrM1doTFYzRy1mbUY4Y05jeHV5VDhvWEUyVW43WEg2cDBtRDhHWmlCVEFrMUE4dUJkUndaTjBoaWNkSTFqUnB5eXVFWlVSWjNkNVNUNFp5WUJYSjJyYnFXTlNEMUk3eWx2T2REZF9XVFJHWU9pWmI5M2RLZEpjbUlmTVJpZDB5UGpPOXpUM3gwcnEyVTRZV25xUkk5YlhNWkZydW9ta21KeDNEQ1c5c0ZIY2lWUVZrV05EYUYxakhvWXNPNkxCS01SV3cwWVJ4NHlPWdIB3AFBVV95cUxOZ2lyUlVmNW1SeHI2R2UtTThwOS1lb251NUR1bmpONHN3WnBsdTVqRk5DcWVXcGRFRjNKSFVaNUswUFhNc3dWc2hzdnNxUzd2b3pqdjNhMlRsNW9ldnZXSU5iUmdpWlBFdWZqVDBValNZWmJSV3NkeUJsSzl0M2dfaWZ4QnBiTl9BZVBuX19fUWY5dXZXR1VuSHhJNXpuUmI1RDh5ZEkxaG8yOElPM0NNRk9OUUgteVZVclFkeTlaeUVlbk1VbnhIQVc2Y24tbFVyNVcySEVxdkVGemNx?oc=5\" target=\"_blank\">Gov. Gavin Newsom signs executive order to limit SB 9 development in Pacific Palisades after residents expressed concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
-      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
-      "category": "zoning"
     }
   ]
 }
