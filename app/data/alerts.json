@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:52:58.300474+00:00",
+  "generated_at": "2026-12-19T09:43:48.536242+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1583,6 +1583,16 @@
       "category": "adu"
     },
     {
+      "id": "15782400b6a92b51",
+      "title": "Old Stormwater Rules Still Snarl LA Home Projects. The City Council Wants A Fix - Patch",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdU5reGE0azVjS1RqOHFrMHhBc3hTbVVORkR6cEdqU3BidzNGZEltTGZodGxKdjdib0tFX2hXT1Y4NVNBTmRtREFDMUdYaGh2TkpVbWxzVG1HcnpLRW9ydzFBR1N0bVpZVnQzVG9qZXlHMlNQNjZVSXMydG5OOXVva2ttdUYySjc2RUtRSFJOMHQxekV5RFl1NzFxLU9kOW92MWxGSmdseHZlbTAxZmNjNGU1cw?oc=5",
+      "source": "Patch",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPdU5reGE0azVjS1RqOHFrMHhBc3hTbVVORkR6cEdqU3BidzNGZEltTGZodGxKdjdib0tFX2hXT1Y4NVNBTmRtREFDMUdYaGh2TkpVbWxzVG1HcnpLRW9ydzFBR1N0bVpZVnQzVG9qZXlHMlNQNjZVSXMydG5OOXVva2ttdUYySjc2RUtRSFJOMHQxekV5RFl1NzFxLU9kOW92MWxGSmdseHZlbTAxZmNjNGU1cw?oc=5\" target=\"_blank\">Old Stormwater Rules Still Snarl LA Home Projects. The City Council Wants A Fix</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
+    },
+    {
       "id": "4c56b52cd7cff255",
       "title": "LA Council moves to ease ADU construction - Los Angeles Daily News",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnVQa050VFdWRkpIVXBTVXlyX1JudlE3UEZQYkxRSmNtMDdkbWNuQ1oxOU9ydWRPbjdVc3ZWT0dpbXh1bHdJeXdQT2pVVzduOGhOSEpXdGFkbWxvTllwbWM1TDB1Z00wZTJkN2FxNjBzYjNIVDUxVFRvZWlKeWw0MUNvSWlQQQ?oc=5",
@@ -2593,6 +2603,16 @@
       "category": "tax"
     },
     {
+      "id": "14957f3a33f273ad",
+      "title": "Planning commission approves Hollywood Park Coco Ichibanya to serve beer and wine - citizenportal.ai",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUWZtOU1EUUwwSkd0dldjQVRoU2dILXE1VmFHcXRUY3BKTUJaY2J3UEp2eWZ5NE1OcFhMT3BEZnV4ZG9SSmxQdFk2VEFwU3pEdlBqcFpxeWtOX1FxQnljeF92aFAzN251Rmh6YjEtOHRrcUFNTkpaUFRZbnRpaVZvZXpUTDk0aERFUFN6WmMyMGJ1OVhfTUhyNlJmbDRMUVZscVRFdW1oMjdMMTh6ODVEU2UweWpyTUtGVDQ5dkdsN1N2X05qS0lfVGNibTNQMXdzTmlNZkF1Wms5WG9FdGtKcTNfR3dOY1NMUkZoazNvcGlZSmhLTVE?oc=5",
+      "source": "citizenportal.ai",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUWZtOU1EUUwwSkd0dldjQVRoU2dILXE1VmFHcXRUY3BKTUJaY2J3UEp2eWZ5NE1OcFhMT3BEZnV4ZG9SSmxQdFk2VEFwU3pEdlBqcFpxeWtOX1FxQnljeF92aFAzN251Rmh6YjEtOHRrcUFNTkpaUFRZbnRpaVZvZXpUTDk0aERFUFN6WmMyMGJ1OVhfTUhyNlJmbDRMUVZscVRFdW1oMjdMMTh6ODVEU2UweWpyTUtGVDQ5dkdsN1N2X05qS0lfVGNibTNQMXdzTmlNZkF1Wms5WG9FdGtKcTNfR3dOY1NMUkZoazNvcGlZSmhLTVE?oc=5\" target=\"_blank\">Planning commission approves Hollywood Park Coco Ichibanya to serve beer and wine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">citizenportal.ai</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
+    },
+    {
       "id": "5732486ee066844b",
       "title": "Coronavirus: Gov. Newsom extends state eviction moratorium through September - ABC7 Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejJ4cDV5YXFmcDE2a0MxNlVEbkJHTlozb1lGU3ZkbUlzSERtVFY4RjdkakJkYkw4cmE5cHhTNi10bTZUM09IUkhfQUxMazdnM2JCZU95MFR2SWMwajVSMk5yZkhqWExNaFUzOVFFNVBwc2NheTBjTWpFbkV3V1QzSGpSWXkyLTctenVQSnVfVzNpck3SAZgBQVVfeXFMUHJKOG5mazIyY0JHUi0xczBUNmlBM3R4ZTU4RmtJZjdKTkNvOGc3UGZPanVVMVJSRDlOVnRkaGJTLVRsQi1uSDFZWVZRZVUzdmk3NGFmVk9FTEhYSXFUWVQzeXdzN2U4S2NZS1lwNmFZNXBEY0pmNjNnWmdJWkkxZkc4ZU0tVXdaNmhOTmpmaXZjOEdnNlJyU0I?oc=5",
@@ -2691,6 +2711,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDZ6endwc29rVE5Vc3g1RXJhRnFtX0U4SU42TEd3c1pFSjdyM1NkcThyNFFWZEtRYzAzdTJxN0JjcC1mU3QwcW9JVnJhSnJkLWFfdkRjRFJmX3JnTEpWbkxuLVc5ME41T3hDN1o3NUg4cTJ2UlphckF3X1d1eHppd2I0dVRTUXpMMnF4N3F4VEtjdjhYOVhzOTh5ZV9mTEpieTlEdW14ZDZZTTRmS1JtLWk2aw?oc=5\" target=\"_blank\">Airbnb must face Los Angeles lawsuit alleging price gouging during 2025 wildfires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "legal"
+    },
+    {
+      "id": "9cb65aeb2180e3e1",
+      "title": "Building Code Changes Add Nearly 10% To Apartment Construction Costs - Globest",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVdPU0JGbzlPS2Q1ZnkzU2RQZmhlWjlIZEdsLW9FckNvVVNWbDA2c1Y5d1M0YjcxWElidmgwMW5CdXdLajlkMDg5emZSX0JkVEREZmhWd2ZIcjl4d181SzdmQTZMZzItOHRseUdFNkdNa2ItMGJibkR6TmFHSUNYblNXN0oyVkFDSXlubEdmUkhnRDk5bHowVG9nVjhjU2NM?oc=5",
+      "source": "Globest",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVdPU0JGbzlPS2Q1ZnkzU2RQZmhlWjlIZEdsLW9FckNvVVNWbDA2c1Y5d1M0YjcxWElidmgwMW5CdXdLajlkMDg5emZSX0JkVEREZmhWd2ZIcjl4d181SzdmQTZMZzItOHRseUdFNkdNa2ItMGJibkR6TmFHSUNYblNXN0oyVkFDSXlubEdmUkhnRDk5bHowVG9nVjhjU2NM?oc=5\" target=\"_blank\">Building Code Changes Add Nearly 10% To Apartment Construction Costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Globest</font>",
+      "query": "\"Los Angeles\" (LADBS OR \"building code\" OR \"seismic retrofit\")",
+      "category": "construction"
     },
     {
       "id": "14c6d65029b0a27b",
@@ -4971,36 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2ROTWtGOGZaVnpobHdZemtGMFQ2UzRGanp2Nlh1VzhCTmxiS2N3bUpXelZRLWdTNTFmTVRPV1BxUWM0WllsSXN4SmtqR2RGNUkyMGdUQVNPVHdHZVNHcDc1OXloRjNhWG5abjlPaTM2QTNhMERYRlItcFBKUE4zZVJrSDIxeWhlZWxNSkRFc29za0tvYjFB?oc=5\" target=\"_blank\">LA Council Votes Tuesday on Right to Counsel Ordinance for Renters Facing Eviction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mynewsla.com</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "rent"
-    },
-    {
-      "id": "1aa9a60dc14796b9",
-      "title": "LA passes ‘Right to Counsel’ law, but many tenants facing eviction won’t get a lawyer yet - LAist",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONG5uclFuTTNDM1ZDMy1ZZ1BNc2JDMW9MVWNhSXlzZi1SMlBDR2tmWUJRZXo4dnczLXlrb3Vzems0RlZ0d3NuSU1sSkNpU3FqaVdnRmxYT0dMaVZBUFQ5ZUJLY3RpbVFGR2pqa1NiTTZBTE5tUnllRUlESmdZTEZGdmowdktYVDR1Y2RKUzI2SVI4LS13S3MwS2c3aGhQMThsTDkxZXhjV3hab0ZIaDdISHAycWtYbDYzakRr?oc=5",
-      "source": "LAist",
-      "published": "Tue, 01 Apr 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxONG5uclFuTTNDM1ZDMy1ZZ1BNc2JDMW9MVWNhSXlzZi1SMlBDR2tmWUJRZXo4dnczLXlrb3Vzems0RlZ0d3NuSU1sSkNpU3FqaVdnRmxYT0dMaVZBUFQ5ZUJLY3RpbVFGR2pqa1NiTTZBTE5tUnllRUlESmdZTEZGdmowdktYVDR1Y2RKUzI2SVI4LS13S3MwS2c3aGhQMThsTDkxZXhjV3hab0ZIaDdISHAycWtYbDYzakRr?oc=5\" target=\"_blank\">LA passes ‘Right to Counsel’ law, but many tenants facing eviction won’t get a lawyer yet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "rent"
-    },
-    {
-      "id": "829e57ce694f1b5d",
-      "title": "4 Cities Sue to Stop New California Law Permitting More Homes in Single-Family Neighborhoods - Times of San Diego",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWRlRGNWXzB1WVJkZTF3bDd2NzFoemNwZy1jd094bEs2djU0S0hJLU1UNnZJZXFFVkhieHNleHNUcnlvSkRsUXBES3BxSWctVHFHU3JINEQzSnhmandTOEpqWmN1VVc5TVl0ZmNzZWdCSlA2ZVBfZTY1bTdQZjZPdEsxWmtIa0RQUWtrMHk3MS1iOURRRmJ1bGFXcnUxb1dQNWFZNTA1dEVkaWJFZ0tqaTdsN3NnVnhXYk5HMWVHY2JPZGw1Qk5LUHhqZ3NsOTlzbXM4RmNhdXE?oc=5",
-      "source": "Times of San Diego",
-      "published": "Thu, 31 Mar 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWRlRGNWXzB1WVJkZTF3bDd2NzFoemNwZy1jd094bEs2djU0S0hJLU1UNnZJZXFFVkhieHNleHNUcnlvSkRsUXBES3BxSWctVHFHU3JINEQzSnhmandTOEpqWmN1VVc5TVl0ZmNzZWdCSlA2ZVBfZTY1bTdQZjZPdEsxWmtIa0RQUWtrMHk3MS1iOURRRmJ1bGFXcnUxb1dQNWFZNTA1dEVkaWJFZ0tqaTdsN3NnVnhXYk5HMWVHY2JPZGw1Qk5LUHhqZ3NsOTlzbXM4RmNhdXE?oc=5\" target=\"_blank\">4 Cities Sue to Stop New California Law Permitting More Homes in Single-Family Neighborhoods</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times of San Diego</font>",
-      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
-      "category": "other"
-    },
-    {
-      "id": "49ef4987d34dc7b3",
-      "title": "Calif. extends eviction moratorium through June - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakhQUUp3RGhKY21kRDBGRUxyaUJGdXBnN25xS2tuS0hDU21iTVpyXzlJZlgxaDU0NU5MZGxYZ2xoa2tWOGdaTzhET1ktaUs0TWt5R0xlTmtVVHRMdmtHVXBHZ2gyWGwtVlRhcTJxekNZdTExTjVFZTlGZjlPM0xHZmNrMXR2OGJzaU5HRnNaMVPSAZYBQVVfeXFMT1RYZ0VkQUVKU2xCVE9oQnZIa2U4bWRhcU80YTJMNHRfblBIQlZrMzJKRGdJaEJVRXJPZDAwa2pwS212NDZsZHZIeDA2S1VlY0pvLV9JSGc0RVB0cHdpY1NzUnJUZExFelJyNEdac0d4RmZ1TTJXc3FINFFPN2UyZXJDYk5VXzFNaXZOaFVlV2FKUDBfN3B3?oc=5",
-      "source": "CBS News",
-      "published": "Thu, 31 Mar 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNakhQUUp3RGhKY21kRDBGRUxyaUJGdXBnN25xS2tuS0hDU21iTVpyXzlJZlgxaDU0NU5MZGxYZ2xoa2tWOGdaTzhET1ktaUs0TWt5R0xlTmtVVHRMdmtHVXBHZ2gyWGwtVlRhcTJxekNZdTExTjVFZTlGZjlPM0xHZmNrMXR2OGJzaU5HRnNaMVPSAZYBQVVfeXFMT1RYZ0VkQUVKU2xCVE9oQnZIa2U4bWRhcU80YTJMNHRfblBIQlZrMzJKRGdJaEJVRXJPZDAwa2pwS212NDZsZHZIeDA2S1VlY0pvLV9JSGc0RVB0cHdpY1NzUnJUZExFelJyNEdac0d4RmZ1TTJXc3FINFFPN2UyZXJDYk5VXzFNaXZOaFVlV2FKUDBfN3B3?oc=5\" target=\"_blank\">Calif. extends eviction moratorium through June</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "adu"
     }
   ]
 }
