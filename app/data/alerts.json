@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:58:43.225113+00:00",
+  "generated_at": "2026-12-19T03:52:58.300474+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1951,6 +1951,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFdIaDBzQ0tIUm9taTJjZjF3SFJwdGhHYkU1WF9URGRGTFgxRy10SjNLb1RJY1V3ZDA3V3RrWVAxLXgxTmNxeDJOeF82UDI3VHVqTTJZOUpkazN1TlFldEpJRERVYWdkb3RrQ3hfVEZ2cHBEWGJnSHBkU2FULUJoOU14ckJGOVEtbEJ3bjdaM1VRdk1NSTFuMDd5bnVWQ3pJLVZQMjUzQm9fcHM?oc=5\" target=\"_blank\">LA County Eyes Ban On Massive Data Centers Over Water, Energy Concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "other"
+    },
+    {
+      "id": "edce35dc13c4bc03",
+      "title": "L.A. City Council District 3: What to know about the Valley runoff - LAist",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHFsX1ZTV1dCZHhrMmtjMVJKQWZWU3Rad0JZampfLXdsMDJiaHVVVnlYUW5tNnR6ckpwNC1reUFVdExTZWY4a19TcFZqTGVlamh0cnphSFc1bWtwZ3MtY2gtMDNOVFdPLVptX29qLXdMWlE5d1RKM3FiNlgzbjRYbWhUR0czVmoxbzg5S1d2N1N1MHY1azRrdw?oc=5",
+      "source": "LAist",
+      "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHFsX1ZTV1dCZHhrMmtjMVJKQWZWU3Rad0JZampfLXdsMDJiaHVVVnlYUW5tNnR6ckpwNC1reUFVdExTZWY4a19TcFZqTGVlamh0cnphSFc1bWtwZ3MtY2gtMDNOVFdPLVptX29qLXdMWlE5d1RKM3FiNlgzbjRYbWhUR0czVmoxbzg5S1d2N1N1MHY1azRrdw?oc=5\" target=\"_blank\">L.A. City Council District 3: What to know about the Valley runoff</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
     },
     {
       "id": "13c07a289774a25d",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNakhQUUp3RGhKY21kRDBGRUxyaUJGdXBnN25xS2tuS0hDU21iTVpyXzlJZlgxaDU0NU5MZGxYZ2xoa2tWOGdaTzhET1ktaUs0TWt5R0xlTmtVVHRMdmtHVXBHZ2gyWGwtVlRhcTJxekNZdTExTjVFZTlGZjlPM0xHZmNrMXR2OGJzaU5HRnNaMVPSAZYBQVVfeXFMT1RYZ0VkQUVKU2xCVE9oQnZIa2U4bWRhcU80YTJMNHRfblBIQlZrMzJKRGdJaEJVRXJPZDAwa2pwS212NDZsZHZIeDA2S1VlY0pvLV9JSGc0RVB0cHdpY1NzUnJUZExFelJyNEdac0d4RmZ1TTJXc3FINFFPN2UyZXJDYk5VXzFNaXZOaFVlV2FKUDBfN3B3?oc=5\" target=\"_blank\">Calif. extends eviction moratorium through June</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "adu"
-    },
-    {
-      "id": "7c80659061144802",
-      "title": "Redondo Beach Leads Legal Challenge Against State Housing Bill - patch.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZCQXVEemd3SWdySENoYnQ0X3Z3Q3p6MFZSdFFlTUs4U2xra1F2LW00ZklnRm5MeFY3Y0dJeTV3d1hVbTAwU240MVFYS1o3cEQzMzJyZ2FSWkp3N2xlNzNyMUtyREJoZ1lnemlUTzZ4SDFGdTV4dzQxczBiaEdYb0FLRUxmRGVPUmhVQlVpNmRzU3ZzTGY1TWRoa2NuTDdwVkIxcnhkWQ?oc=5",
-      "source": "patch.com",
-      "published": "Thu, 31 Mar 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZCQXVEemd3SWdySENoYnQ0X3Z3Q3p6MFZSdFFlTUs4U2xra1F2LW00ZklnRm5MeFY3Y0dJeTV3d1hVbTAwU240MVFYS1o3cEQzMzJyZ2FSWkp3N2xlNzNyMUtyREJoZ1lnemlUTzZ4SDFGdTV4dzQxczBiaEdYb0FLRUxmRGVPUmhVQlVpNmRzU3ZzTGY1TWRoa2NuTDdwVkIxcnhkWQ?oc=5\" target=\"_blank\">Redondo Beach Leads Legal Challenge Against State Housing Bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">patch.com</font>",
-      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
-      "category": "other"
     }
   ]
 }
