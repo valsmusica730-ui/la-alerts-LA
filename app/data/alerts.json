@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:43:48.536242+00:00",
+  "generated_at": "2026-12-19T15:15:01.866195+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3973,6 +3973,16 @@
       "category": "rent"
     },
     {
+      "id": "6a4b2fff55ce6bdd",
+      "title": "Hundreds attend LA hearing on regulation of Airbnb-style short-term rentals - Los Angeles Daily News",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUVhSODhBOVJYYWx6dl9venphTUI2djdudEJwSVJiaEs3MlVSUkpMZ3dCYnZfMHY4ZHl3cFQ1R01Od0xiVlVQenMyS3dBd2hiREZBczNPUzBCQjFhUXdQVjA3cGl4TDdrbEFtM1h2Vy0tYW1QTzVxck9xS0pJa1VvNk90THQxRF9ZMWFBU05TaFkzLWxjZDQ2SlpxckRLZ2ptdFNlSGdCUFVPdVk1NEFsem9wWWtHWjZMak5JaUxuVVlkY1h2NlkySkVHUkJ2T3ZI?oc=5",
+      "source": "Los Angeles Daily News",
+      "published": "Tue, 13 Jun 2017 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUVhSODhBOVJYYWx6dl9venphTUI2djdudEJwSVJiaEs3MlVSUkpMZ3dCYnZfMHY4ZHl3cFQ1R01Od0xiVlVQenMyS3dBd2hiREZBczNPUzBCQjFhUXdQVjA3cGl4TDdrbEFtM1h2Vy0tYW1QTzVxck9xS0pJa1VvNk90THQxRF9ZMWFBU05TaFkzLWxjZDQ2SlpxckRLZ2ptdFNlSGdCUFVPdVk1NEFsem9wWWtHWjZMak5JaUxuVVlkY1h2NlkySkVHUkJ2T3ZI?oc=5\" target=\"_blank\">Hundreds attend LA hearing on regulation of Airbnb-style short-term rentals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
+      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
+      "category": "policy"
+    },
+    {
       "id": "2124db607415e5d3",
       "title": "Senate Bill 10 threatens California’s initiative process - CalMatters",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzZ1WmFrdHZrdXp3dVVPNm1nV1lmX2pyMGp2VnRQNzE0cXlVNzh4TWtXR3QySmJ0dzJBanIwZWd4WXdzOW9TR0tDUl8yYVRiQk13WFBUbkJ1bnJEaDhtYW5xUXZWeHQ3LUc4cngtdUx4cGZaSy1reldJUVFJOG1GaDVWejVxOU5UalQ5Wl9MQ3RpZkVGdVRNMVphdzZwSVU?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVpXTm8wdlJ3ZUJoOUY4cVVkZXhPcnhZTDdweDI1MTUzZGhGMTB4WkxXS3g1RWZYUldxblFnMThhZ3RDQzZWVUhMWWI1d0pJc19ZVHNjZUpsMU5kald1UGc5SVhiM2REdjN6UEVKQXExdVJ4QlVLQTVscTVjQVdSV052aUFFZ1hPeTIxUEhaTm9adjMwUzJmbVdQUFRwbEstaVhaX1lrWdIBrwFBVV95cUxOYVRlaTRULTVwdXFLYnJPSTFZazRvek03QmJwMzNvNERaQjY2SFIycm5GYlIyZkpJa0NfQnJYaDBTam9ycktIYjl4a1JyQTRsTnBFRFJqWXBZUVdlT3F1Q3BocHpzR0VhQzQ3ZGZCT0o3eG8xQzd3Sy1EbzNoVmRwWUhNSTVEZEo2RjFhRFpFSGlmaXVaZ2RsdVhxbFEyaHBYU3VmOWVPdnMtU3NLd28w?oc=5\" target=\"_blank\">LA City Council approves right to legal counsel for evicted renters. How it works</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "policy"
-    },
-    {
-      "id": "4fdd5e4501850371",
-      "title": "LA Council Votes Tuesday on Right to Counsel Ordinance for Renters Facing Eviction - mynewsla.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2ROTWtGOGZaVnpobHdZemtGMFQ2UzRGanp2Nlh1VzhCTmxiS2N3bUpXelZRLWdTNTFmTVRPV1BxUWM0WllsSXN4SmtqR2RGNUkyMGdUQVNPVHdHZVNHcDc1OXloRjNhWG5abjlPaTM2QTNhMERYRlItcFBKUE4zZVJrSDIxeWhlZWxNSkRFc29za0tvYjFB?oc=5",
-      "source": "mynewsla.com",
-      "published": "Tue, 01 Apr 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2ROTWtGOGZaVnpobHdZemtGMFQ2UzRGanp2Nlh1VzhCTmxiS2N3bUpXelZRLWdTNTFmTVRPV1BxUWM0WllsSXN4SmtqR2RGNUkyMGdUQVNPVHdHZVNHcDc1OXloRjNhWG5abjlPaTM2QTNhMERYRlItcFBKUE4zZVJrSDIxeWhlZWxNSkRFc29za0tvYjFB?oc=5\" target=\"_blank\">LA Council Votes Tuesday on Right to Counsel Ordinance for Renters Facing Eviction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mynewsla.com</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "rent"
     }
   ]
 }
