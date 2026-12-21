@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:25:30.773197+00:00",
+  "generated_at": "2026-12-21T23:20:50.270287+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1273,6 +1273,16 @@
       "category": "rent"
     },
     {
+      "id": "12cedca39a7f2e66",
+      "title": "Here’s how new housing laws will affect Southern California - Los Angeles Daily News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjVQeTZDQ3hUcE9DRGhZVzZYV0REZmFvdmU2dDduS3hBT0cydjNfd0ttZ184SzBxUng4Q1htTUEzaHYwZ2ZVaUtlTVlwQWN1U0tMYmV2SDcxUlJ0M0lNSm9ZU2stcF9BZEJGMHhGRkVSRGNtZkFUeU1ra0hLNU9ObzZydlFxci1xdzRvdjFnY2ZMVEhLZVp6Z3h2czY?oc=5",
+      "source": "Los Angeles Daily News",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjVQeTZDQ3hUcE9DRGhZVzZYV0REZmFvdmU2dDduS3hBT0cydjNfd0ttZ184SzBxUng4Q1htTUEzaHYwZ2ZVaUtlTVlwQWN1U0tMYmV2SDcxUlJ0M0lNSm9ZU2stcF9BZEJGMHhGRkVSRGNtZkFUeU1ra0hLNU9ObzZydlFxci1xdzRvdjFnY2ZMVEhLZVp6Z3h2czY?oc=5\" target=\"_blank\">Here’s how new housing laws will affect Southern California</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "other"
+    },
+    {
       "id": "ada24e446a7d2dc2",
       "title": "LA Mayoral Race Highlights Limits of Housing Policy Power - SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdmlQdDJqaUxlNmh0UDlSZ0IzR3RfdkZBSGJlVXRmOTROMmh0UmVrdlRsa2psSndWNW1TRGZGU3luZ0RYbzUyUF9weGE5b2d1VUVNckJGY1FCbkV0M2J3UkdIa3RjSWlp?oc=5",
@@ -1943,6 +1953,16 @@
       "category": "zoning"
     },
     {
+      "id": "d0739aed55226788",
+      "title": "Damning reflection of California's housing apocalypse as law grad is forced to live in her parents shed - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd0xUR2dTc0h0eUJGLVhNcXBYckJKRHNXZDV1ZEZWZHRhV3Z4bXMyYWR6Qnd0N1BwV3lOVVpqOGZzbXIzeGpuVUdEampQRDk0dlVyNDBOU0xEWWFqSUVRNVpkZG1aSlFXOGhNVzRCb2V0Um9mYVowUmxRZzM5bjBFT2F4TzVHeGQ5ZmptTzFzbzFNRWJ1NTVubklFLUcxMlRPZ25VM2NpNE9rSWdmRm9WWjhNb2R6NTFsNU5BX1J6Mldjd2NYRzIxeUNoR3BJZ2syemFvZU1fV0w?oc=5",
+      "source": "New York Post",
+      "published": "Wed, 08 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd0xUR2dTc0h0eUJGLVhNcXBYckJKRHNXZDV1ZEZWZHRhV3Z4bXMyYWR6Qnd0N1BwV3lOVVpqOGZzbXIzeGpuVUdEampQRDk0dlVyNDBOU0xEWWFqSUVRNVpkZG1aSlFXOGhNVzRCb2V0Um9mYVowUmxRZzM5bjBFT2F4TzVHeGQ5ZmptTzFzbzFNRWJ1NTVubklFLUcxMlRPZ25VM2NpNE9rSWdmRm9WWjhNb2R6NTFsNU5BX1J6Mldjd2NYRzIxeUNoR3BJZ2syemFvZU1fV0w?oc=5\" target=\"_blank\">Damning reflection of California's housing apocalypse as law grad is forced to live in her parents shed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "other"
+    },
+    {
       "id": "ff7b411381f009d1",
       "title": "LA County Eyes Ban On Massive Data Centers Over Water, Energy Concerns - Patch",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFdIaDBzQ0tIUm9taTJjZjF3SFJwdGhHYkU1WF9URGRGTFgxRy10SjNLb1RJY1V3ZDA3V3RrWVAxLXgxTmNxeDJOeF82UDI3VHVqTTJZOUpkazN1TlFldEpJRERVYWdkb3RrQ3hfVEZ2cHBEWGJnSHBkU2FULUJoOU14ckJGOVEtbEJ3bjdaM1VRdk1NSTFuMDd5bnVWQ3pJLVZQMjUzQm9fcHPSAcABQVVfeXFMTlBkeXBmNGhaME1CVktuOHVkRjZHYk9wREZmUEZOVHRTSWRqYVBmcHFXMWg5VGg4WkQybEdsQWI0YmN4MnJLSURHQThsQUFvNmhqZEVxTGR2cWVMX3pCNGtFa01FaGltN1F3a3pwclZmUDZmYWwzU0dGTFVuam4wRjRvV2M5R1VweXhiZERCellvRFpCNVZhN3BlTjRaZi0tbXVPMmYxQTdlUll5ZkZheEtZTTNBeHZzMTEzeWhvVDZJ?oc=5",
@@ -2211,6 +2231,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOTV9OdkxpTmZEVDFjMnFSVFRtYjdmV2x0MTRvNHJuanlHcWhjcGZ2MG1SMm94bVJMeUlGejhTZEZDRDZWanNQcVM3dWRjbElqRzVQRlR0MDVVUk9NNFpJNi1yc2FoLWQ2SkdSQ202NXZ0bTVRWHl4ZmRwMDZOQU5aWW5VbGJZZFhSMFQ5M29GUVl1RTByTkZRY3NUTGZWUQ?oc=5\" target=\"_blank\">TV City project set to go before Planning Commission on Sept. 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beverly Press & Park Labrea News</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
+    },
+    {
+      "id": "6750f1552419542a",
+      "title": "Landlords, tenants clash in court over parking-to-ADU conversions across LA - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGkwUFRfTmZtUGlTQ3FMbWdZMkx0cUZSUE1WVms3blMxYmhaRzFISzg3QlN2LU9EUkY3R2ZLUHNMblpVcXhNNXBUMWctcU9WOU4yUUZUSDAtbktVRW5QWUJ4NkV6WE1JMWw1V2xQSmJYOTZWSVkwUTU3Qmd6TE5DWXRtNllkVWYwMU1OMWQ2UGE?oc=5",
+      "source": "The Real Deal",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxONGkwUFRfTmZtUGlTQ3FMbWdZMkx0cUZSUE1WVms3blMxYmhaRzFISzg3QlN2LU9EUkY3R2ZLUHNMblpVcXhNNXBUMWctcU9WOU4yUUZUSDAtbktVRW5QWUJ4NkV6WE1JMWw1V2xQSmJYOTZWSVkwUTU3Qmd6TE5DWXRtNllkVWYwMU1OMWQ2UGE?oc=5\" target=\"_blank\">Landlords, tenants clash in court over parking-to-ADU conversions across LA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "adu"
     },
     {
       "id": "4a42c251a580397a",
@@ -2731,6 +2761,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkplY2tGdEtEMFVaUFg4S2lDTGJfRHZtejBEdkxsR2g1Q3FfMkpNZ2U2UGhuRElJel8ycWRFUEpDclBhelljYzhWQVQzTWhXeWt1UE5pdzlYSHZZdHpPQVBTQmFvMnZZcDBzU09RdllBVXRXSDgxbk1uemJBdUozZGw4eGNxX1ROalJCaENxQ1BOTFh4cFYwRWFLckRrbW9VaEVzMkVpV0NJWC0tNlo5bmVhb2lXUQ?oc=5\" target=\"_blank\">Redondo Beach Planning Commission rejects mixed-use project at 401 Pacific Coast Highway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
+    },
+    {
+      "id": "fa28ae940b0c180c",
+      "title": "Governor Newsom Signs Bill to Lower ADU Costs - California YIMBY",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzRDUm9JVks1blFDalMwT05sMjI4bnU5WjRjaHhRTTNJLVVNdU9fU1I5WDg2bGZ2Z09oTjZqVi1sSVRrYmJOTVdpeGRrRVF6VXR5RUJLcW9YTDFZdEJJSFY2cTNuYS1YUWtVbVZEMjRUZlpxMlhreVZwdF9tMHZFbkxnVkhaNjQ0MndXTlZMNzViNzBWc0pzLQ?oc=5",
+      "source": "California YIMBY",
+      "published": "Tue, 29 Sep 2026 22:09:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzRDUm9JVks1blFDalMwT05sMjI4bnU5WjRjaHhRTTNJLVVNdU9fU1I5WDg2bGZ2Z09oTjZqVi1sSVRrYmJOTVdpeGRrRVF6VXR5RUJLcW9YTDFZdEJJSFY2cTNuYS1YUWtVbVZEMjRUZlpxMlhreVZwdF9tMHZFbkxnVkhaNjQ0MndXTlZMNzViNzBWc0pzLQ?oc=5\" target=\"_blank\">Governor Newsom Signs Bill to Lower ADU Costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">California YIMBY</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "adu"
     },
     {
       "id": "2a84bd61f86d0e6d",
@@ -4593,6 +4633,16 @@
       "category": "rent"
     },
     {
+      "id": "4a7ea70e41f7213c",
+      "title": "She couldn’t afford L.A. rent after law school. Her parents’ ADU came to the rescue - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWhLWEJKUVlJeFBzaTBRNjlrWXk3WlNhOF9WU0pHVnBaME9Ld1luNkszN3o5RzdSa0RTRUpQbHJWcmk1RXNzLXRkbVA4SjVyWXdQSHhpSXhOeS1VMFVoY3RQY0J6d2t5UF8zSmZIOGFCcDhSWnFtX29jbWVrc1p0azFUT1g0QkFqYlQtWGw4bXdOMV9fTXJGWVdKTTdkT1BLY1RheFhRWGFhT0RJZmlTdzdnbTBYR2xIYWJKTGlSLW5wSkc4dGhv?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Tue, 07 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWhLWEJKUVlJeFBzaTBRNjlrWXk3WlNhOF9WU0pHVnBaME9Ld1luNkszN3o5RzdSa0RTRUpQbHJWcmk1RXNzLXRkbVA4SjVyWXdQSHhpSXhOeS1VMFVoY3RQY0J6d2t5UF8zSmZIOGFCcDhSWnFtX29jbWVrc1p0azFUT1g0QkFqYlQtWGw4bXdOMV9fTXJGWVdKTTdkT1BLY1RheFhRWGFhT0RJZmlTdzdnbTBYR2xIYWJKTGlSLW5wSkc4dGhv?oc=5\" target=\"_blank\">She couldn’t afford L.A. rent after law school. Her parents’ ADU came to the rescue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "adu"
+    },
+    {
       "id": "e359ff71f9ac5fad",
       "title": "Go Big for Homes and Jobs: How AB 2011 Will Change the Game for Affordable Housing - spur.org",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmtlRUMwb0RqVHN5TExYVlRseWhJdnZFbWhTQUthUjNNc0EtUU9EY3V5anh1eWJsb1g5RzZLMVZkMDdmU1JmMGRReVF6QmRpVW01dldCa2E1WHNoS1dTUEpGdjNKTVNvQVB4MFFwNmdEbFc3VXJXRGZsVmRwMmwxRjJncFYtc041WXhGeF81NnhDVHc0U28zeG1tTkY4TVpyMHZLdWxPRThaVl9Y?oc=5",
@@ -4883,6 +4933,16 @@
       "category": "other"
     },
     {
+      "id": "aaa89602b98dec20",
+      "title": "LA ADU law — Parking Spaces Replaced by Backyard Units Sparks Tenant Backlash - The Korea Daily",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3NHMmVMTlhBUUhvNi1KWURpYzc4ZDZuSXFoVVVwMVpVTGF6S2FEaE9vMks1bEJhR2FHRWRIYlc2SkxIWDUzaWRSM285NmVxWGZuNHE2WXVic3dUNWQ3ZDNJRDAwcGgtUmhib1RlNEdMU0lGdDFfd0xMd3RVU2FZVXBYQ1lqZw?oc=5",
+      "source": "The Korea Daily",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3NHMmVMTlhBUUhvNi1KWURpYzc4ZDZuSXFoVVVwMVpVTGF6S2FEaE9vMks1bEJhR2FHRWRIYlc2SkxIWDUzaWRSM285NmVxWGZuNHE2WXVic3dUNWQ3ZDNJRDAwcGgtUmhib1RlNEdMU0lGdDFfd0xMd3RVU2FZVXBYQ1lqZw?oc=5\" target=\"_blank\">LA ADU law — Parking Spaces Replaced by Backyard Units Sparks Tenant Backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Daily</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "adu"
+    },
+    {
       "id": "41d9c29a41442d89",
       "title": "Lessons from L.A. on Transfer Taxes - RAND",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzhLa0hZRndOVnN2c1RWNFE0SnNVM3ljMkhKWWxoZ1FXLUhxNGFvYmNfanVjVXBaN0JQZUdPN1JUT29rcWZKSDZ1emtnek1xUU5FYm1VNk1qQnFkZElDcXIzV25xOFpsNDBCNHFwcGNMdTdNeUV3Nks3Ny1kcVZmUXptTzFtTXBoSGNZ?oc=5",
@@ -4941,66 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGxONTY4QUZaR1hrRnQyNFRxaDU2ZEdYYlAxNVJtazA2VURpTEV5WUpVNDZTQ1BLWEZLeFo0YWtPZE1ZeDU3RDhOSnZiYTZtVzJJM2VRaGxuYUJ1QldEVkpOMm1JU3N2X0lQVXN6eHJDWVVjYVFKNVh3RklnXzg3czVaWVVLN3NJZ2RFUXpJbFJydzZnLXRrT0tYQVJiUlZyN2VpaUZ3dzdlQWRrX0gtdFltS2Y4UQ?oc=5\" target=\"_blank\">2026 Election Results: Tim McOsker maintains lead over Jordan Rivers in race for LA City Council District 15</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Breeze</font>",
       "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
       "category": "adu"
-    },
-    {
-      "id": "f4495a44b97363bd",
-      "title": "LA Council Contemplates 1% in Allowable Rent Hikes for `Small’ Landlords - MyNewsLA.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV1pGM2ZYTmNIT1Z2XzRmWWhxWVFJWExrSTlGSUZfNElqUzVTaFlDSGJITHl1NVVPUFhGY3UtMGJLYVdJQjV2bno5Zm52RUgxek03MHpab3EzTHRsMmdxM0ZpeXJpbEI4SXB6T2o5SnA1ZzJyT2szVGRCZ1dOT3JlZE84VHZ4YUc1M1RudTlrSzI2M1phaXpWekFKc2oweDVHNzUyVU9fTnlCTXRKcVB0WW1sUQ?oc=5",
-      "source": "MyNewsLA.com",
-      "published": "Tue, 02 Dec 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPV1pGM2ZYTmNIT1Z2XzRmWWhxWVFJWExrSTlGSUZfNElqUzVTaFlDSGJITHl1NVVPUFhGY3UtMGJLYVdJQjV2bno5Zm52RUgxek03MHpab3EzTHRsMmdxM0ZpeXJpbEI4SXB6T2o5SnA1ZzJyT2szVGRCZ1dOT3JlZE84VHZ4YUc1M1RudTlrSzI2M1phaXpWekFKc2oweDVHNzUyVU9fTnlCTXRKcVB0WW1sUQ?oc=5\" target=\"_blank\">LA Council Contemplates 1% in Allowable Rent Hikes for `Small’ Landlords</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "rent"
-    },
-    {
-      "id": "64786d0043486605",
-      "title": "LA Council Contemplates Slight Increase for Rent Hikes - mynewsla.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXBwSVFRZnU4Mlc4WXFVanBEQlFnbUJKdzRsMUF5ZnRaZlFtM1hQdDR2TVRHLXItY2VXU0V1Wm1NRW1VRkJPTEgxVkZHOXNPUlg3bXc2Qld3R1RBZkNxc3plSHU2TTAxa0E1OHdZd01YcFF0YUFldnJWeFExbTRxWFlleVJqN3JibktRRzBOTTF2N3ZvUXNnaThDTHdHREh6dHM1SlUyaXFHdUNucnJyZXFqcXlrQQ?oc=5",
-      "source": "mynewsla.com",
-      "published": "Tue, 02 Dec 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXBwSVFRZnU4Mlc4WXFVanBEQlFnbUJKdzRsMUF5ZnRaZlFtM1hQdDR2TVRHLXItY2VXU0V1Wm1NRW1VRkJPTEgxVkZHOXNPUlg3bXc2Qld3R1RBZkNxc3plSHU2TTAxa0E1OHdZd01YcFF0YUFldnJWeFExbTRxWFlleVJqN3JibktRRzBOTTF2N3ZvUXNnaThDTHdHREh6dHM1SlUyaXFHdUNucnJyZXFqcXlrQQ?oc=5\" target=\"_blank\">LA Council Contemplates Slight Increase for Rent Hikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mynewsla.com</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "other"
-    },
-    {
-      "id": "b27d6f9be78995f5",
-      "title": "California Passes on Abundance – Jon Miltimore - Law & Liberty",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wSXZjbzY2aDAtS2ZzYlppa0xBdkF0QmtvUlBHVzJnMk96eThjTjRhQVRQNXc0eno3MERFT1EyalluX2piVlBfdXlYcWczbkZJNHdHcVVNWVJyekhEN2ZjMnZrMC0?oc=5",
-      "source": "Law & Liberty",
-      "published": "Tue, 02 Dec 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wSXZjbzY2aDAtS2ZzYlppa0xBdkF0QmtvUlBHVzJnMk96eThjTjRhQVRQNXc0eno3MERFT1EyalluX2piVlBfdXlYcWczbkZJNHdHcVVNWVJyekhEN2ZjMnZrMC0?oc=5\" target=\"_blank\">California Passes on Abundance – Jon Miltimore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Law & Liberty</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "other"
-    },
-    {
-      "id": "9f9ffbcaf66a321e",
-      "title": "From Scarcity to Abundance: Research and Strategies for Housing Policy - Terner Center",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenFCaFhFdVByU3NQeUJ5YUEyMUhwcGJtMktBZU15MC1kc05hSWp6ZkVkTUxIMTJqLV9CUkNrOE82QW5uQ3I0X2lPc0p3c21rc0JkZk9kZ3RMLTNRSjFkdmtLckJ3V1loOTZ4cldiWnlGRzMwM3NfOExWUzlrbFVMcGFnMjBrbjByQkdsZjBnTF9XUlpSMmlQemlMUlB5RGQxVkVoY25menRlcElfVWc?oc=5",
-      "source": "Terner Center",
-      "published": "Tue, 01 Aug 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOenFCaFhFdVByU3NQeUJ5YUEyMUhwcGJtMktBZU15MC1kc05hSWp6ZkVkTUxIMTJqLV9CUkNrOE82QW5uQ3I0X2lPc0p3c21rc0JkZk9kZ3RMLTNRSjFkdmtLckJ3V1loOTZ4cldiWnlGRzMwM3NfOExWUzlrbFVMcGFnMjBrbjByQkdsZjBnTF9XUlpSMmlQemlMUlB5RGQxVkVoY25menRlcElfVWc?oc=5\" target=\"_blank\">From Scarcity to Abundance: Research and Strategies for Housing Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terner Center</font>",
-      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
-      "category": "policy"
-    },
-    {
-      "id": "a765629436fbf8ea",
-      "title": "Measure A - LA County Homeless Services & Housing - LA County Homeless Services & Housing (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YX04wSXBrS3FuZVhhZ2pkc192VEtEN21MWmdBZWtzNTRha2s4YU42V3lWM0RJbkw3ZWxBcHFLTzlPM2xiYUU2SWU3OGx4aEY3ZWc?oc=5",
-      "source": "LA County Homeless Services & Housing (.gov)",
-      "published": "Tue, 01 Apr 2025 14:59:39 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YX04wSXBrS3FuZVhhZ2pkc192VEtEN21MWmdBZWtzNTRha2s4YU42V3lWM0RJbkw3ZWxBcHFLTzlPM2xiYUU2SWU3OGx4aEY3ZWc?oc=5\" target=\"_blank\">Measure A - LA County Homeless Services & Housing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA County Homeless Services & Housing (.gov)</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
-    },
-    {
-      "id": "4029e5daac50c744",
-      "title": "LA City Council approves right to legal counsel for evicted renters. How it works - NBC Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVpXTm8wdlJ3ZUJoOUY4cVVkZXhPcnhZTDdweDI1MTUzZGhGMTB4WkxXS3g1RWZYUldxblFnMThhZ3RDQzZWVUhMWWI1d0pJc19ZVHNjZUpsMU5kald1UGc5SVhiM2REdjN6UEVKQXExdVJ4QlVLQTVscTVjQVdSV052aUFFZ1hPeTIxUEhaTm9adjMwUzJmbVdQUFRwbEstaVhaX1lrWdIBrwFBVV95cUxOYVRlaTRULTVwdXFLYnJPSTFZazRvek03QmJwMzNvNERaQjY2SFIycm5GYlIyZkpJa0NfQnJYaDBTam9ycktIYjl4a1JyQTRsTnBFRFJqWXBZUVdlT3F1Q3BocHpzR0VhQzQ3ZGZCT0o3eG8xQzd3Sy1EbzNoVmRwWUhNSTVEZEo2RjFhRFpFSGlmaXVaZ2RsdVhxbFEyaHBYU3VmOWVPdnMtU3NLd28w?oc=5",
-      "source": "NBC Los Angeles",
-      "published": "Tue, 01 Apr 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVpXTm8wdlJ3ZUJoOUY4cVVkZXhPcnhZTDdweDI1MTUzZGhGMTB4WkxXS3g1RWZYUldxblFnMThhZ3RDQzZWVUhMWWI1d0pJc19ZVHNjZUpsMU5kald1UGc5SVhiM2REdjN6UEVKQXExdVJ4QlVLQTVscTVjQVdSV052aUFFZ1hPeTIxUEhaTm9adjMwUzJmbVdQUFRwbEstaVhaX1lrWdIBrwFBVV95cUxOYVRlaTRULTVwdXFLYnJPSTFZazRvek03QmJwMzNvNERaQjY2SFIycm5GYlIyZkpJa0NfQnJYaDBTam9ycktIYjl4a1JyQTRsTnBFRFJqWXBZUVdlT3F1Q3BocHpzR0VhQzQ3ZGZCT0o3eG8xQzd3Sy1EbzNoVmRwWUhNSTVEZEo2RjFhRFpFSGlmaXVaZ2RsdVhxbFEyaHBYU3VmOWVPdnMtU3NLd28w?oc=5\" target=\"_blank\">LA City Council approves right to legal counsel for evicted renters. How it works</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "policy"
     }
   ]
 }
