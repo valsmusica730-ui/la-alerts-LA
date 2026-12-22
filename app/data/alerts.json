@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:43:25.888683+00:00",
+  "generated_at": "2026-12-22T12:16:58.729991+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2053,6 +2053,16 @@
       "category": "other"
     },
     {
+      "id": "7a8528614e144b96",
+      "title": "Prop 33: California voters reject measure to expand rent control - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0RmUTkwRUxfd0JVcmNMYTN3dEhQQnNIRkNnQW9va2RtWGJsYUd3VWNVUU91ZlpFQnRQLVJIRy10Yk8zTFJVUTdfSGxPSkJKYkJYQlVOcUJJcWlKZVFHbXN5V0pNRm1DYVdCTjVONUlFbGFWN1F6UmVVSUZWNGF6bGc4VVdsY0ZuaEd4TTlqWFhtd1UzTlFn0gGcAUFVX3lxTE91NWFBc1IycUJOXzQxWjR4MXJ4MHZzMXdFZXBIeXlGZ0ZFSW4wWUhSUWFoOHVjT0MtSERPTHVwZFVHV3RDalZKODBQSEUtNTVkbFhrTlJaTkVqdlJfYmlqTVNqck43bXVNYkZRblJObGpJNjFiNFlQXzFBcDhUWTlHX2o5YVZUNmIwdFJjLUNYcjUxYkJSVFBacnhUQg?oc=5",
+      "source": "ABC7 Los Angeles",
+      "published": "Wed, 06 Nov 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0RmUTkwRUxfd0JVcmNMYTN3dEhQQnNIRkNnQW9va2RtWGJsYUd3VWNVUU91ZlpFQnRQLVJIRy10Yk8zTFJVUTdfSGxPSkJKYkJYQlVOcUJJcWlKZVFHbXN5V0pNRm1DYVdCTjVONUlFbGFWN1F6UmVVSUZWNGF6bGc4VVdsY0ZuaEd4TTlqWFhtd1UzTlFn0gGcAUFVX3lxTE91NWFBc1IycUJOXzQxWjR4MXJ4MHZzMXdFZXBIeXlGZ0ZFSW4wWUhSUWFoOHVjT0MtSERPTHVwZFVHV3RDalZKODBQSEUtNTVkbFhrTlJaTkVqdlJfYmlqTVNqck43bXVNYkZRblJObGpJNjFiNFlQXzFBcDhUWTlHX2o5YVZUNmIwdFJjLUNYcjUxYkJSVFBacnhUQg?oc=5\" target=\"_blank\">Prop 33: California voters reject measure to expand rent control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
+    },
+    {
       "id": "a8987e7199e1df72",
       "title": "LA County Heat Ordinance: Building Cool & Healthy Homes - ICF",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEFkNUJoT1RHVmNza3BCVjF5NmlPM3h1dFk3WDltdVE0MDZiSGJjV3pvcVF3LTk4ZFdtM0lrYWJ0Q2hXeVVLcUkyTlNYcFNCWjljeVd0LWRjdnE3eU1oY1lMVXc0RkQySU5MMFV6VVNNQ2stUkxSS0RUN0taWHBOV2h5NHg?oc=5",
@@ -2791,6 +2801,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxON3ZSVFJST1VoZU9OWU9zOGk1LXNoSFp3bTBDVUZxeE9GWGdmWkdQYUl0S09ESkFFODVWaGc4NE93cjBzcmRhdzZlSWRWSVB5QXFOUVExOS03bEo4NkEzYzk5RmEwdklEUklLUHBpZHNXanNyWDRzRTZUTE1mamR0LV9vcmlJbjljMW9TMEdyZ0lZUWIzV3c?oc=5\" target=\"_blank\">California Housing Laws That Go into Effect in 2025</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terner Center</font>",
       "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
       "category": "other"
+    },
+    {
+      "id": "e5d7936f6ae7e831",
+      "title": "These cities could see big changes in rent control if Prop. 33 passes - CalMatters",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhaS05X0tPeXpad3RjQnBvNGVfVW1EWWk1Y25Xb0FJZ1d2NmU3dURlQ1J2OVQyU1pxMFNIN211dE5OTWFFR3QyRDhnM0dvYmQzQ3JjNE1QNUFDclo1YTd2d0RZUGE?oc=5",
+      "source": "CalMatters",
+      "published": "Tue, 29 Oct 2024 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhaS05X0tPeXpad3RjQnBvNGVfVW1EWWk1Y25Xb0FJZ1d2NmU3dURlQ1J2OVQyU1pxMFNIN211dE5OTWFFR3QyRDhnM0dvYmQzQ3JjNE1QNUFDclo1YTd2d0RZUGE?oc=5\" target=\"_blank\">These cities could see big changes in rent control if Prop. 33 passes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
     },
     {
       "id": "7d3f35c069c62339",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUFTdXZEN2VHZ2R6RFpxOUlrNnhSVFU0QTRTbmt4S3lkZGRWTnBqZ2JzbzhhNzRXMjluME1ieGc2cDV1R0lTSHpZZlR1YXJpeGpqZUZyQkR4SHJhTkNRZUUybU05aWVMLXVKdDltb2dzajB2N2RkdXp6NHBwdndoODJNYmVOcHdnVmc3aHA0OGtNeXZzeHYtTnAtTHBkNzM1enFhSjFhUlUyaVdoOEZFc0tRWUxVTHlYa3Jzbzd5dFRmQXN0Nnk0MkdxdWg3NE9tR2cxT1hn?oc=5\" target=\"_blank\">LA County expands parking restrictions for RVs and large vehicles in unincorporated communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "other"
-    },
-    {
-      "id": "b2896336e93e19ea",
-      "title": "Housing policy can be win-win for buyers, builders, and owners - Reason Magazine",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ja04ybWt2MV9wWVc4aGVlSk0xa1pEaFdQUzNBM0Iwa1B1MmU0VXRIX0VxLWthSHdYUUl4ZWpJOXNydXp4YkRaejNzQXRqMjJaS2IwaFJZblZyS1FFaFRwN0gwck1mNnFpRWEtag?oc=5",
-      "source": "Reason Magazine",
-      "published": "Tue, 03 Feb 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ja04ybWt2MV9wWVc4aGVlSk0xa1pEaFdQUzNBM0Iwa1B1MmU0VXRIX0VxLWthSHdYUUl4ZWpJOXNydXp4YkRaejNzQXRqMjJaS2IwaFJZblZyS1FFaFRwN0gwck1mNnFpRWEtag?oc=5\" target=\"_blank\">Housing policy can be win-win for buyers, builders, and owners</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reason Magazine</font>",
-      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
-      "category": "policy"
-    },
-    {
-      "id": "855f7bd00c121e39",
-      "title": "Council committee holds off on ballot proposal to reform Measure ULA - Our Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFKWEVBVTYxU1FvTnBVNGZYTW55THAwNWVtZ1hjaEhfUlhHcFF2aEE2ekpqQ3ktNFJEX1NXbE1GYTU0M29oenRSaDlrd056dk5fOHZTMVhYdzJFaWZVdG05R2ZISWtnXzVXV3JnRXhxbG9UN1hJSV96VzZzRDVYT3VIM25sUDVFZ0VoUXRDaXNhalhESGJiM0RkZGRBelM5U1BKQWJJaW8tZw?oc=5",
-      "source": "Our Weekly",
-      "published": "Tue, 02 Jun 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFKWEVBVTYxU1FvTnBVNGZYTW55THAwNWVtZ1hjaEhfUlhHcFF2aEE2ekpqQ3ktNFJEX1NXbE1GYTU0M29oenRSaDlrd056dk5fOHZTMVhYdzJFaWZVdG05R2ZISWtnXzVXV3JnRXhxbG9UN1hJSV96VzZzRDVYT3VIM25sUDVFZ0VoUXRDaXNhalhESGJiM0RkZGRBelM5U1BKQWJJaW8tZw?oc=5\" target=\"_blank\">Council committee holds off on ballot proposal to reform Measure ULA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Our Weekly</font>",
-      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
-      "category": "tax"
     }
   ]
 }
