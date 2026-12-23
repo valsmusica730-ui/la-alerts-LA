@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:01:32.513600+00:00",
+  "generated_at": "2026-12-23T06:43:19.148513+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3453,6 +3453,16 @@
       "category": "zoning"
     },
     {
+      "id": "b88d8e8171bb0c68",
+      "title": "Newsom oversaw big changes to housing policy. What does California have to show for it? - capradio.org",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzdkQjhfdnlCVFZQQnNpVkZXY3BNekpfN1ozdFA0bDMyVnNrdldUdGFLeFItRVBwWjZUUWEzUlBmeDdmbWdELW5jMlJlWENHTUVFYzc5NHBkMzcyREJDdEpqTnJra2V4MmpqT2JyRnFBRzY1OFBkZWs2eEp0Z21LWHNMWldZVnBaLUJKbk14SHlDVm9WeVp6MHZyRlZKRlItR1NQemtva0RmanB0Sjhxbl9WT3o0azc4VVFoQUNwMFFUNnc4WXdzdllNQQ?oc=5",
+      "source": "capradio.org",
+      "published": "Tue, 22 Dec 2026 23:14:22 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzdkQjhfdnlCVFZQQnNpVkZXY3BNekpfN1ozdFA0bDMyVnNrdldUdGFLeFItRVBwWjZUUWEzUlBmeDdmbWdELW5jMlJlWENHTUVFYzc5NHBkMzcyREJDdEpqTnJra2V4MmpqT2JyRnFBRzY1OFBkZWs2eEp0Z21LWHNMWldZVnBaLUJKbk14SHlDVm9WeVp6MHZyRlZKRlItR1NQemtva0RmanB0Sjhxbl9WT3o0azc4VVFoQUNwMFFUNnc4WXdzdllNQQ?oc=5\" target=\"_blank\">Newsom oversaw big changes to housing policy. What does California have to show for it?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">capradio.org</font>",
+      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
+      "category": "policy"
+    },
+    {
       "id": "b789658c75361eea",
       "title": "Los Angeles receives $72M for affordable housing projects in DTLA, San Pedro - 2 Urban Girls",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT19UR1hLSTFsRGh2SElVY2IxRlBfWUxCNnZIWG5qX2Z5eDNNcW1qWUR1LWtncGx4N3BsRWU2UjhCU0ZXN3JUVjBmZ1Jac090cFJhQW9yT2ZjVmxCZWwxcDN2M2txNHFTZzZoUVVIR05qVXZwRzhIYUp4RDhQUGE1ZFFha3VkcVh3czMtX2EwWEF0dWd4Sk84ZDZHY2ZlZ3dCSEdhUXctN1UwWEE?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "LA Local",
       "published": "Tue, 03 Mar 2026 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTktkOEpJVmRHb3pEekRCeEdWaHZ0eTZxZmdtUC1mWW9yTWRFNzVZS0RvWGF3VHo0YVhsUXBBbTM2aXNJNjVyZEQzaldhV05zbjh0d202NUV6YkgxZXYtT3MzdldoQldTb3lWOEVxckNUS056S0VxUndzanlvLURsYVhDeFhoNHBGdmNvRmxVekVXOVJkTUZwcEtRVElLSUlWTEVjSjN3MGJXV0tlU2Y2VDhQT0hFd1NhNllycjB3OEdXdHpP?oc=5\" target=\"_blank\">LA County RV Parking Restrictions Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA Local</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
-    },
-    {
-      "id": "62d5a857a09914b7",
-      "title": "LA County expands parking restrictions for RVs and large vehicles in unincorporated communities - LAist",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUFTdXZEN2VHZ2R6RFpxOUlrNnhSVFU0QTRTbmt4S3lkZGRWTnBqZ2JzbzhhNzRXMjluME1ieGc2cDV1R0lTSHpZZlR1YXJpeGpqZUZyQkR4SHJhTkNRZUUybU05aWVMLXVKdDltb2dzajB2N2RkdXp6NHBwdndoODJNYmVOcHdnVmc3aHA0OGtNeXZzeHYtTnAtTHBkNzM1enFhSjFhUlUyaVdoOEZFc0tRWUxVTHlYa3Jzbzd5dFRmQXN0Nnk0MkdxdWg3NE9tR2cxT1hn?oc=5",
-      "source": "LAist",
-      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUFTdXZEN2VHZ2R6RFpxOUlrNnhSVFU0QTRTbmt4S3lkZGRWTnBqZ2JzbzhhNzRXMjluME1ieGc2cDV1R0lTSHpZZlR1YXJpeGpqZUZyQkR4SHJhTkNRZUUybU05aWVMLXVKdDltb2dzajB2N2RkdXp6NHBwdndoODJNYmVOcHdnVmc3aHA0OGtNeXZzeHYtTnAtTHBkNzM1enFhSjFhUlUyaVdoOEZFc0tRWUxVTHlYa3Jzbzd5dFRmQXN0Nnk0MkdxdWg3NE9tR2cxT1hn?oc=5\" target=\"_blank\">LA County expands parking restrictions for RVs and large vehicles in unincorporated communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "other"
     }
