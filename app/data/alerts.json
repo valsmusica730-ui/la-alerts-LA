@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:29:31.994569+00:00",
+  "generated_at": "2026-12-23T20:17:29.304147+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3473,6 +3473,16 @@
       "category": "policy"
     },
     {
+      "id": "870943da69a04f83",
+      "title": "Newsom oversaw big changes to housing policy. What does California have to show for it? - KPBS",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbzRwcWZ3ZnRRMDBtbHBnTFZJV250M1FQVFNmNUdBOEF3WnpzNjNNTU5QdHpxWHpNRkw3STlVM2Y2V000VmJyR0dDeTJTb2E1WUpOYmFSX20yQmh2LVhTRzN0LUJqZm9XNWdtLWNVTW14VGNuVEg4YkxCMEs2LWdVYWxfeWg1T0dLSEt3NGlKaVBKMDhsQ0RtX3JyaWNGbG5wSkVORTBTV19Fd0xpYjFoX29pN0NOcTR3OUxNT0xVNHlSMUNad2NWR29qNA?oc=5",
+      "source": "KPBS",
+      "published": "Tue, 22 Dec 2026 19:45:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQbzRwcWZ3ZnRRMDBtbHBnTFZJV250M1FQVFNmNUdBOEF3WnpzNjNNTU5QdHpxWHpNRkw3STlVM2Y2V000VmJyR0dDeTJTb2E1WUpOYmFSX20yQmh2LVhTRzN0LUJqZm9XNWdtLWNVTW14VGNuVEg4YkxCMEs2LWdVYWxfeWg1T0dLSEt3NGlKaVBKMDhsQ0RtX3JyaWNGbG5wSkVORTBTV19Fd0xpYjFoX29pN0NOcTR3OUxNT0xVNHlSMUNad2NWR29qNA?oc=5\" target=\"_blank\">Newsom oversaw big changes to housing policy. What does California have to show for it?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KPBS</font>",
+      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
+      "category": "policy"
+    },
+    {
       "id": "b789658c75361eea",
       "title": "Los Angeles receives $72M for affordable housing projects in DTLA, San Pedro - 2 Urban Girls",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT19UR1hLSTFsRGh2SElVY2IxRlBfWUxCNnZIWG5qX2Z5eDNNcW1qWUR1LWtncGx4N3BsRWU2UjhCU0ZXN3JUVjBmZ1Jac090cFJhQW9yT2ZjVmxCZWwxcDN2M2txNHFTZzZoUVVIR05qVXZwRzhIYUp4RDhQUGE1ZFFha3VkcVh3czMtX2EwWEF0dWd4Sk84ZDZHY2ZlZ3dCSEdhUXctN1UwWEE?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3NHMmVMTlhBUUhvNi1KWURpYzc4ZDZuSXFoVVVwMVpVTGF6S2FEaE9vMks1bEJhR2FHRWRIYlc2SkxIWDUzaWRSM285NmVxWGZuNHE2WXVic3dUNWQ3ZDNJRDAwcGgtUmhib1RlNEdMU0lGdDFfd0xMd3RVU2FZVXBYQ1lqZw?oc=5\" target=\"_blank\">LA ADU law — Parking Spaces Replaced by Backyard Units Sparks Tenant Backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Daily</font>",
       "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
       "category": "adu"
-    },
-    {
-      "id": "41d9c29a41442d89",
-      "title": "Lessons from L.A. on Transfer Taxes - RAND",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzhLa0hZRndOVnN2c1RWNFE0SnNVM3ljMkhKWWxoZ1FXLUhxNGFvYmNfanVjVXBaN0JQZUdPN1JUT29rcWZKSDZ1emtnek1xUU5FYm1VNk1qQnFkZElDcXIzV25xOFpsNDBCNHFwcGNMdTdNeUV3Nks3Ny1kcVZmUXptTzFtTXBoSGNZ?oc=5",
-      "source": "RAND",
-      "published": "Tue, 03 Nov 2026 04:04:11 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzhLa0hZRndOVnN2c1RWNFE0SnNVM3ljMkhKWWxoZ1FXLUhxNGFvYmNfanVjVXBaN0JQZUdPN1JUT29rcWZKSDZ1emtnek1xUU5FYm1VNk1qQnFkZElDcXIzV25xOFpsNDBCNHFwcGNMdTdNeUV3Nks3Ny1kcVZmUXptTzFtTXBoSGNZ?oc=5\" target=\"_blank\">Lessons from L.A. on Transfer Taxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RAND</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
     }
   ]
 }
