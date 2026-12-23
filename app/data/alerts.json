@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:43:19.148513+00:00",
+  "generated_at": "2026-12-23T14:29:31.994569+00:00",
   "total": 500,
   "alerts": [
     {
@@ -419,6 +419,16 @@
       "source": "MyNewsLA.com",
       "published": "Wed, 27 Jul 2022 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkE2ZkhPS0s1WHJ0cUpHOFZ6ci1KZUwxRzlFQ0hYcUU5WTA4LXFUUG45dHU3ZnVQTmdvTzUwQWh2Mk1yZHl0R1lQN0F6Y0FZTkFRVVF4VG56WU05QWFwNzA2ZzVzS0MtM3psSFJxdnp1bTFwR1JaRFM2ZHJqUFVtcTJscHpldUpWTkhBdWZ6VzhyWFJQZGVmd3UxMlRzU0x5ZTdUR2cxeEszTWt1RVhr?oc=5\" target=\"_blank\">LA City Council Could Make Changes to COVID-19 Eviction Moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
+      "id": "96780fda232ff75b",
+      "title": "Los Angeles extends eviction moratorium, despite pleas from landlords - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUdmQ1JkaGF3RnFHcXlRZGVxekdrWXpzbUdNRzA4YTl2bnZjaW9FRTIybjRhRW05TXRoUXhWRFo5Mm93MVJJbnhBMVJPeHZKVlowdzBPYndjMW9kMnNjcUVNTVp6TGY1aXgwRHNZbHhXcnczZTR3eTNWaGtMUWVfNDd3d9IBiAFBVV95cUxQQS1KWWtWamVkMEM4eGZ1TnBzaXl6TFMxTUpSakpYU29hTW5XLVNIQWhoaktLZVVsb01DUFFXeW16SHBTUXViZEFiU2o1c2M0cktyWTM4UF8xVDhmQldaUFczREdfVk02dkV1QWhRWG9VbkJQTFdkdHl1bmtvbXlKRW9DZVZLcGow?oc=5",
+      "source": "ABC7 Los Angeles",
+      "published": "Wed, 27 Jul 2022 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUdmQ1JkaGF3RnFHcXlRZGVxekdrWXpzbUdNRzA4YTl2bnZjaW9FRTIybjRhRW05TXRoUXhWRFo5Mm93MVJJbnhBMVJPeHZKVlowdzBPYndjMW9kMnNjcUVNTVp6TGY1aXgwRHNZbHhXcnczZTR3eTNWaGtMUWVfNDd3d9IBiAFBVV95cUxQQS1KWWtWamVkMEM4eGZ1TnBzaXl6TFMxTUpSakpYU29hTW5XLVNIQWhoaktLZVVsb01DUFFXeW16SHBTUXViZEFiU2o1c2M0cktyWTM4UF8xVDhmQldaUFczREdfVk02dkV1QWhRWG9VbkJQTFdkdHl1bmtvbXlKRW9DZVZLcGow?oc=5\" target=\"_blank\">Los Angeles extends eviction moratorium, despite pleas from landlords</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
     },
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzhLa0hZRndOVnN2c1RWNFE0SnNVM3ljMkhKWWxoZ1FXLUhxNGFvYmNfanVjVXBaN0JQZUdPN1JUT29rcWZKSDZ1emtnek1xUU5FYm1VNk1qQnFkZElDcXIzV25xOFpsNDBCNHFwcGNMdTdNeUV3Nks3Ny1kcVZmUXptTzFtTXBoSGNZ?oc=5\" target=\"_blank\">Lessons from L.A. on Transfer Taxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RAND</font>",
       "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
       "category": "tax"
-    },
-    {
-      "id": "c1ddb2d0200f5a01",
-      "title": "LA County RV Parking Restrictions Explained - LA Local",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTktkOEpJVmRHb3pEekRCeEdWaHZ0eTZxZmdtUC1mWW9yTWRFNzVZS0RvWGF3VHo0YVhsUXBBbTM2aXNJNjVyZEQzaldhV05zbjh0d202NUV6YkgxZXYtT3MzdldoQldTb3lWOEVxckNUS056S0VxUndzanlvLURsYVhDeFhoNHBGdmNvRmxVekVXOVJkTUZwcEtRVElLSUlWTEVjSjN3MGJXV0tlU2Y2VDhQT0hFd1NhNllycjB3OEdXdHpP?oc=5",
-      "source": "LA Local",
-      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTktkOEpJVmRHb3pEekRCeEdWaHZ0eTZxZmdtUC1mWW9yTWRFNzVZS0RvWGF3VHo0YVhsUXBBbTM2aXNJNjVyZEQzaldhV05zbjh0d202NUV6YkgxZXYtT3MzdldoQldTb3lWOEVxckNUS056S0VxUndzanlvLURsYVhDeFhoNHBGdmNvRmxVekVXOVJkTUZwcEtRVElLSUlWTEVjSjN3MGJXV0tlU2Y2VDhQT0hFd1NhNllycjB3OEdXdHpP?oc=5\" target=\"_blank\">LA County RV Parking Restrictions Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LA Local</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
     }
   ]
 }
