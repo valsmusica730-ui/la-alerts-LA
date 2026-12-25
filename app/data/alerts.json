@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:58:14.117293+00:00",
+  "generated_at": "2026-12-25T07:21:02.278151+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3663,6 +3663,16 @@
       "category": "zoning"
     },
     {
+      "id": "da8d28d4ae7ad256",
+      "title": "Saks mega-project clears key hurdle in Beverly Hills - The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTRtQU1XU0hDSHlhNEpLMEdGTFczam5yNU5BYW8zUUxRTTZHMHNXbHRpNWUwRHJ2MllCNEUyMjV4b0xGeWpWVU5GUGx6bEN6NTNSSENQYjBJWlVMYS1oNnJEWHl3aXZXQnRqb0ZlRkpjZ2VObzJwWXhVSkVBMHFpaEZmcjJ3dzZ6ckJlSWl4b1hQcDFEemZQQlhLaW4?oc=5",
+      "source": "The Real Deal",
+      "published": "Tue, 19 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTRtQU1XU0hDSHlhNEpLMEdGTFczam5yNU5BYW8zUUxRTTZHMHNXbHRpNWUwRHJ2MllCNEUyMjV4b0xGeWpWVU5GUGx6bEN6NTNSSENQYjBJWlVMYS1oNnJEWHl3aXZXQnRqb0ZlRkpjZ2VObzJwWXhVSkVBMHFpaEZmcjJ3dzZ6ckJlSWl4b1hQcDFEemZQQlhLaW4?oc=5\" target=\"_blank\">Saks mega-project clears key hurdle in Beverly Hills</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "other"
+    },
+    {
       "id": "ce64a6efdb72075d",
       "title": "Los Angeles Landlords Fail To Overturn Eviction Moratorium - KQED",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXlCa1U4N1I2RVRtcVlWM2JtRDdxYkRPcmIwQUcyamxGaW9kQ0ctNXBuV3NfajFsUUJpZXRPUldESzdob3NoWEVoVW00dXJZYWloX0xKczBEUWsyR0pnSGVybTIyNzBHMlZ6Q2d5UDdJV3ZUNGM1bHhpVmVZall2Wl9VTEkyTDZUdnd3Zkg2Qk5aLTFZdVduaw?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNZG8tSlBQU21vZEFlbkpPWGZ1bU5pRGxtTk90RVdNcjhpMllUcnRhSVZDbWJYRldHdGI3b25wSjRjTV9lRjVQT2h0Z0g4c2J4dzdNR0dSdjF1d0U2d19ySnFEenRmaVJTV0hObTJRUXpBWUh0RXFyS1J4ZFpJNW9zN1BHVWRUTkF6TVBlME5rdElBX0J1X21VcGJWVzJ4QXhScnhyRkNXUFhhMXR5dHR2Q1kxWW1vajBPcFJOag?oc=5\" target=\"_blank\">Measure exempting Pacific Palisades from LA mansion tax headed for November ballot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
       "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
       "category": "tax"
-    },
-    {
-      "id": "9715f173b4430c81",
-      "title": "Forced Labor Import Ban List Expanded - Sandler, Travis & Rosenberg, P.A.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2hSbk9sWkN0M3NQaFI1X2Vmb1JQb0FJZ3B5dkZQVUVtSndBOENQaVBuVGdzaUl0WkxmN0hPc3RZeUt0V1dUanhJN2ZBMkVWaE9HMVVlT2YxQm91bVdnOThUX0xVVlg4cmRHSnVQcGIyVXBTdHpHRTdoa2EyT1IxQmQ4bTZCTlZXRHFILV9kQklkNUQ0bllYeW1IZThXV1FKeXhVNGlqWTcxRlp2cUwzY0tCMlFUdzBndG1aaw?oc=5",
-      "source": "Sandler, Travis & Rosenberg, P.A.",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2hSbk9sWkN0M3NQaFI1X2Vmb1JQb0FJZ3B5dkZQVUVtSndBOENQaVBuVGdzaUl0WkxmN0hPc3RZeUt0V1dUanhJN2ZBMkVWaE9HMVVlT2YxQm91bVdnOThUX0xVVlg4cmRHSnVQcGIyVXBTdHpHRTdoa2EyT1IxQmQ4bTZCTlZXRHFILV9kQklkNUQ0bllYeW1IZThXV1FKeXhVNGlqWTcxRlp2cUwzY0tCMlFUdzBndG1aaw?oc=5\" target=\"_blank\">Forced Labor Import Ban List Expanded</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sandler, Travis & Rosenberg, P.A.</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "other"
     }
   ]
 }
