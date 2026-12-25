@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:55:58.277569+00:00",
+  "generated_at": "2026-12-25T00:58:14.117293+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3483,6 +3483,16 @@
       "category": "policy"
     },
     {
+      "id": "6719faf57d297426",
+      "title": "Newsom Oversaw Big Changes to Housing Policy. What Does California Have to Show for It? - KQED",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iNDhxcEUyWlliRlNkZ2VOWl8zUk1tc2hieFBjSjlIVVg4djJ1WVRKTEUySEoxTWRUblFHUVdoTW1XTUFJQzJ2Ry1sVlN6Wmh3NmY0cHBsbU5CZWg1a0NPT0ZBWXpmYW5lUWcwampHbUZEUmktMjFkQg?oc=5",
+      "source": "KQED",
+      "published": "Tue, 22 Dec 2026 15:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1iNDhxcEUyWlliRlNkZ2VOWl8zUk1tc2hieFBjSjlIVVg4djJ1WVRKTEUySEoxTWRUblFHUVdoTW1XTUFJQzJ2Ry1sVlN6Wmh3NmY0cHBsbU5CZWg1a0NPT0ZBWXpmYW5lUWcwampHbUZEUmktMjFkQg?oc=5\" target=\"_blank\">Newsom Oversaw Big Changes to Housing Policy. What Does California Have to Show for It?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KQED</font>",
+      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
+      "category": "policy"
+    },
+    {
       "id": "b789658c75361eea",
       "title": "Los Angeles receives $72M for affordable housing projects in DTLA, San Pedro - 2 Urban Girls",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT19UR1hLSTFsRGh2SElVY2IxRlBfWUxCNnZIWG5qX2Z5eDNNcW1qWUR1LWtncGx4N3BsRWU2UjhCU0ZXN3JUVjBmZ1Jac090cFJhQW9yT2ZjVmxCZWwxcDN2M2txNHFTZzZoUVVIR05qVXZwRzhIYUp4RDhQUGE1ZFFha3VkcVh3czMtX2EwWEF0dWd4Sk84ZDZHY2ZlZ3dCSEdhUXctN1UwWEE?oc=5",
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2hSbk9sWkN0M3NQaFI1X2Vmb1JQb0FJZ3B5dkZQVUVtSndBOENQaVBuVGdzaUl0WkxmN0hPc3RZeUt0V1dUanhJN2ZBMkVWaE9HMVVlT2YxQm91bVdnOThUX0xVVlg4cmRHSnVQcGIyVXBTdHpHRTdoa2EyT1IxQmQ4bTZCTlZXRHFILV9kQklkNUQ0bllYeW1IZThXV1FKeXhVNGlqWTcxRlp2cUwzY0tCMlFUdzBndG1aaw?oc=5\" target=\"_blank\">Forced Labor Import Ban List Expanded</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sandler, Travis & Rosenberg, P.A.</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "other"
-    },
-    {
-      "id": "ee45734bb8895d87",
-      "title": "Over Half of Short-Term Rentals Advertised in LA Don't Comply With City's Home Sharing Ordinance - Yo! Venice!",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0ZlSGZQaVVMbzhOVkNMT2U1cjVrUU82c2hLdm5QY250WGtnT0syTTlKTmgtVm1SaVV0UFVNV2ZyVnVQZ2FpbGR4OE5zVERxbFp2LUNsY1FrUnNVeGNROUtFYmxncDh4c2JXTTY5MzNXNzhRMVQ5NlYtenNVUElnTGszdXBDTEphdk5xbHNFd09sTEZMLWJnTWNPM3FCd2sxTjU0ZzRaS21HLWw1UFBfSi16bThkNl9FSlYzdGt5bGNCV2JSbVE?oc=5",
-      "source": "Yo! Venice!",
-      "published": "Tue, 04 Apr 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0ZlSGZQaVVMbzhOVkNMT2U1cjVrUU82c2hLdm5QY250WGtnT0syTTlKTmgtVm1SaVV0UFVNV2ZyVnVQZ2FpbGR4OE5zVERxbFp2LUNsY1FrUnNVeGNROUtFYmxncDh4c2JXTTY5MzNXNzhRMVQ5NlYtenNVUElnTGszdXBDTEphdk5xbHNFd09sTEZMLWJnTWNPM3FCd2sxTjU0ZzRaS21HLWw1UFBfSi16bThkNl9FSlYzdGt5bGNCV2JSbVE?oc=5\" target=\"_blank\">Over Half of Short-Term Rentals Advertised in LA Don't Comply With City's Home Sharing Ordinance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yo! Venice!</font>",
-      "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
-      "category": "policy"
     }
   ]
 }
