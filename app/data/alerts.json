@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:58:55.058698+00:00",
+  "generated_at": "2026-12-26T00:55:19.588850+00:00",
   "total": 500,
   "alerts": [
     {
@@ -1293,6 +1293,16 @@
       "category": "other"
     },
     {
+      "id": "fb7a2180e5657d8d",
+      "title": "Live results: LA City Charter Amendment PL - LAist",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWRxLXRBcWRJQnI5cUFxNkI3dk1HVGttYXZpYUVEcWIxTjlLWnZIQ2xLTTZ6WHZzWlJJbjJpdFd6bTVyeEtBSDRtMXM4bWstSUZIRDViMXhiWlNua0Nld3laT0FKSDlhNUNoclg1emxLZWRRNGhDUE4wS2V1bk1HWEZiSllYSHptVjNJMkVWc1VLNGVsZ25lSWpqMFdJcnpLUDllc0E2WGtKM05LZl9jaXBTR1U4SVNFQTJwVjRYaTA?oc=5",
+      "source": "LAist",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWRxLXRBcWRJQnI5cUFxNkI3dk1HVGttYXZpYUVEcWIxTjlLWnZIQ2xLTTZ6WHZzWlJJbjJpdFd6bTVyeEtBSDRtMXM4bWstSUZIRDViMXhiWlNua0Nld3laT0FKSDlhNUNoclg1emxLZWRRNGhDUE4wS2V1bk1HWEZiSllYSHptVjNJMkVWc1VLNGVsZ25lSWpqMFdJcnpLUDllc0E2WGtKM05LZl9jaXBTR1U4SVNFQTJwVjRYaTA?oc=5\" target=\"_blank\">Live results: LA City Charter Amendment PL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "other"
+    },
+    {
       "id": "ada24e446a7d2dc2",
       "title": "LA Mayoral Race Highlights Limits of Housing Policy Power - SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdmlQdDJqaUxlNmh0UDlSZ0IzR3RfdkZBSGJlVXRmOTROMmh0UmVrdlRsa2psSndWNW1TRGZGU3luZ0RYbzUyUF9weGE5b2d1VUVNckJGY1FCbkV0M2J3UkdIa3RjSWlp?oc=5",
@@ -1410,6 +1420,16 @@
       "published": "Wed, 13 Aug 2025 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPTHptbk9zaHVWRUcwWE11SEw4VUVXM3JEV1Z3d1UyQ0VTVENFUHNDSXN4MmNVM2ROSjZMaEVCWVFPOXlScjl4dGU4UVJNaVFCUjF1R1UwUVJna19fcXZKOGU1Nmc1Wk1zbVF5eXFsTlJEZHVSeFp4MEk1UWlKekVYSTA2UEhILWFMOUE?oc=5\" target=\"_blank\">New FAIR Plan Data Reveals Problem with Zoning Restrictions in California: News Article</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Independent Institute</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "zoning"
+    },
+    {
+      "id": "c72168a3ad56ff09",
+      "title": "Lancaster planning commission backs Westside annexation and 1,860-acre North Lancaster industrial specific plan - citizenportal.ai",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZW5hZllzQ2JXSGlHRktRMDhnNG5zUjAtMUJCSHYwMHJqY2pQekNfQ3l3LVJVZ3hKQW5BMWMzcDVlajZYNHFHbC15a3preWxiQmhQOEM3UWJPMnVsSGNBd0ZxZkptVE5XZmQ0dkVuTFlZcjJDaGxxMkpRQ2k3VGVJN0dHclpQcUw2T3R5LUNqaXlZclZvdmhValBGWU1TQ2s2MGJQVV9iUk03LXpiSnJCZVBQcS1yYldPUTNfcXlKNnZVRjNsUXVpek1uZGw4TGVjcXpGekFYSklHaXRxNlhjOUZiQVhqTXFHWGFVRHRjTGtKdUJsbXlmaFBGbHF2ZWtIdWtBN3o4Y2tCbkpxcFVyYjluSDVVb0FZYlJFa3RhQ0hIckk?oc=5",
+      "source": "citizenportal.ai",
+      "published": "Wed, 13 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxNZW5hZllzQ2JXSGlHRktRMDhnNG5zUjAtMUJCSHYwMHJqY2pQekNfQ3l3LVJVZ3hKQW5BMWMzcDVlajZYNHFHbC15a3preWxiQmhQOEM3UWJPMnVsSGNBd0ZxZkptVE5XZmQ0dkVuTFlZcjJDaGxxMkpRQ2k3VGVJN0dHclpQcUw2T3R5LUNqaXlZclZvdmhValBGWU1TQ2s2MGJQVV9iUk03LXpiSnJCZVBQcS1yYldPUTNfcXlKNnZVRjNsUXVpek1uZGw4TGVjcXpGekFYSklHaXRxNlhjOUZiQVhqTXFHWGFVRHRjTGtKdUJsbXlmaFBGbHF2ZWtIdWtBN3o4Y2tCbkpxcFVyYjluSDVVb0FZYlJFa3RhQ0hIckk?oc=5\" target=\"_blank\">Lancaster planning commission backs Westside annexation and 1,860-acre North Lancaster industrial specific plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">citizenportal.ai</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
     },
     {
@@ -1903,6 +1923,16 @@
       "category": "policy"
     },
     {
+      "id": "c60900d4fb37c6b8",
+      "title": "Planning Commission Takes Up HPOZ Design Standards Thursday - Larchmont Buzz",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmNOZWNzM0pCTUZoeVllZURuZjYyNmZzR3BodUJoYVdxWEQ1SDMwM0ppVHYwWDZNSnJ0ZWpFblR4WHh0NVY1NnFnQWJmUWxlak16MExFdnBySUxIeUw3TkxsVWxYQ05lb2hObjFtQ096aDRGVm5SUm1WMDZOMHFjUThMX2tFY3h4VUxBSTJMc1ZqR05pZ0RYMk9RR01mRG5YUnY4Vy1EeEVzWkJGalE?oc=5",
+      "source": "Larchmont Buzz",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmNOZWNzM0pCTUZoeVllZURuZjYyNmZzR3BodUJoYVdxWEQ1SDMwM0ppVHYwWDZNSnJ0ZWpFblR4WHh0NVY1NnFnQWJmUWxlak16MExFdnBySUxIeUw3TkxsVWxYQ05lb2hObjFtQ096aDRGVm5SUm1WMDZOMHFjUThMX2tFY3h4VUxBSTJMc1ZqR05pZ0RYMk9RR01mRG5YUnY4Vy1EeEVzWkJGalE?oc=5\" target=\"_blank\">Planning Commission Takes Up HPOZ Design Standards Thursday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Buzz</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
+    },
+    {
       "id": "44d9f4b4d9da8aaa",
       "title": "Public Hearing on Inglewood Oil Field – August 16 - Culver City Crossroads",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0tiZGpwUEpncTlDR2dsazFkamJ4UlBjLWw5Rm5yTWh2QWUzNzFvNmpIMDl5a1g4Z0RlVnFVYnJfdFlVRDlVTm5KTm1nLWZoZTZVVlRIWDN5elgySHhpVEpEYVZXQnpGeVJSc05oNjM2VU5SdkxNT0VhN1I4OXNQMVI2MnVrMVk4Z2MzeTk5ZFhYbVdoVXFz?oc=5",
@@ -2119,6 +2149,16 @@
       "source": "The Real Deal",
       "published": "Wed, 06 Jan 2021 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHBMOHJBam9pNU5qTERaQmZIb2hzZ1Z3ZVEwaWk4akFIYk5LVHpkbThla3Y5NW9HcHktQmMtckcyWGpiWjY0WXpjZlBUdy0wV0JJS3g2SzNFTEpLZDJIcWxZd2xJdDdsZnN5dWMwQlc3QUprS2xHQWRBMHhvZUprME1QVlkwb1Jhb1JobmFGR1U3SEt4?oc=5\" target=\"_blank\">LA extends eviction moratorium as Covid cases surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Real Deal</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
+      "id": "fa3015c9cf953671",
+      "title": "Newsom proposes $600 payments to Californians in need and extending COVID-19 eviction moratorium - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalhFQUNFMGd0ak50Nk9SdWxQakZzNnZ2OFFSMnFYd2VvRndBSkMydU5wMVBJbHQ4cV9ybWZtc0pYaWRtLXlNVlJBZWZWSWFmREJSTXhRS0gtd0xuTkMxcm5zT3hiaFBIbEtfMDVaT3ZQczRnZzc0YV9DaFpVcU9WRFEwakxSUzVUTGNqRE1hWmNPWkpVTlRKMGh6dnRMV09fWWpkTVZRNl9hR0VESmVwZzdIWE84ckhTQWk0?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Wed, 06 Jan 2021 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalhFQUNFMGd0ak50Nk9SdWxQakZzNnZ2OFFSMnFYd2VvRndBSkMydU5wMVBJbHQ4cV9ybWZtc0pYaWRtLXlNVlJBZWZWSWFmREJSTXhRS0gtd0xuTkMxcm5zT3hiaFBIbEtfMDVaT3ZQczRnZzc0YV9DaFpVcU9WRFEwakxSUzVUTGNqRE1hWmNPWkpVTlRKMGh6dnRMV09fWWpkTVZRNl9hR0VESmVwZzdIWE84ckhTQWk0?oc=5\" target=\"_blank\">Newsom proposes $600 payments to Californians in need and extending COVID-19 eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
     },
@@ -2779,6 +2819,16 @@
       "source": "Urbanize LA",
       "published": "Tue, 30 Dec 2025 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkplY2tGdEtEMFVaUFg4S2lDTGJfRHZtejBEdkxsR2g1Q3FfMkpNZ2U2UGhuRElJel8ycWRFUEpDclBhelljYzhWQVQzTWhXeWt1UE5pdzlYSHZZdHpPQVBTQmFvMnZZcDBzU09RdllBVXRXSDgxbk1uemJBdUozZGw4eGNxX1ROalJCaENxQ1BOTFh4cFYwRWFLckRrbW9VaEVzMkVpV0NJWC0tNlo5bmVhb2lXUQ?oc=5\" target=\"_blank\">Redondo Beach Planning Commission rejects mixed-use project at 401 Pacific Coast Highway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
+    },
+    {
+      "id": "3b89aa4b9d9353b6",
+      "title": "Anaheim Planning Commission approves $4 billion ocV!BE project - Spectrum News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkhIRGtCRnpyWEYtVjMtbDFLS2dQR1otRHhUZ25BLWtXYWl1TEg4VVFSRzd3U3hrRnowbGRGd0twTlpNTkhmVVlGZi04NW5KZGxfck5aeXJvYzFpUi1fOVFPTm5PUWV4Rkd1bVd2MXdWVEhkYVl3TC02bmMxUHBFT2x5S0F5X3ZadkV1VGZUU3J4OWtuemtGdFFvWU9heVJza3kwZ2pZY3RzTGJCSDZZRUt6Zjl5WnJ1WFlOZmFJMHJINlhL?oc=5",
+      "source": "Spectrum News",
+      "published": "Tue, 30 Aug 2022 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxORkhIRGtCRnpyWEYtVjMtbDFLS2dQR1otRHhUZ25BLWtXYWl1TEg4VVFSRzd3U3hrRnowbGRGd0twTlpNTkhmVVlGZi04NW5KZGxfck5aeXJvYzFpUi1fOVFPTm5PUWV4Rkd1bVd2MXdWVEhkYVl3TC02bmMxUHBFT2x5S0F5X3ZadkV1VGZUU3J4OWtuemtGdFFvWU9heVJza3kwZ2pZY3RzTGJCSDZZRUt6Zjl5WnJ1WFlOZmFJMHJINlhL?oc=5\" target=\"_blank\">Anaheim Planning Commission approves $4 billion ocV!BE project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spectrum News</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
     },
@@ -3573,6 +3623,16 @@
       "category": "other"
     },
     {
+      "id": "0abb22e4705ca69a",
+      "title": "Whittier’s planning commission denies storage facility proposal near The Groves - Whittier Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkJ2bDNNQ2Y0UzlYWlZQaVRVRkdnUkVXVG5aaEpXRXJtcUNuVFlBUG5Gc3NyQkd4TlBEUlBHeWQ3aUxPQ1ZxX3B0Tk1vRkY4bFJ5M1B2Yzg1SWhaY2E2R2R4Q3lZcHZ1UHR0NkNUQUZLdGUtVzNKUEs0dGRnRnNFRWdHVFJRSko4SGk1Sk1idExfeU0tNFhnQ1dOZFhzQWVZS0g4aHBvSlpFV3VteU1nV2l0TjlOX3lXQy1xX0lLeVc0QQ?oc=5",
+      "source": "Whittier Daily News",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkJ2bDNNQ2Y0UzlYWlZQaVRVRkdnUkVXVG5aaEpXRXJtcUNuVFlBUG5Gc3NyQkd4TlBEUlBHeWQ3aUxPQ1ZxX3B0Tk1vRkY4bFJ5M1B2Yzg1SWhaY2E2R2R4Q3lZcHZ1UHR0NkNUQUZLdGUtVzNKUEs0dGRnRnNFRWdHVFJRSko4SGk1Sk1idExfeU0tNFhnQ1dOZFhzQWVZS0g4aHBvSlpFV3VteU1nV2l0TjlOX3lXQy1xX0lLeVc0QQ?oc=5\" target=\"_blank\">Whittier’s planning commission denies storage facility proposal near The Groves</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Whittier Daily News</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
+    },
+    {
       "id": "8e77493574425042",
       "title": "California Attorney General Bonta and Department of Housing and Community Development Again Put City of Huntington Beach on Notice for Potentially Violating Multiple Housing Laws - State of California - Department of Justice (.gov)",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmUwYU5uQVJPQnBZelhQOTYzdy1WTzgtbjNWclEtLTVyeU50VUExaU44alhRWHc4NkJkZnJLSFNLQmdBRVNFSmoyY1ZlRVRnd2FCc3dXSGQtZnNrOFBfbFlHMm9JYjVKUThSd0pHZ0g2UlFmNU50cFBycVB3aXFnUFFnT2x4SGxYeFJJdVhadmZYcjIxWHp0Um51Y001TFdwTW95VkdIVXdNQzZiUFE?oc=5",
@@ -3961,6 +4021,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUdBQWRPYmFkUk9xZHdWaDA4OS1Qc25GSVU5dmxvb1FJVWh0dTVURDRoVGEtVjZ2eDFpRVhCWVZrZjBmUzlxS25xRVB5QnExWUhUa2E1MjVNQm4zTkVxc1pRbUhGemNROTlJMzE2ZzJMR0lLSmxKSUpUZDJpdm1TY1U5eElNb0Z6bUZ0SkZhSVh0dzZXN01CMncwSHJ3cm1qUHh5aTNuTXVSMk1BRFlWNEI3bXItQdIBuwFBVV95cUxOanRPZUFQWDhKLUlEVWZGbm1JZV9FTU5mOENuSjNCS1ZZMXNkdDRmbkdFUGNnZFh5MEg3RTMtVWhYOGRLS25QZmZRazMzV2FaOTQ3eDhLX19TZGp0d3AxLVNQTTAxMGl5MkpRRVZXUUE5U3pPdU5oeHNZS1FEVVUzYlI2NllVX2RoUGRtWS1PVmVXNWVpRnI1cWJmYTFoUXY4eFFFdEZoVUhwbDAtZWc2OHEzR2NEczVhWEtz?oc=5\" target=\"_blank\">Airbnb issues global party ban at property listings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 5 DC</font>",
       "query": "\"Los Angeles\" (\"short-term rental\" OR STR OR Airbnb) (regulation OR ban OR permit)",
       "category": "policy"
+    },
+    {
+      "id": "33cf961372e6b2da",
+      "title": "City Planning Commission rejects appeal of mixed-use project at 5271 W. Sunset Blvd. - Urbanize LA",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMk1GLVhLTDVXTEJxMXlKQ1FZTDJfemxYMTBMSGdlTC11TzdIWVJ4dHBVZm5yM1JQQ0psX1UyRGFwQWd2Sk5WWXpEcUtLb0Q5RkttNG5KT1RYTG1IeWh1b1lRTzZ0WFRGMWdhdkJpX3AzaGdhNV91aWU4ZmRpQ01nV05mdE11Yk5wWWtzN2NWdFphNl9FbjVaU0lGZ0tuWTlBOENJY2t5TGtEQQ?oc=5",
+      "source": "Urbanize LA",
+      "published": "Tue, 15 Apr 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMk1GLVhLTDVXTEJxMXlKQ1FZTDJfemxYMTBMSGdlTC11TzdIWVJ4dHBVZm5yM1JQQ0psX1UyRGFwQWd2Sk5WWXpEcUtLb0Q5RkttNG5KT1RYTG1IeWh1b1lRTzZ0WFRGMWdhdkJpX3AzaGdhNV91aWU4ZmRpQ01nV05mdE11Yk5wWWtzN2NWdFphNl9FbjVaU0lGZ0tuWTlBOENJY2t5TGtEQQ?oc=5\" target=\"_blank\">City Planning Commission rejects appeal of mixed-use project at 5271 W. Sunset Blvd.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "legal"
     },
     {
       "id": "3e0e5537cdff6656",
@@ -4443,6 +4513,16 @@
       "category": "policy"
     },
     {
+      "id": "31444605fbff84e5",
+      "title": "LA City Council Approves Housing Plan Preserving Single-Family Neighborhoods - Larchmont Buzz",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbi1pUFZIdFdGVXpOT3E5WlZOdVVwanYwbHU1MWEtN0pDNi1xQ0o1blFtLW1BcHdWQ0FaVVRiY1FQS0FGYm90eFUxVmg2bXJBLUVHYlhoZkRTYUtkVGlBcU4wY21ldG5DeXlydlVHcllWZnhOcEFfcmFfRDVERXl4UUgxQlBOaGNsQUtyNGZ1aElxcFkyNFh6cXdNZnFqTjltVFFmd0o5SndqNlViX3V2bWduVmZqUUtIMlRUdEtERmJ1S3I5?oc=5",
+      "source": "Larchmont Buzz",
+      "published": "Tue, 10 Dec 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQbi1pUFZIdFdGVXpOT3E5WlZOdVVwanYwbHU1MWEtN0pDNi1xQ0o1blFtLW1BcHdWQ0FaVVRiY1FQS0FGYm90eFUxVmg2bXJBLUVHYlhoZkRTYUtkVGlBcU4wY21ldG5DeXlydlVHcllWZnhOcEFfcmFfRDVERXl4UUgxQlBOaGNsQUtyNGZ1aElxcFkyNFh6cXdNZnFqTjltVFFmd0o5SndqNlViX3V2bWduVmZqUUtIMlRUdEtERmJ1S3I5?oc=5\" target=\"_blank\">LA City Council Approves Housing Plan Preserving Single-Family Neighborhoods</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Larchmont Buzz</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "policy"
+    },
+    {
       "id": "2233a06703512a88",
       "title": "$100M moratorium: That’s how much Geoff Palmer’s firms say LA eviction ban has cost them - The Real Deal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVlprZUF0R0pGb3ptNnQ2M0tnZGdpOElkSmtqOFNVMGZyamZEY3B4RGVWNFkxMU9PVDgwNEtNaVJiQ19pM3BtWGRXV2pwS2xWSmtubzBPVGw4YVhGMUpUeEVRRDBTSVZFR3ZzRmMxT181YWxqa2liTnBtMXBEVS1FOHVfQzlXZG0yblRWYnQ2VElVMkNvaHBIakszSWozMTVaN3UtUnB3X2tQcV81RVNsNFJuOEtOZ0ZrRGlveEcyd1E?oc=5",
@@ -4921,86 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOODAxR2s5UENjV24ybWVzcHR1OWFyZ01SdzZtWVNOU2VzdGo4N0FnWGtRYkRzaFZXSDZXS0g2cWxkeWFwUWo2Rmlfa2oyNUpqMWhGSUVnRkZHLUoxRzV5ZTMtcHZ3a1Y0VVNCRE9PSV9QSG1mTVozYVJ4MEh5MDFNTzhzRDBPVFItb1ZjZw?oc=5\" target=\"_blank\">Upzoning Was Meant To Fix L.A.’s Housing Crisis—Is It Making It Worse?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Realtor.com</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "zoning"
-    },
-    {
-      "id": "e25127ab77bf810e",
-      "title": "‘Mansion tax’ measure - laist.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzlWRjM2Zi1tTW9UcHhzOGpTZ2ZxenF4enIwN0RndHo0a2F2TnRlVkx2YVQwLXVqdTBkdTVtVmw5b3lMN0pfbXVDYXNYbnlKazVTNUxhcTRBeFpwLWJKYWVGVVh6TWVqbkJMRVRSZ1NKdkVUSFlqeHBIX0FtMFM1TFcwWnFaN2w4Q0pnb3NNcHEwVUlHS0JCdFNYNS13VWFr?oc=5",
-      "source": "laist.com",
-      "published": "Tue, 04 Aug 2026 20:57:15 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzlWRjM2Zi1tTW9UcHhzOGpTZ2ZxenF4enIwN0RndHo0a2F2TnRlVkx2YVQwLXVqdTBkdTVtVmw5b3lMN0pfbXVDYXNYbnlKazVTNUxhcTRBeFpwLWJKYWVGVVh6TWVqbkJMRVRSZ1NKdkVUSFlqeHBIX0FtMFM1TFcwWnFaN2w4Q0pnb3NNcHEwVUlHS0JCdFNYNS13VWFr?oc=5\" target=\"_blank\">‘Mansion tax’ measure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">laist.com</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "f11c712e40c16825",
-      "title": "LA voters to decide measure exempting Pacific Palisades from Measure ULA - NBC Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdLMTNfYjV5cWswWXhfTEVyT1VIbnVSZXlMYk5IVWdGb1FMamdsV1hha08taTBKVHZ6UFYtQnFrN3VGcWtaREh5QzFjTklkVXhKZVpDR2RKbk5FRXpxVmVjYjRONnVwTTdzSHlfY3RCc2NBYUtVTUZYUDdyRWNudXJ4N3g5Z9IBjgFBVV95cUxOZmZOblVVVl9PRnhabnVKbVJGTS03Z1FMd3ZKdXU4WmdlTTFaQ2JxVlJQNVhNRXF3Z0JmZGE5LXhRanFhdVNTVG9pekotNV9id09TLXZHM285eFpEVnl6MFBQZXdoMlp5ZGxQakdPY2NxSGg4WE5Pbll6cElUWURIQVFFaS1HZEZIT0N3SnZ3?oc=5",
-      "source": "NBC Los Angeles",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdLMTNfYjV5cWswWXhfTEVyT1VIbnVSZXlMYk5IVWdGb1FMamdsV1hha08taTBKVHZ6UFYtQnFrN3VGcWtaREh5QzFjTklkVXhKZVpDR2RKbk5FRXpxVmVjYjRONnVwTTdzSHlfY3RCc2NBYUtVTUZYUDdyRWNudXJ4N3g5Z9IBjgFBVV95cUxOZmZOblVVVl9PRnhabnVKbVJGTS03Z1FMd3ZKdXU4WmdlTTFaQ2JxVlJQNVhNRXF3Z0JmZGE5LXhRanFhdVNTVG9pekotNV9id09TLXZHM285eFpEVnl6MFBQZXdoMlp5ZGxQakdPY2NxSGg4WE5Pbll6cElUWURIQVFFaS1HZEZIT0N3SnZ3?oc=5\" target=\"_blank\">LA voters to decide measure exempting Pacific Palisades from Measure ULA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "7ae3c201d1f6a53a",
-      "title": "L.A. County Indoor Temperature Law Explained Before 2027 - LAmag",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzNwMzM2Z2o3LWU2ejRwdTBvbW9QY2p2Y1N3eW45dW5tZjlEcnJHbmpJdFJaMmc2aHVvRUg4bEFxXzNHZFVDaWs1RmUwZFliaHNVQXIxUENIM2lfMzlfRnF0S3JxeFpOcUZCd1NSNC1zQTFYX3RaUVFvcFc5cUY4c1VnM3lVQWt4ekhpdEtIVy1peFJXbWN3Q0RDcDdTU3pzdVZRQlFzRGVPdw?oc=5",
-      "source": "LAmag",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzNwMzM2Z2o3LWU2ejRwdTBvbW9QY2p2Y1N3eW45dW5tZjlEcnJHbmpJdFJaMmc2aHVvRUg4bEFxXzNHZFVDaWs1RmUwZFliaHNVQXIxUENIM2lfMzlfRnF0S3JxeFpOcUZCd1NSNC1zQTFYX3RaUVFvcFc5cUY4c1VnM3lVQWt4ekhpdEtIVy1peFJXbWN3Q0RDcDdTU3pzdVZRQlFzRGVPdw?oc=5\" target=\"_blank\">L.A. County Indoor Temperature Law Explained Before 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAmag</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
-    },
-    {
-      "id": "4572b9ef2ac42510",
-      "title": "LA Voters to Decide Measure Exempting Pacific Palisades from Measure ULA - MyNewsLA.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjZMa1Y2YlV6OWRTSk1UNGxtVjRZZEYzd3FjcmNMM3lDMnRlMEtJazNFbXphNE1haDRlNWlOSzVaeFByYm05bjUwa2YxdVRlamtFeTRneWtWSFY0T3VkNEo0VzcxSHFEcW03dU1MSFBPWDhfaVFFeHAzVGROdzV3UWtlM1k1bFVMTjJ3RnhXV05tc05ndkVVZzd0QVZab3A0dGF2dVE1TjlCdk5meVh5anNJS2tjcXM?oc=5",
-      "source": "MyNewsLA.com",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjZMa1Y2YlV6OWRTSk1UNGxtVjRZZEYzd3FjcmNMM3lDMnRlMEtJazNFbXphNE1haDRlNWlOSzVaeFByYm05bjUwa2YxdVRlamtFeTRneWtWSFY0T3VkNEo0VzcxSHFEcW03dU1MSFBPWDhfaVFFeHAzVGROdzV3UWtlM1k1bFVMTjJ3RnhXV05tc05ndkVVZzd0QVZab3A0dGF2dVE1TjlCdk5meVh5anNJS2tjcXM?oc=5\" target=\"_blank\">LA Voters to Decide Measure Exempting Pacific Palisades from Measure ULA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "1151e48b3abe0ac0",
-      "title": "LA voters will decide if Palisades homeowners get a break from city’s ‘mansion tax’ - LAist",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXl4UEIzYTdjZlF3cWhVbHBQbVlKY3hSd1hCa3J0UmRweUNOWE1OekdlTjdUTThxSnNWbmxLeWtWRm9aWWY1SEpRNDNXdjhYVE5UYjZWQTF2eE4wdmhtcm4tcG9XRnFNUDY1RTBWaFFmb0JyR3pfd0ZqVUM4aUQ4OXB3cXVSSHZwSnFHWU9iS0VtYTJCSXJQMQ?oc=5",
-      "source": "LAist",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXl4UEIzYTdjZlF3cWhVbHBQbVlKY3hSd1hCa3J0UmRweUNOWE1OekdlTjdUTThxSnNWbmxLeWtWRm9aWWY1SEpRNDNXdjhYVE5UYjZWQTF2eE4wdmhtcm4tcG9XRnFNUDY1RTBWaFFmb0JyR3pfd0ZqVUM4aUQ4OXB3cXVSSHZwSnFHWU9iS0VtYTJCSXJQMQ?oc=5\" target=\"_blank\">LA voters will decide if Palisades homeowners get a break from city’s ‘mansion tax’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "89739af5273df424",
-      "title": "Voters Will Decide Measure ULA Relief for Palisades Fire Survivors - westsidecurrent.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG5CNFZJeGZTeHluaXU0NW8yUFRsaTN4WGpxUHFCc2E5UjRqc2F6N2VRWDY2T01ubHAzZVlUVmN5TElLMVVjOC1OZDBMSXpVbWQ5d1ZxTGxIeWN1VHFVS213LUNwVm9fY3BveTNvNU05STJqZXNYMng4ZVZ0OGQyQnNnNG41eVJGdzEzTjBMbThWajVmWGd5VXhuekJvenEwWXNWZlVBbkFGb0hrR3NxemtNYTlBMlpieUFIR2tYQW5QbDhBZENKby1TczV2aUFDZ3FXdFFlVTVMMVhkc2FoakpIOUpYUktZY284Yi1TOA?oc=5",
-      "source": "westsidecurrent.com",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG5CNFZJeGZTeHluaXU0NW8yUFRsaTN4WGpxUHFCc2E5UjRqc2F6N2VRWDY2T01ubHAzZVlUVmN5TElLMVVjOC1OZDBMSXpVbWQ5d1ZxTGxIeWN1VHFVS213LUNwVm9fY3BveTNvNU05STJqZXNYMng4ZVZ0OGQyQnNnNG41eVJGdzEzTjBMbThWajVmWGd5VXhuekJvenEwWXNWZlVBbkFGb0hrR3NxemtNYTlBMlpieUFIR2tYQW5QbDhBZENKby1TczV2aUFDZ3FXdFFlVTVMMVhkc2FoakpIOUpYUktZY284Yi1TOA?oc=5\" target=\"_blank\">Voters Will Decide Measure ULA Relief for Palisades Fire Survivors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
-    },
-    {
-      "id": "8d23b01aa1ca030a",
-      "title": "City Council Funds Plan to Replace LAHSA’s Role in Los Angeles - westsidecurrent.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONTdiOEVRTEs4bDNOd0YxQzhQYWEzWTRzVk5DWTZidkUzb3FnUEFOZTl6LTZ3cXluNVFCNERQLXMwbHc5VHlKOG51cFlTeEcxSnlwcGlHNlpaNDRQVGJtV1g2dXBTRGZicmVuZnBRNWlIZkc3NlN4MnEyVUpWc0JMZVRXU2NLS2pRc1NlOHdXMzRDM1FlZkF6SzV4NUxueUh0YUw1bHN6TUpCR0h6MUNfQTFZT0JYelNIeEVOWHdIV05Qdk5DQ0dIUE0yWGZFbkVmS0NGUlZ0dVJHRktLWThZTDZaQlpGZGpwQmJzQWdn?oc=5",
-      "source": "westsidecurrent.com",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxONTdiOEVRTEs4bDNOd0YxQzhQYWEzWTRzVk5DWTZidkUzb3FnUEFOZTl6LTZ3cXluNVFCNERQLXMwbHc5VHlKOG51cFlTeEcxSnlwcGlHNlpaNDRQVGJtV1g2dXBTRGZicmVuZnBRNWlIZkc3NlN4MnEyVUpWc0JMZVRXU2NLS2pRc1NlOHdXMzRDM1FlZkF6SzV4NUxueUh0YUw1bHN6TUpCR0h6MUNfQTFZT0JYelNIeEVOWHdIV05Qdk5DQ0dIUE0yWGZFbkVmS0NGUlZ0dVJHRktLWThZTDZaQlpGZGpwQmJzQWdn?oc=5\" target=\"_blank\">City Council Funds Plan to Replace LAHSA’s Role in Los Angeles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">westsidecurrent.com</font>",
-      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
-      "category": "policy"
-    },
-    {
-      "id": "91a71a46c93a7ea1",
-      "title": "Measure exempting Pacific Palisades from LA mansion tax headed for November ballot - Los Angeles Daily News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZG8tSlBQU21vZEFlbkpPWGZ1bU5pRGxtTk90RVdNcjhpMllUcnRhSVZDbWJYRldHdGI3b25wSjRjTV9lRjVQT2h0Z0g4c2J4dzdNR0dSdjF1d0U2d19ySnFEenRmaVJTV0hObTJRUXpBWUh0RXFyS1J4ZFpJNW9zN1BHVWRUTkF6TVBlME5rdElBX0J1X21VcGJWVzJ4QXhScnhyRkNXUFhhMXR5dHR2Q1kxWW1vajBPcFJOag?oc=5",
-      "source": "Los Angeles Daily News",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNZG8tSlBQU21vZEFlbkpPWGZ1bU5pRGxtTk90RVdNcjhpMllUcnRhSVZDbWJYRldHdGI3b25wSjRjTV9lRjVQT2h0Z0g4c2J4dzdNR0dSdjF1d0U2d19ySnFEenRmaVJTV0hObTJRUXpBWUh0RXFyS1J4ZFpJNW9zN1BHVWRUTkF6TVBlME5rdElBX0J1X21VcGJWVzJ4QXhScnhyRkNXUFhhMXR5dHR2Q1kxWW1vajBPcFJOag?oc=5\" target=\"_blank\">Measure exempting Pacific Palisades from LA mansion tax headed for November ballot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Daily News</font>",
-      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
-      "category": "tax"
     }
   ]
 }
