@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:55:19.588850+00:00",
+  "generated_at": "2026-12-26T06:51:35.034203+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2099,6 +2099,16 @@
       "source": "ABC7 Los Angeles",
       "published": "Wed, 06 Nov 2024 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0RmUTkwRUxfd0JVcmNMYTN3dEhQQnNIRkNnQW9va2RtWGJsYUd3VWNVUU91ZlpFQnRQLVJIRy10Yk8zTFJVUTdfSGxPSkJKYkJYQlVOcUJJcWlKZVFHbXN5V0pNRm1DYVdCTjVONUlFbGFWN1F6UmVVSUZWNGF6bGc4VVdsY0ZuaEd4TTlqWFhtd1UzTlFn0gGcAUFVX3lxTE91NWFBc1IycUJOXzQxWjR4MXJ4MHZzMXdFZXBIeXlGZ0ZFSW4wWUhSUWFoOHVjT0MtSERPTHVwZFVHV3RDalZKODBQSEUtNTVkbFhrTlJaTkVqdlJfYmlqTVNqck43bXVNYkZRblJObGpJNjFiNFlQXzFBcDhUWTlHX2o5YVZUNmIwdFJjLUNYcjUxYkJSVFBacnhUQg?oc=5\" target=\"_blank\">Prop 33: California voters reject measure to expand rent control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
+      "category": "rent"
+    },
+    {
+      "id": "e3511a21b3cfe0f7",
+      "title": "Californians reject Prop 33, state ballot measure over rent control - NBC Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnFhdVFCOE9pdm5aX1gtLUZJZEt4UC1ySm0yM3YweXlhd01hZkJVNngzU3ZYRk9raTF1VWNBVEV3SThzRFJDN3dkMExHYUlSTTNMTGUySWpYVnVERnY2ckFULVY5Nm9PWWJqa0VDMU93R0pzZlBPTkJkZVBBU2h6ZFFuWl9MQUpDcTdrNGo4NkdPNnYt0gGcAUFVX3lxTE9OSWZSRmdHaUt4a3hYaFhOTEVOTjFUby16Z0JRSHJlRVJRVENIREFtd3dUR2dSXzdHVVhYVk1IcTBSVWJYRlp0ZXBlUkxVdFVDWVYtbkVmczZSVG5XZU5ZVmVGWFNDVWdlZzJjdEdKY2xwa0dtdFMyTXF6dXNaZ2pjWUdHcTBjb1pWZTlqYk9vZEo1RHIwTkp2RDE1Rg?oc=5",
+      "source": "NBC Los Angeles",
+      "published": "Wed, 06 Nov 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnFhdVFCOE9pdm5aX1gtLUZJZEt4UC1ySm0yM3YweXlhd01hZkJVNngzU3ZYRk9raTF1VWNBVEV3SThzRFJDN3dkMExHYUlSTTNMTGUySWpYVnVERnY2ckFULVY5Nm9PWWJqa0VDMU93R0pzZlBPTkJkZVBBU2h6ZFFuWl9MQUpDcTdrNGo4NkdPNnYt0gGcAUFVX3lxTE9OSWZSRmdHaUt4a3hYaFhOTEVOTjFUby16Z0JRSHJlRVJRVENIREFtd3dUR2dSXzdHVVhYVk1IcTBSVWJYRlp0ZXBlUkxVdFVDWVYtbkVmczZSVG5XZU5ZVmVGWFNDVWdlZzJjdEdKY2xwa0dtdFMyTXF6dXNaZ2pjWUdHcTBjb1pWZTlqYk9vZEo1RHIwTkp2RDE1Rg?oc=5\" target=\"_blank\">Californians reject Prop 33, state ballot measure over rent control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "rent"
     },
@@ -4991,16 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQSktwOXBKNHZFakxxTHBUY0w2UUxsQ3lEY2FNSU9iN2JibjRlejJBTGIxeVlwVVEzVkhQbkdLMEUzbzUyNklCS1dIeGdZSlFfVEM4RHJINTJqTjR4X3ZNSjdzQjQ1U043emp0ckczeDRKbTAtT3d4d0hiQ1VnOFRNU3Y5Ql9jb21xb1pTdG1KMXpXQ3dRYUdibXQxMEhWZlVE?oc=5\" target=\"_blank\">LA City Council votes to end COVID-19 eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
-    },
-    {
-      "id": "b4506caaf51cb18e",
-      "title": "Upzoning Was Meant To Fix L.A.’s Housing Crisis—Is It Making It Worse? - Realtor.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOODAxR2s5UENjV24ybWVzcHR1OWFyZ01SdzZtWVNOU2VzdGo4N0FnWGtRYkRzaFZXSDZXS0g2cWxkeWFwUWo2Rmlfa2oyNUpqMWhGSUVnRkZHLUoxRzV5ZTMtcHZ3a1Y0VVNCRE9PSV9QSG1mTVozYVJ4MEh5MDFNTzhzRDBPVFItb1ZjZw?oc=5",
-      "source": "Realtor.com",
-      "published": "Tue, 04 Nov 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOODAxR2s5UENjV24ybWVzcHR1OWFyZ01SdzZtWVNOU2VzdGo4N0FnWGtRYkRzaFZXSDZXS0g2cWxkeWFwUWo2Rmlfa2oyNUpqMWhGSUVnRkZHLUoxRzV5ZTMtcHZ3a1Y0VVNCRE9PSV9QSG1mTVozYVJ4MEh5MDFNTzhzRDBPVFItb1ZjZw?oc=5\" target=\"_blank\">Upzoning Was Meant To Fix L.A.’s Housing Crisis—Is It Making It Worse?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Realtor.com</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "zoning"
     }
   ]
 }
