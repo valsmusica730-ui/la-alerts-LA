@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:10:07.472764+00:00",
+  "generated_at": "2026-12-28T01:47:26.425783+00:00",
   "total": 500,
   "alerts": [
     {
@@ -861,6 +861,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNm50V0JqS3NpejJXWEhaUUtxczVpY04yZmgxYVlxUWFnWm9kXzZwWGxNQm9HZW9VYTIzVWh0SDlFMWRpQ29lZDR6cUhsXzFVRnp2c3FhVkptRGp3T0RJYzFaRG4zMkpFQy00RGlYNFFybXJSWlh6aDl0S050Z28wXzFqZFhaS2U4SlozaERKTE0xVk40bXA5aw?oc=5\" target=\"_blank\">California Rent Control Bill Dies in Assembly Judiciary Committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Sentinel</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "rent"
+    },
+    {
+      "id": "b88ca6faa3544efa",
+      "title": "Planning Commission Bumps NorthLake Approval Hearing to April 18 - SCVNews.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlJsTlRaRjJEWmxxLVZTbDRWNVNHSHZ5TXh0cjdVQUYyVjVhQm9lTzh2RWpocTNhSDFKVEM4RDJ0TVFnOU5VajJtX19WRGVuZTRnNzlraGtyeHNYYWdKWmw3OE4xajV3U0JfRl9fWHVxckZOWkNNb2ZNUHNLNHhrWEZRSnlTM1Y3UVlNd1NB?oc=5",
+      "source": "SCVNews.com",
+      "published": "Wed, 21 Feb 2018 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlJsTlRaRjJEWmxxLVZTbDRWNVNHSHZ5TXh0cjdVQUYyVjVhQm9lTzh2RWpocTNhSDFKVEM4RDJ0TVFnOU5VajJtX19WRGVuZTRnNzlraGtyeHNYYWdKWmw3OE4xajV3U0JfRl9fWHVxckZOWkNNb2ZNUHNLNHhrWEZRSnlTM1Y3UVlNd1NB?oc=5\" target=\"_blank\">Planning Commission Bumps NorthLake Approval Hearing to April 18</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SCVNews.com</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
     },
     {
       "id": "ebc0670e03cc845f",
@@ -4989,16 +4999,6 @@
       "source": "CBS News",
       "published": "Tue, 04 Oct 2022 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXYzU19hclpLNUU3c0RKdlVYazNsVWdudnRRNTRpMUZTaWFidy1tWGYzNk1jaloyNWcxRHhnNjlEV01Lam5MN1AxZHBqUklWMEVsNzZaQzVPRVdfTmxIclQ5X2Nmc0hlN1h0QU1PYkpaYmpKOUk0b3lXTTRERnFpUDdLSko0THk5WkhxTUk0ZVpWVWNvN1R4VnJRUEhCWVR3bGVvbGRlaUh3TUljeE5Yaw?oc=5\" target=\"_blank\">LA City Council unanimously votes to end COVID-19 eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "9e643631f67096ff",
-      "title": "LA City Council votes to end COVID-19 eviction moratorium - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSktwOXBKNHZFakxxTHBUY0w2UUxsQ3lEY2FNSU9iN2JibjRlejJBTGIxeVlwVVEzVkhQbkdLMEUzbzUyNklCS1dIeGdZSlFfVEM4RHJINTJqTjR4X3ZNSjdzQjQ1U043emp0ckczeDRKbTAtT3d4d0hiQ1VnOFRNU3Y5Ql9jb21xb1pTdG1KMXpXQ3dRYUdibXQxMEhWZlVE?oc=5",
-      "source": "CBS News",
-      "published": "Tue, 04 Oct 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQSktwOXBKNHZFakxxTHBUY0w2UUxsQ3lEY2FNSU9iN2JibjRlejJBTGIxeVlwVVEzVkhQbkdLMEUzbzUyNklCS1dIeGdZSlFfVEM4RHJINTJqTjR4X3ZNSjdzQjQ1U043emp0ckczeDRKbTAtT3d4d0hiQ1VnOFRNU3Y5Ql9jb21xb1pTdG1KMXpXQ3dRYUdibXQxMEhWZlVE?oc=5\" target=\"_blank\">LA City Council votes to end COVID-19 eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
     }
