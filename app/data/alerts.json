@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:12:28.636746+00:00",
+  "generated_at": "2026-12-29T18:23:54.514099+00:00",
   "total": 500,
   "alerts": [
     {
@@ -4063,6 +4063,16 @@
       "category": "policy"
     },
     {
+      "id": "ed8353022583a9af",
+      "title": "MAYOR RAMAN JOINS LOCAL LEADERS TO PROTECT MIXED-STATUS FAMILIES FROM PROPOSED FEDERAL HOUSING RESTRICTION | Mayor Nithya Raman - City of Los Angeles (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUF0RVppbmxqSGdGeVRVSjNDUXBYYzYxcm5rbmxNbE5vS3lhMDlhUk1KQ09qX1Zmay1DNzFqbElMQWxycDdZRTZldVNYeWlETlRiZUZnX05CbWVGRDczZi1mWVV4ZHBTOWZfS3c1eXZ1WWZZQ01uYmE1U3F0UUNXRGNqOGxxdm5aTUE4ZkMtOUJsY0Z3ZXU1cDJhYjBKTnJNdy10VWN3RUdpdFUzd2dLS0x6RlFXcWc?oc=5",
+      "source": "City of Los Angeles (.gov)",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUF0RVppbmxqSGdGeVRVSjNDUXBYYzYxcm5rbmxNbE5vS3lhMDlhUk1KQ09qX1Zmay1DNzFqbElMQWxycDdZRTZldVNYeWlETlRiZUZnX05CbWVGRDczZi1mWVV4ZHBTOWZfS3c1eXZ1WWZZQ01uYmE1U3F0UUNXRGNqOGxxdm5aTUE4ZkMtOUJsY0Z3ZXU1cDJhYjBKTnJNdy10VWN3RUdpdFUzd2dLS0x6RlFXcWc?oc=5\" target=\"_blank\">MAYOR RAMAN JOINS LOCAL LEADERS TO PROTECT MIXED-STATUS FAMILIES FROM PROPOSED FEDERAL HOUSING RESTRICTION | Mayor Nithya Raman</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Los Angeles (.gov)</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "policy"
+    },
+    {
       "id": "33cf961372e6b2da",
       "title": "City Planning Commission rejects appeal of mixed-use project at 5271 W. Sunset Blvd. - Urbanize LA",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMk1GLVhLTDVXTEJxMXlKQ1FZTDJfemxYMTBMSGdlTC11TzdIWVJ4dHBVZm5yM1JQQ0psX1UyRGFwQWd2Sk5WWXpEcUtLb0Q5RkttNG5KT1RYTG1IeWh1b1lRTzZ0WFRGMWdhdkJpX3AzaGdhNV91aWU4ZmRpQ01nV05mdE11Yk5wWWtzN2NWdFphNl9FbjVaU0lGZ0tuWTlBOENJY2t5TGtEQQ?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "MyNewsLA.com",
       "published": "Tue, 05 Aug 2025 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeG8yYm0tNWp6dnh6d0xpeHVIVmJqWTRubXAwVEp3NzdmYjdmTEJHZk5tb2J6dHpjNm5mNWp3MFJDNGY2anFTd0ZsYjdENkpmUFhFRDRvRUR3YXh4bC1sY3pwTmNycEMyMmhobWwzRjRpT0hiOWlndmVKTS1OTW1GQi10cHpsRzVldE1FaU82YkRrM3FYb0pQbXhsNXBHeS11OVZpRHk0RHNjdkxjbXc0ZA?oc=5\" target=\"_blank\">82 Degrees Max! New LACo Ordinance Mandates Regulated Indoor Temperatures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "policy"
-    },
-    {
-      "id": "6744391191a590cc",
-      "title": "LACo OKs Ordinance Capping Allowable Temperatures in Rental Units - MyNewsLA.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0RfQWhveVp4TXJ2UW1VZm8wZG9CVEVGZDRzRnAzT01GbkNNc0N4LWNORF9qejZ0TjFMR3dfUHZKdzc2QjFGODEwa2E0cjEzV2tQZTI0V183YUV0LTkzcTFxU19GNlBFZGtScENaOFdZUEZnbWhhZllDZDNwamp1ZXY4VWZ4QWZiQ29MZGxSQXlUMHh4RUhWQkNjT09lMUExMUZURFZB?oc=5",
-      "source": "MyNewsLA.com",
-      "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0RfQWhveVp4TXJ2UW1VZm8wZG9CVEVGZDRzRnAzT01GbkNNc0N4LWNORF9qejZ0TjFMR3dfUHZKdzc2QjFGODEwa2E0cjEzV2tQZTI0V183YUV0LTkzcTFxU19GNlBFZGtScENaOFdZUEZnbWhhZllDZDNwamp1ZXY4VWZ4QWZiQ29MZGxSQXlUMHh4RUhWQkNjT09lMUExMUZURFZB?oc=5\" target=\"_blank\">LACo OKs Ordinance Capping Allowable Temperatures in Rental Units</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "policy"
     }
