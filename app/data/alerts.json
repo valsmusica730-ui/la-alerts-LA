@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:44:08.518729+00:00",
+  "generated_at": "2026-12-29T02:40:58.926631+00:00",
   "total": 500,
   "alerts": [
     {
@@ -2923,6 +2923,16 @@
       "category": "construction"
     },
     {
+      "id": "2dc54ecdaf1fe27b",
+      "title": "Proposition 37: Linking Missing Middle Housing to Homeownership - CityWatch LA",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmpjbHVYampFTHRGczFVOUlTNDNQZEhuZTE1eDZ5X2IyWk8tZEo3Y1BVNGo1R0ZDX2FBUlVGOWNSX2cybTA2TWhJLTFucWRmTXlIcUxHY0tSYi1tZ2I4SUhZWWNjMFdMeEdxRWZyaV9MSThKR1JBR0E3S3U0RjRZazZETkNsTGlURklpUDZtSWIyM2JiVDIwNVZGbHRqMGtZMTgxOENROTVLanBZ?oc=5",
+      "source": "CityWatch LA",
+      "published": "Tue, 29 Dec 2026 02:10:59 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmpjbHVYampFTHRGczFVOUlTNDNQZEhuZTE1eDZ5X2IyWk8tZEo3Y1BVNGo1R0ZDX2FBUlVGOWNSX2cybTA2TWhJLTFucWRmTXlIcUxHY0tSYi1tZ2I4SUhZWWNjMFdMeEdxRWZyaV9MSThKR1JBR0E3S3U0RjRZazZETkNsTGlURklpUDZtSWIyM2JiVDIwNVZGbHRqMGtZMTgxOENROTVLanBZ?oc=5\" target=\"_blank\">Proposition 37: Linking Missing Middle Housing to Homeownership</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CityWatch LA</font>",
+      "query": "\"Los Angeles\" \"City Council\" (housing OR real estate OR development)",
+      "category": "other"
+    },
+    {
       "id": "7c79ce595c637776",
       "title": "Mayor Bass applauds City Council for approving funding plan to provide tenant protections and build affordable housing - City of Los Angeles (.gov)",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkpUQ2V3VllITC1kMHI4QTNqTmZSVFZxakRZUGZkMzJFem8xZkdEQXZxY01ESDJKRXFMSm1yRGNqazYzeVNJUnpwek4zR1ZpTHR4NTQ3eDhQN0ZDcGVrZEowQlVHS1U4ekhCVVBnRUxiUkhaX0NRLVZKQ2h5UTQ2MTZMMDJPc3FYVkpJQm4yTjNXdUN3bU9TYzhTMzV3c1VSWmhQMGR0cmh4Nm9RU3dPSGtTaFRyV0tfTm1YeGJkNA?oc=5",
@@ -4989,16 +4999,6 @@
       "source": "KFI AM 640",
       "published": "Tue, 04 Oct 2022 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmtLS1c4RGxMcFlueVExeDcwTHF0OGdFWEdCeFEzdEZZYjZ4dXhra2JpamZpWWRSWU9ybUNNRVU5ZGJYUkI1RWZCeFIwQ2hCclJjTkhsTkZlbHpRUkc5LWdMLUxQZ2ZPV1RfV3Q3N1pDQ1QyNTcxbms2b0VpUGcyWFhBeEpZWV80eVprYk42VzBkOHh1a1Vrc2I0Q0tWMVpkeHZCdlJrQmJ1WmZ6U1ExeldIRVlhYUt5X2dqdTdKWF84U3YySE9TQXpxVDlZdE5rQm9jQlZUV3Vud9IBwwFBVV95cUxOYnJUcDBlT3BZQ0ZJQThacmJSa2ZZTG9XdVF0LW0xd0toYzFDajlPM2N3YVlKWWkyQ1V1V2xBUi1nVUV1QlNnSk9xNlpOZTBFOXR3NXBFb2FCVlFDN013a0xxUVN0YzRiY3FQNlpRQzNuN00xREt4QjljS2kzcEIwZVYyRWh6M21pUy1oejg4MEI1YTZPUUhWeW9kZ3I0QkhGeDloV0JnWFlySU1GNVljNTJ4WU1VaHFadmxfdVRLcUlCcnM?oc=5\" target=\"_blank\">LA City Council Expected to Discuss Ending COVID-19 Eviction Moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KFI AM 640</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "a3e7a522bbafc94a",
-      "title": "LA City Council unanimously votes to end COVID-19 eviction moratorium - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXYzU19hclpLNUU3c0RKdlVYazNsVWdudnRRNTRpMUZTaWFidy1tWGYzNk1jaloyNWcxRHhnNjlEV01Lam5MN1AxZHBqUklWMEVsNzZaQzVPRVdfTmxIclQ5X2Nmc0hlN1h0QU1PYkpaYmpKOUk0b3lXTTRERnFpUDdLSko0THk5WkhxTUk0ZVpWVWNvN1R4VnJRUEhCWVR3bGVvbGRlaUh3TUljeE5Yaw?oc=5",
-      "source": "CBS News",
-      "published": "Tue, 04 Oct 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXYzU19hclpLNUU3c0RKdlVYazNsVWdudnRRNTRpMUZTaWFidy1tWGYzNk1jaloyNWcxRHhnNjlEV01Lam5MN1AxZHBqUklWMEVsNzZaQzVPRVdfTmxIclQ5X2Nmc0hlN1h0QU1PYkpaYmpKOUk0b3lXTTRERnFpUDdLSko0THk5WkhxTUk0ZVpWVWNvN1R4VnJRUEhCWVR3bGVvbGRlaUh3TUljeE5Yaw?oc=5\" target=\"_blank\">LA City Council unanimously votes to end COVID-19 eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "rent"
     }
