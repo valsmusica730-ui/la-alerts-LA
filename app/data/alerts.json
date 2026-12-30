@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:59:36.978691+00:00",
+  "generated_at": "2026-12-30T05:14:19.698599+00:00",
   "total": 500,
   "alerts": [
     {
@@ -551,6 +551,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2F5dHk2aldacE9DdTRTSUtzNU83MF9tMU5zME1Ga0FnY3d4TzRrVHU1MThLeTAzNTJGNnpzbE5aakFJeGdCbjVJTS1FVmNwV1RQOUwtRXFpN3NiTEJSOEZVTklWZnZrRlNMRlN6dHM3SUNFcmVIbmtfYzRiemZYNTdQQ0hhc21FVjB2SGpYWkhVcXJMS0F4Njl5a0FDTFM0MThXeXBWNkRyZm13LXVGdw?oc=5\" target=\"_blank\">Appeals court upholds City Of Los Angeles' eviction moratorium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spectrum News</font>",
       "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
       "category": "legal"
+    },
+    {
+      "id": "184c3833c1aa688a",
+      "title": "Take Action Against Exclusionary Zoning - League of Women Voters of California",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Tjg0ZVo2R1dpRk5HN0RCZHhoVUtwNVhPZnJWdTBDbFpMcmh5MnEwS19EU2cwck5ORW9sYU9kR2lOWnZabHFfZzItMDBxa1U5U0JBLVU0WXhxWW43NG9FMG1RT0YxSWhC?oc=5",
+      "source": "League of Women Voters of California",
+      "published": "Wed, 25 Aug 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Tjg0ZVo2R1dpRk5HN0RCZHhoVUtwNVhPZnJWdTBDbFpMcmh5MnEwS19EU2cwck5ORW9sYU9kR2lOWnZabHFfZzItMDBxa1U5U0JBLVU0WXhxWW43NG9FMG1RT0YxSWhC?oc=5\" target=\"_blank\">Take Action Against Exclusionary Zoning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">League of Women Voters of California</font>",
+      "query": "California (\"SB 9\" OR \"SB 10\" OR \"AB 2011\" OR \"AB 1033\") housing",
+      "category": "zoning"
     },
     {
       "id": "05d2806cb26d917e",
@@ -3533,6 +3543,16 @@
       "category": "other"
     },
     {
+      "id": "9a64d417c3df9d1d",
+      "title": "L.A. County extends COVID-19 eviction moratorium through September - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmlWOWJBQjR2aDc4ZG9xNUdYbzc1eVh3YThBZmI0eVRKQXNraGJ0VUFGRXpqVEN3TnNuZTg3b2FVU3JXUTZsbER2MzVBZC04VXRfVkVDd3p1X3JfcTRrYVd0b3pUWl85YnBwUThoMDlWQ2lHenpWSmNyX21sbmZPT1VFRE5fTjE1emRMSXQ2cy05NTVQZ0RUc3c4c3FWa0Rjb1AzRzVnSl9fM2VHYUt0bFlVVWxTZw?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Tue, 22 Jun 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmlWOWJBQjR2aDc4ZG9xNUdYbzc1eVh3YThBZmI0eVRKQXNraGJ0VUFGRXpqVEN3TnNuZTg3b2FVU3JXUTZsbER2MzVBZC04VXRfVkVDd3p1X3JfcTRrYVd0b3pUWl85YnBwUThoMDlWQ2lHenpWSmNyX21sbmZPT1VFRE5fTjE1emRMSXQ2cy05NTVQZ0RUc3c4c3FWa0Rjb1AzRzVnSl9fM2VHYUt0bFlVVWxTZw?oc=5\" target=\"_blank\">L.A. County extends COVID-19 eviction moratorium through September</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
+      "category": "rent"
+    },
+    {
       "id": "d1b342142bfe57ba",
       "title": "Costa Mesa Council approves 40-unit Victoria Place, after planning commission denial - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYk1JcGVVWFZnWExMWW5fbDg2SWFyN1hEU054RGQ0d3l2eVVyM2ZMeF9mV21TYzlnNmU4U1lXYllvTWFQNW5ycTVoTnRqUGNkTHY2YmZaeVVSdFJ6RHBEV3NtY2h3a3dTOV85ZE1QazZzZkFvaEg0dWY5NERTc3R0Y0tLVUlvM09LUW9CdnFoVmxEVnpoZTN1MWNheU9kMmxJOF9CUmdWWmZTSVpCdXlmNVZ4eXpaaHVKRUxWeGhFMkgzWkZvMnpWRExlSUltMTFHZ3c5S3U3cWt2NUVqckEzUg?oc=5",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVhiRjVZa05NWEFrMXI5ellzczU1MFpYQ2d5cU9TcjlEN2RjRnRUVHhxQlhjNUEzRGd5WDhBX0c2Sk5zREN4UHQzWDM3UGwxMTlsSHl2UkNiMXYtby1ST2FJMzI3R3hFOERMZTBMQXVMV0RWc0kyMTFqWng5QmJHUWZJRlZac09jYzhkVTdUWS04OTYxSk5ycFRaT2Y2T0FlQUdj?oc=5\" target=\"_blank\">Renters To Get Right To AC Under New 82-Degree Cooling Requirement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
       "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
       "category": "other"
-    },
-    {
-      "id": "2e8e6e3c48f689b6",
-      "title": "LACo to Consider Ordinance Capping Allowable Temperatures in Rental Units - Los Angeles Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEFuMlMzUE1NYUc5RXhkYkpFOElGbjJPcy14Z0FOdVllVDVaU3lIZHZOM2ZpTjZMMFRHeFV6UXFPc1VWdDdPZWNDdHJyZF9xOTJtemEtWHNtSjdFbEpTYmttQ20yMkd2OGNILTEyVnprUUdvWXRoTFlsSXFoQnpHbDI4eGtiaGNiQVExS3RORnFnWnB4QkFPTXd6S0VDSl9LdlBN?oc=5",
-      "source": "Los Angeles Sentinel",
-      "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEFuMlMzUE1NYUc5RXhkYkpFOElGbjJPcy14Z0FOdVllVDVaU3lIZHZOM2ZpTjZMMFRHeFV6UXFPc1VWdDdPZWNDdHJyZF9xOTJtemEtWHNtSjdFbEpTYmttQ20yMkd2OGNILTEyVnprUUdvWXRoTFlsSXFoQnpHbDI4eGtiaGNiQVExS3RORnFnWnB4QkFPTXd6S0VDSl9LdlBN?oc=5\" target=\"_blank\">LACo to Consider Ordinance Capping Allowable Temperatures in Rental Units</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Sentinel</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "policy"
-    },
-    {
-      "id": "cf7c4fe8b362e0a4",
-      "title": "82 Degrees Max! New LACo Ordinance Mandates Regulated Indoor Temperatures - MyNewsLA.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeG8yYm0tNWp6dnh6d0xpeHVIVmJqWTRubXAwVEp3NzdmYjdmTEJHZk5tb2J6dHpjNm5mNWp3MFJDNGY2anFTd0ZsYjdENkpmUFhFRDRvRUR3YXh4bC1sY3pwTmNycEMyMmhobWwzRjRpT0hiOWlndmVKTS1OTW1GQi10cHpsRzVldE1FaU82YkRrM3FYb0pQbXhsNXBHeS11OVZpRHk0RHNjdkxjbXc0ZA?oc=5",
-      "source": "MyNewsLA.com",
-      "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeG8yYm0tNWp6dnh6d0xpeHVIVmJqWTRubXAwVEp3NzdmYjdmTEJHZk5tb2J6dHpjNm5mNWp3MFJDNGY2anFTd0ZsYjdENkpmUFhFRDRvRUR3YXh4bC1sY3pwTmNycEMyMmhobWwzRjRpT0hiOWlndmVKTS1OTW1GQi10cHpsRzVldE1FaU82YkRrM3FYb0pQbXhsNXBHeS11OVZpRHk0RHNjdkxjbXc0ZA?oc=5\" target=\"_blank\">82 Degrees Max! New LACo Ordinance Mandates Regulated Indoor Temperatures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "policy"
     }
   ]
 }
