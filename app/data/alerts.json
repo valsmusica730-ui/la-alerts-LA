@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:14:19.698599+00:00",
+  "generated_at": "2026-12-30T20:28:45.824378+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3483,6 +3483,16 @@
       "category": "legal"
     },
     {
+      "id": "be79d435f307db4f",
+      "title": "Trouble on the Dream Coast: Housing Policy Challenges - Capital & Main",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfWDFrNmdOX3FiSjdUd1lmcGVxdlREdmFNdF90UmIxVWxmVFZrMWVIYVpfSnNrVzhYQkhRZU1STTJ5aE83WHpHeTRPR3R5T3k2N2RVTzVzUE9kMDRKWVl1cmQteHR3VGVjeXlHWUpqWE5KbnEwQVlTeUF3?oc=5",
+      "source": "Capital & Main",
+      "published": "Tue, 23 Feb 2016 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBfWDFrNmdOX3FiSjdUd1lmcGVxdlREdmFNdF90UmIxVWxmVFZrMWVIYVpfSnNrVzhYQkhRZU1STTJ5aE83WHpHeTRPR3R5T3k2N2RVTzVzUE9kMDRKWVl1cmQteHR3VGVjeXlHWUpqWE5KbnEwQVlTeUF3?oc=5\" target=\"_blank\">Trouble on the Dream Coast: Housing Policy Challenges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Capital & Main</font>",
+      "query": "\"Los Angeles\" (\"housing ordinance\" OR \"housing policy\" OR LAHD)",
+      "category": "policy"
+    },
+    {
       "id": "6c02a55e08f5619f",
       "title": "LA mayor signs rent stabilization ordinance, capping hikes at 4% - NBC Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV9kR1R0MzliY0dsbS1pSnFTblRGY1M5dnAwYmxYaXRGV0NPbTQ4Y0dTVWg4ckRKWURHLVpaWkM3V2tqZ0QzcEdxYW8xcWlhWU5wUEhGNTFkMERKN0hJdXV6aTR0SXJLUExMNmMyVV9ETEhobGQxSWxtQW5QVFVvV0ZYaGVJV2JfRVRVa1o5ZXlzNTRfZjNsdUdQREllVl9ldFJjeUdZZEh6QkxvdzhwYUt30gG6AUFVX3lxTE1hSUQwMXRtdVN4MDYxX2JnSERHMC00OU1mb1dEekRhbE81UFZDMXZKU0tPcW02VUd2UnhMU0hpcjYwcTllZGd1b2MtZEJvUnZqeEV6cU9QUkRCbDJQVUU0LWx5Z2M5dnRubFZfbG9pcGZlTHlmaTlJQU1vRGt2ZHFBN2RGcW9NZjI1VjRJZGhHQ0NRUnVSM0Noc2pveXIwanMxVWtTM0Y3ZVlWa2txQVV1d3lzWnVNc3NKZw?oc=5",
@@ -4793,6 +4803,16 @@
       "category": "other"
     },
     {
+      "id": "62c057e51b117e77",
+      "title": "LA Council Advances Incentive for Mansion Tax - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0JsMjQ0X1RzV0gwZVJzS3BTcDZqNXVrYW9KeEc5WDAtV0k4ekVxV3RmT0s5UVotUE5pQzJBd0lXRUROWHRmNldra0lQV0xPd1N1bmhBNzVwbU5SWFJTYnIyQTRxcEJQSS1xX2xlZUdLQ0EzUVFLcEdzeGE0NHl4ak8xTjNFMUJBYmpNdkpjdlhMUC02LVo0VHFJaFRGWk5qdmZrWENtRlQ?oc=5",
+      "source": "MyNewsLA.com",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0JsMjQ0X1RzV0gwZVJzS3BTcDZqNXVrYW9KeEc5WDAtV0k4ekVxV3RmT0s5UVotUE5pQzJBd0lXRUROWHRmNldra0lQV0xPd1N1bmhBNzVwbU5SWFJTYnIyQTRxcEJQSS1xX2xlZUdLQ0EzUVFLcEdzeGE0NHl4ak8xTjNFMUJBYmpNdkpjdlhMUC02LVo0VHFJaFRGWk5qdmZrWENtRlQ?oc=5\" target=\"_blank\">LA Council Advances Incentive for Mansion Tax</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
+      "category": "tax"
+    },
+    {
       "id": "05424c88e0b88abe",
       "title": "Senator Wiener Reintroduces Key Housing Legislation – SB 10 – to Provide Cities with a Powerful New Tool to Build More Housing in Non-Sprawl Areas - Senator Scott Wiener (.gov)",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2JCUG9mMjJ6UEtqbTZrMFhDNnQ1WkFWUU45V2E5VmRIWGR4Y2l3NDZPM0RSeENzRFJDWU1RaFVuLWoyOE9veFZxdnNfdWJCN0tfaS1nOHdDeXpWYy1nalRKLUF4Q0FTa0h4enUzS0Z3WHFZVlA5eVZRcmFIakZ2c2U4UWJoNkZoX21vNm9NOXFyQ3ZFcE9JRU9abVNROW9ybEliMG5kbWY4Ui1MWWM1TzZfVzR4ZlRkLTFOUlpDSQ?oc=5",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVRDR0d4NzRHVlM0LTZOU0tvZ1V0bnpsWHd4SFdCRFg3cV9Ga2gyN2NJWXhPMGlEenA4WndtRTNFakRsN0dsQnRUX3A3bV90R09wU1lhM21lTkJSZDl2a2xkcGdSUXRreXdscW9aUDFZUUFYS2J1LWdIT0hCSk5MVEJLSFBidWdNSUY5OWs1UEFkVGpMaExqQ09UOUlQeWJMMjJJWFhvQnBvUEk?oc=5\" target=\"_blank\">News | Los Angeles’ Dingbat Apartments Evolve Under California Zoning Law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoStar</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "zoning"
-    },
-    {
-      "id": "812ccdfcaf4a14e4",
-      "title": "Rental units in unincorporated L.A. County must stay cool under new law - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGtvd2owNGNscXBMS0RaakJCS1VLWlRUejdFdzFCWjU1b2wzanJ6VzZOR19UeXBUSjRPUGlEdW44MEZmX0JZR0lvY0JHSENvM0tFZWpLTGRxcEdSb2ZfT01HUXdHR29PU29CbU1NSGMxdDlibWsydFBXa3ozYjVWZ0lBb0puRWJLN0hGckJvQlVhRlBqOHFoczRpcjNjM281Ykdacnd0dXJDWDVlaVFDSXdSMWs1R0RuU0piME93TQ?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGtvd2owNGNscXBMS0RaakJCS1VLWlRUejdFdzFCWjU1b2wzanJ6VzZOR19UeXBUSjRPUGlEdW44MEZmX0JZR0lvY0JHSENvM0tFZWpLTGRxcEdSb2ZfT01HUXdHR29PU29CbU1NSGMxdDlibWsydFBXa3ozYjVWZ0lBb0puRWJLN0hGckJvQlVhRlBqOHFoczRpcjNjM281Ykdacnd0dXJDWDVlaVFDSXdSMWs1R0RuU0piME93TQ?oc=5\" target=\"_blank\">Rental units in unincorporated L.A. County must stay cool under new law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
-    },
-    {
-      "id": "73d3a757ba48075c",
-      "title": "Renters To Get Right To AC Under New 82-Degree Cooling Requirement - Patch",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVhiRjVZa05NWEFrMXI5ellzczU1MFpYQ2d5cU9TcjlEN2RjRnRUVHhxQlhjNUEzRGd5WDhBX0c2Sk5zREN4UHQzWDM3UGwxMTlsSHl2UkNiMXYtby1ST2FJMzI3R3hFOERMZTBMQXVMV0RWc0kyMTFqWng5QmJHUWZJRlZac09jYzhkVTdUWS04OTYxSk5ycFRaT2Y2T0FlQUdj?oc=5",
-      "source": "Patch",
-      "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVhiRjVZa05NWEFrMXI5ellzczU1MFpYQ2d5cU9TcjlEN2RjRnRUVHhxQlhjNUEzRGd5WDhBX0c2Sk5zREN4UHQzWDM3UGwxMTlsSHl2UkNiMXYtby1ST2FJMzI3R3hFOERMZTBMQXVMV0RWc0kyMTFqWng5QmJHUWZJRlZac09jYzhkVTdUWS04OTYxSk5ycFRaT2Y2T0FlQUdj?oc=5\" target=\"_blank\">Renters To Get Right To AC Under New 82-Degree Cooling Requirement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
-      "query": "\"Los Angeles County\" (housing OR \"real estate\") (ordinance OR regulation)",
-      "category": "other"
     }
   ]
 }
