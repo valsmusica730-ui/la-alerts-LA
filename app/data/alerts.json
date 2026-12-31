@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:24:29.889990+00:00",
+  "generated_at": "2026-12-31T08:44:34.627293+00:00",
   "total": 500,
   "alerts": [
     {
@@ -3153,6 +3153,16 @@
       "category": "tax"
     },
     {
+      "id": "64732082cc3ec63e",
+      "title": "Ordinances at Work: Seven Communities That Welcome Accessory Dwelling Units - Mercatus Center",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdSUEQzWEQwOW1xMUZ0R0pidFV3aTZKcWNGS2JvQ0hqWnYtVmRkWGlEOU1Gemlfd1A2YzZmTHZhdTlHT0E4Ul9YU3lOaFVmQ2R5eElRV2h6cWZkSU9qOElnSnYtWllTanEyRVhlbzNtWG5NcERuNXI4bTQ1T0EyODBWa2NRWmQyZEpvellWTlJ0WUdxbTJOYXdoWUg5azZybHlfUmxQSzA0NzdTOXMwNWMwcXA?oc=5",
+      "source": "Mercatus Center",
+      "published": "Tue, 27 Apr 2021 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdSUEQzWEQwOW1xMUZ0R0pidFV3aTZKcWNGS2JvQ0hqWnYtVmRkWGlEOU1Gemlfd1A2YzZmTHZhdTlHT0E4Ul9YU3lOaFVmQ2R5eElRV2h6cWZkSU9qOElnSnYtWllTanEyRVhlbzNtWG5NcERuNXI4bTQ1T0EyODBWa2NRWmQyZEpvellWTlJ0WUdxbTJOYXdoWUg5azZybHlfUmxQSzA0NzdTOXMwNWMwcXA?oc=5\" target=\"_blank\">Ordinances at Work: Seven Communities That Welcome Accessory Dwelling Units</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mercatus Center</font>",
+      "query": "\"Los Angeles\" (\"ADU\" OR \"accessory dwelling\") (ordinance OR rule OR permit)",
+      "category": "adu"
+    },
+    {
       "id": "4d76da3e622a8340",
       "title": "More beer — 2 new microbreweries approved in Costa Mesa - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDFaamZaMmJQd1dnM01WNjJIZnQxNlFHSHhwZkFVR0lOdkVDbmoxNjJobXpoNGdLZVZveTZSOV84cm5LRXB6V1VOWkc5MjI3bXhXM1ZLei1RUWdUQ1dmdU9KLW1VbWhQSGJKdWdNd0FoT2dvNDFRa2t4Y0VOR2U2MVVGYnprN3hTbEJpaEMybk5Dcjl1RDJlS3hR?oc=5",
@@ -4803,6 +4813,16 @@
       "category": "other"
     },
     {
+      "id": "a794050b5add3f8e",
+      "title": "LA Council Advances Pilot Program to Reduce Measure ULA Tax - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFdDcDFOdjF4MnlyelJpelFVVmE1b2VFZEYtenhmUmVqWHVEOGxkMWxhVW0wMVh4TllzTEdKOWpMSUxhb1owQ0Z1amV4N0VjRmxvSkhiUGdrblowQS14MlFaTDUxLXU0TjA0a1o0M0lMaEsycHhJYUlrNERCbXcxejZmQTdHYkhLUng4SU90d2xhMmhYTTJCbG50YkdpWGdsdXJWMGJB?oc=5",
+      "source": "MyNewsLA.com",
+      "published": "Tue, 08 Dec 2026 11:42:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFdDcDFOdjF4MnlyelJpelFVVmE1b2VFZEYtenhmUmVqWHVEOGxkMWxhVW0wMVh4TllzTEdKOWpMSUxhb1owQ0Z1amV4N0VjRmxvSkhiUGdrblowQS14MlFaTDUxLXU0TjA0a1o0M0lMaEsycHhJYUlrNERCbXcxejZmQTdHYkhLUng4SU90d2xhMmhYTTJCbG50YkdpWGdsdXJWMGJB?oc=5\" target=\"_blank\">LA Council Advances Pilot Program to Reduce Measure ULA Tax</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+      "query": "\"Los Angeles\" (\"Measure ULA\" OR \"mansion tax\" OR \"transfer tax\")",
+      "category": "tax"
+    },
+    {
       "id": "62c057e51b117e77",
       "title": "LA Council Advances Incentive for Mansion Tax - MyNewsLA.com",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0JsMjQ0X1RzV0gwZVJzS3BTcDZqNXVrYW9KeEc5WDAtV0k4ekVxV3RmT0s5UVotUE5pQzJBd0lXRUROWHRmNldra0lQV0xPd1N1bmhBNzVwbU5SWFJTYnIyQTRxcEJQSS1xX2xlZUdLQ0EzUVFLcEdzeGE0NHl4ak8xTjNFMUJBYmpNdkpjdlhMUC02LVo0VHFJaFRGWk5qdmZrWENtRlQ?oc=5",
@@ -4981,26 +5001,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmVVSzh6enZsY2kwbG1XSkc3TEpfRURxeTR5UmlMa2xiSmhYQkJSRXpveHVRX2FQc3pORC10UzlfeHVJcE9RUzNteHNDdFB4aDl0bDM1VUQwZmdRUXhnamczM2JyOFNITXF4ZXE5cmNBb3VRX1ViYy13ZV81OHhNcmxWamxUci1QSW1ERVdn?oc=5\" target=\"_blank\">California Proposition 33: Rent control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "rent"
-    },
-    {
-      "id": "57cd361f4bd34a12",
-      "title": "Rent Relief, Eviction Moratorium Extended In L.A. County - Patch",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzJ6cElTaTBac2NubEcxSVV4UFZNRGQ5SHJITTZGRHF1YjFYQmR5NHlndXY0VEhlRUVvRHk0a21tN25TT1JDRGtUYW8tOHJCazVjQWhmOU1kX0FYSkh3ekprWlVXQ2FaUDlHYk5wMWl4RmplQlhFbjZsUk1aUWx4QVhtX3NUUDNNYmQwQTRhczJrZlY4UkpESQ?oc=5",
-      "source": "Patch",
-      "published": "Tue, 05 Jan 2021 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzJ6cElTaTBac2NubEcxSVV4UFZNRGQ5SHJITTZGRHF1YjFYQmR5NHlndXY0VEhlRUVvRHk0a21tN25TT1JDRGtUYW8tOHJCazVjQWhmOU1kX0FYSkh3ekprWlVXQ2FaUDlHYk5wMWl4RmplQlhFbjZsUk1aUWx4QVhtX3NUUDNNYmQwQTRhczJrZlY4UkpESQ?oc=5\" target=\"_blank\">Rent Relief, Eviction Moratorium Extended In L.A. County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
-      "query": "\"Los Angeles\" (\"eviction moratorium\" OR \"tenant protections\" OR \"just cause\")",
-      "category": "rent"
-    },
-    {
-      "id": "e30e4c10bb5a3bfe",
-      "title": "News | Los Angeles’ Dingbat Apartments Evolve Under California Zoning Law - CoStar",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVRDR0d4NzRHVlM0LTZOU0tvZ1V0bnpsWHd4SFdCRFg3cV9Ga2gyN2NJWXhPMGlEenA4WndtRTNFakRsN0dsQnRUX3A3bV90R09wU1lhM21lTkJSZDl2a2xkcGdSUXRreXdscW9aUDFZUUFYS2J1LWdIT0hCSk5MVEJLSFBidWdNSUY5OWs1UEFkVGpMaExqQ09UOUlQeWJMMjJJWFhvQnBvUEk?oc=5",
-      "source": "CoStar",
-      "published": "Tue, 05 Dec 2023 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVRDR0d4NzRHVlM0LTZOU0tvZ1V0bnpsWHd4SFdCRFg3cV9Ga2gyN2NJWXhPMGlEenA4WndtRTNFakRsN0dsQnRUX3A3bV90R09wU1lhM21lTkJSZDl2a2xkcGdSUXRreXdscW9aUDFZUUFYS2J1LWdIT0hCSk5MVEJLSFBidWdNSUY5OWs1UEFkVGpMaExqQ09UOUlQeWJMMjJJWFhvQnBvUEk?oc=5\" target=\"_blank\">News | Los Angeles’ Dingbat Apartments Evolve Under California Zoning Law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoStar</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "zoning"
     }
   ]
 }
