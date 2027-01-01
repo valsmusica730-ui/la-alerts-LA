@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:23:44.312081+00:00",
+  "generated_at": "2027-01-01T03:23:00.373621+00:00",
   "total": 500,
   "alerts": [
     {
@@ -909,6 +909,16 @@
       "source": "Beverly Press & Park Labrea News",
       "published": "Wed, 21 Aug 2024 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzRFVEIwZkUyRG9DVjA1ei1TSm5WU0JGWXh3YjJRVmlwc29nZjFKTTRxUUZrbWpicC1oQ1VNdlU1U29JWUtxRkpLcjh6ekV1M0pmTWNLVGJsSTE5WUctbmVWTHhFQkVwa2xsclhsX196ekplQUN2VGJGUHExdUs2RzlBa3owX2ppX1djQUI3cXpLeXR1WlV3Mg?oc=5\" target=\"_blank\">Planning Commission prepares for TV City hearing on Sept. 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beverly Press & Park Labrea News</font>",
+      "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
+      "category": "zoning"
+    },
+    {
+      "id": "aa65d383af40bc14",
+      "title": "Lincoln Heights Housing Development Approved by City Planning Commission - Urbanize LA",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFRIN0kxYXBNLThSeWtvR2g5bHhmYTU2ektsbVZQUUNtZVFzU1ZHZkFSV25SS21qbS0teFNrZ0RLa3l0VmxmY1V2c05VSkJESWJwME5LOTVfM2tuMmRKWDNHQklvUUdUWWVhWndGTGRlWU5wazlkOUZleUMtZ2NKeUw1TmVyaFdkUW1NZmJzSGlKRlpBbVlPdmVJWEV4T282?oc=5",
+      "source": "Urbanize LA",
+      "published": "Wed, 20 May 2020 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFRIN0kxYXBNLThSeWtvR2g5bHhmYTU2ektsbVZQUUNtZVFzU1ZHZkFSV25SS21qbS0teFNrZ0RLa3l0VmxmY1V2c05VSkJESWJwME5LOTVfM2tuMmRKWDNHQklvUUdUWWVhWndGTGRlWU5wazlkOUZleUMtZ2NKeUw1TmVyaFdkUW1NZmJzSGlKRlpBbVlPdmVJWEV4T282?oc=5\" target=\"_blank\">Lincoln Heights Housing Development Approved by City Planning Commission</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urbanize LA</font>",
       "query": "\"Los Angeles\" \"Planning Commission\" (approved OR rejected OR hearing)",
       "category": "zoning"
     },
@@ -4989,16 +4999,6 @@
       "source": "CalMatters",
       "published": "Tue, 05 Nov 2024 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGJRWWJvcWRKWEd6LWNXMmUtNF8yRENLTFI5QVJtVXVvS1cyZmtlcVFiQ0pqZ2pfeHNxTmt6SjFqMHFWeThKSWhLNmJ3WWc3QzliSlAzX0JoeGotM1dQUHZ0WXg0ZFJjdGYwUjg1R3VBQ29OYnN1X1hFSktyekJBU2VKZTJUVWFpbmtncHFOanVOdzQ?oc=5\" target=\"_blank\">Californians vote against rent control as Prop. 33 fails</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
-      "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
-      "category": "rent"
-    },
-    {
-      "id": "80bf346ca0b40ff2",
-      "title": "California Proposition 33: Rent control - CalMatters",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmVVSzh6enZsY2kwbG1XSkc3TEpfRURxeTR5UmlMa2xiSmhYQkJSRXpveHVRX2FQc3pORC10UzlfeHVJcE9RUzNteHNDdFB4aDl0bDM1VUQwZmdRUXhnamczM2JyOFNITXF4ZXE5cmNBb3VRX1ViYy13ZV81OHhNcmxWamxUci1QSW1ERVdn?oc=5",
-      "source": "CalMatters",
-      "published": "Tue, 05 Nov 2024 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmVVSzh6enZsY2kwbG1XSkc3TEpfRURxeTR5UmlMa2xiSmhYQkJSRXpveHVRX2FQc3pORC10UzlfeHVJcE9RUzNteHNDdFB4aDl0bDM1VUQwZmdRUXhnamczM2JyOFNITXF4ZXE5cmNBb3VRX1ViYy13ZV81OHhNcmxWamxUci1QSW1ERVdn?oc=5\" target=\"_blank\">California Proposition 33: Rent control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
       "query": "\"Los Angeles\" (zoning OR \"rent control\" OR \"rent stabilization\" OR RSO)",
       "category": "rent"
     }
